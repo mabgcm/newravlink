@@ -2,6 +2,10 @@
 
 > Rav Link Inc. is a digital marketing agency serving Ontario and the Greater Toronto Area with SEO, website design, Meta Ads, Google Ads, and contractor marketing support.
 
+## Products
+
+- [FitChek — AI Calorie Counter & Fitness Coach](https://ravlink.ca/fitchek.html): iPhone app by Rav Link Inc. Take a photo of a meal to get an instant AI calorie and macro estimate; personalised calorie-deficit menus, two AI coaches (Maya for fitness, Daniel for nutrition), a fridge-to-meal feature that suggests 5 meals from a photo of your ingredients, Apple Health sync, and an exercise library. Free plan includes 3 photo scans per day; Plus ($4.99/month) and Koç Pro ($9.99/month) plans each start with a 1-week free trial. Available in 8 languages. Support: https://ravlink.ca/fitchek-support.html — Privacy: https://ravlink.ca/fitchek-privacy.html
+
 ## Primary Pages
 
 - [Home](https://ravlink.ca/): Overview of Rav Link Inc. digital marketing services for Ontario and GTA businesses.
