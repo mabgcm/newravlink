@@ -32,7 +32,7 @@
   "offers": [
     { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "3 AI photo scans per day, calorie, water and weight tracking" },
     { "@type": "Offer", "name": "Plus", "price": "4.99", "priceCurrency": "USD", "description": "Monthly plan: unlimited scans, personalised menus, barcode scanning. 1-week free trial." },
-    { "@type": "Offer", "name": "Koç Pro", "price": "9.99", "priceCurrency": "USD", "description": "Monthly plan: everything in Plus plus full AI coach, fridge-to-meal and weekly report. 1-week free trial." }
+    { "@type": "Offer", "name": "Coach Pro", "price": "9.99", "priceCurrency": "USD", "description": "Monthly plan: everything in Plus plus full AI coach, fridge-to-meal and weekly report. 1-week free trial." }
   ],
   "featureList": "AI photo calorie estimation, personalised calorie-deficit menus, fridge-to-meal suggestions, AI fitness and nutrition coaches, Apple Health sync, barcode scanning, 119-exercise library, progress photos, water tracking",
   "inLanguage": ["en", "tr", "fr", "de", "es", "zh", "ar", "vi"]
@@ -44,10 +44,10 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "How does FitChek estimate calories from a photo?", "acceptedAnswer": { "@type": "Answer", "text": "Take or pick a photo of your meal in the Meals tab. FitChek's AI identifies the foods and portions and returns an estimated calorie, protein, carbohydrate and fat breakdown in seconds. You can adjust the portion before saving. Estimates are approximate, not medical measurements." } },
-    { "@type": "Question", "name": "Is FitChek free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The free plan includes 3 AI photo scans per day plus calorie, water and weight tracking. Plus and Koç Pro plans remove the limits and unlock personalised menus and the AI coach; every paid plan starts with a 1-week free trial, and you can cancel anytime in iPhone Settings." } },
-    { "@type": "Question", "name": "What is the difference between Plus and Koç Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Plus unlocks unlimited photo scans, personalised menus and barcode scanning. Koç Pro adds the full AI coach experience: daily coaching cards, a weekly report, the fridge-to-meal feature (photograph your ingredients, get 5 meal ideas with recipes) and both AI coaches, Maya (fitness) and Daniel (nutrition)." } },
+    { "@type": "Question", "name": "Is FitChek free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The free plan includes 3 AI photo scans per day plus calorie, water and weight tracking. Plus and Coach Pro plans remove the limits and unlock personalised menus and the AI coach; every paid plan starts with a 1-week free trial, and you can cancel anytime in iPhone Settings." } },
+    { "@type": "Question", "name": "What is the difference between Plus and Coach Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Plus unlocks unlimited photo scans, personalised menus and barcode scanning. Coach Pro adds the full AI coach experience: daily coaching cards, a weekly report, the fridge-to-meal feature (photograph your ingredients, get 5 meal ideas with recipes) and both AI coaches, Maya (fitness) and Daniel (nutrition)." } },
     { "@type": "Question", "name": "Does FitChek work with Apple Health?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. With your permission, FitChek reads steps and active energy from Apple Health so burned calories on the Today screen reflect your real activity, split into basal, activity and workout. The app works fully without Apple Health too." } },
-    { "@type": "Question", "name": "Can FitChek build a menu from what's in my fridge?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Koç Pro. Photograph your ingredients and FitChek suggests 5 meals with calories, protein, prep time, missing items and a recipe for each." } },
+    { "@type": "Question", "name": "Can FitChek build a menu from what's in my fridge?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Coach Pro. Photograph your ingredients and FitChek suggests 5 meals with calories, protein, prep time, missing items and a recipe for each." } },
     { "@type": "Question", "name": "Why do most calorie-tracking diets fail?", "acceptedAnswer": { "@type": "Answer", "text": "The most common reason people quit calorie tracking is logging friction: searching food databases and weighing portions takes minutes per meal. FitChek reduces logging to a single photo, which takes about two seconds, so people keep tracking long enough for the calorie deficit to work." } },
     { "@type": "Question", "name": "Which languages does FitChek support?", "acceptedAnswer": { "@type": "Answer", "text": "The app follows your iPhone's language across 8 languages: English, Turkish, French, German, Spanish, Chinese, Arabic and Vietnamese." } }
   ]
@@ -88,6 +88,7 @@
   .card h3 { margin: 0 0 5px; font-size: 17.5px; }
   .card p { margin: 0; font-size: 15px; color: var(--mut); }
   .card .ic { font-size: 25px; margin-bottom: 6px; }
+  .cardimg { width: 100%; border-radius: 12px; margin-bottom: 11px; display: block; }
   table { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 15px; background: var(--panel); border-radius: 14px; overflow: hidden; }
   th, td { border-bottom: 1px solid var(--line); padding: 12px; text-align: left; vertical-align: top; }
   th { background: rgba(20,216,180,.1); }
@@ -140,10 +141,10 @@
   <h2>Everything between you and <span class="grad">your goal weight</span></h2>
   <p class="lead">Five tools in one app, all built around a single job: keep your calorie deficit alive on real, busy days.</p>
   <div class="grid">
-    <div class="card"><div class="ic">📸</div><h3>Photo calorie AI</h3><p>Point the camera at your plate. Calories, protein, carbs and fat in seconds — no database digging, no weighing.</p></div>
-    <div class="card"><div class="ic">🥗</div><h3>A menu that fits your deficit</h3><p>Your daily menu is built from your target, your diet and your life — with recipes, not generic meal plans.</p></div>
-    <div class="card"><div class="ic">🧊</div><h3>Fridge → dinner, solved</h3><p>Photograph what's in your fridge and get 5 real meal ideas with calories, protein, time and the recipe.</p></div>
-    <div class="card"><div class="ic">💬</div><h3>Two coaches in your pocket</h3><p>Maya (fitness) and Daniel (nutrition) know your logged data and answer like coaches, not chatbots reading the internet.</p></div>
+    <div class="card"><img class="cardimg" src="https://8ldzqw5nhl4tvlis.public.blob.vercel-storage.com/banners/card-photo.webp" alt="Taking a photo of a salmon plate with a phone to estimate its calories"><h3>Photo calorie AI</h3><p>Point the camera at your plate. Calories, protein, carbs and fat in seconds — no database digging, no weighing.</p></div>
+    <div class="card"><img class="cardimg" src="https://8ldzqw5nhl4tvlis.public.blob.vercel-storage.com/banners/card-menu.webp" alt="A weekly personalised meal plan with healthy plates for each day"><h3>A menu that fits your deficit</h3><p>Your daily menu is built from your target, your diet and your life — with recipes, not generic meal plans.</p></div>
+    <div class="card"><img class="cardimg" src="https://8ldzqw5nhl4tvlis.public.blob.vercel-storage.com/banners/card-fridge.webp" alt="An open fridge full of fresh vegetables, eggs, chicken and yogurt"><h3>Fridge → dinner, solved</h3><p>Photograph what's in your fridge and get 5 real meal ideas with calories, protein, time and the recipe.</p></div>
+    <div class="card"><img class="cardimg" src="https://8ldzqw5nhl4tvlis.public.blob.vercel-storage.com/banners/card-coaches.webp" alt="FitChek's two AI coaches, a fitness trainer and a nutrition coach, holding a personalised meal plan"><h3>Two coaches in your pocket</h3><p>Maya (fitness) and Daniel (nutrition) know your logged data and answer like coaches, not chatbots reading the internet.</p></div>
     <div class="card"><div class="ic">❤️</div><h3>Burned, measured honestly</h3><p>Apple Health steps and activity flow in automatically; your Today ring shows eaten vs. truly burned.</p></div>
     <div class="card"><div class="ic">📈</div><h3>Proof you're changing</h3><p>Weight trend, dated progress photos and side-by-side comparisons — the motivation that keeps week six alive.</p></div>
   </div>
@@ -187,7 +188,7 @@
     </div>
     <div class="plan hot">
       <span class="tag">MOST POPULAR</span>
-      <h3>Koç Pro</h3>
+      <h3>Coach Pro</h3>
       <div class="price">$9.99<small> /month</small></div>
       <ul><li>Everything in Plus</li><li>Maya & Daniel AI coaches</li><li>Fridge-to-meal (5 ideas per photo)</li><li>Daily coach card + weekly report</li><li>$2.99/week · $59.99/year options</li></ul>
       <a href="https://apps.apple.com/app/id6844624667">Try 1 Week Free</a>
@@ -203,13 +204,13 @@
     <h3>How does FitChek estimate calories from a photo?</h3>
     <p>Take or pick a photo of your meal in the Meals tab. The AI identifies the foods and portions and returns an estimated calorie, protein, carbohydrate and fat breakdown in seconds. You can adjust the portion before saving. Estimates are approximate, not medical measurements.</p>
     <h3>Is FitChek free?</h3>
-    <p>Yes. The free plan includes 3 AI photo scans per day plus calorie, water and weight tracking. Plus and Koç Pro remove the limits and unlock menus and the AI coach; every paid plan starts with a 1-week free trial, and you can cancel anytime.</p>
-    <h3>What is the difference between Plus and Koç Pro?</h3>
-    <p>Plus unlocks unlimited photo scans, personalised menus and barcode scanning. Koç Pro adds the full AI coach experience: daily coaching cards, a weekly report, the fridge-to-meal feature and both AI coaches, Maya and Daniel.</p>
+    <p>Yes. The free plan includes 3 AI photo scans per day plus calorie, water and weight tracking. Plus and Coach Pro remove the limits and unlock menus and the AI coach; every paid plan starts with a 1-week free trial, and you can cancel anytime.</p>
+    <h3>What is the difference between Plus and Coach Pro?</h3>
+    <p>Plus unlocks unlimited photo scans, personalised menus and barcode scanning. Coach Pro adds the full AI coach experience: daily coaching cards, a weekly report, the fridge-to-meal feature and both AI coaches, Maya and Daniel.</p>
     <h3>Does FitChek work with Apple Health?</h3>
     <p>Yes. With your permission, FitChek reads steps and active energy from Apple Health, so burned calories reflect your real activity. The app works fully without Apple Health too.</p>
     <h3>Can FitChek build a menu from what's in my fridge?</h3>
-    <p>Yes, with Koç Pro. Photograph your ingredients and get 5 meal ideas with calories, protein, prep time, missing items and a recipe for each.</p>
+    <p>Yes, with Coach Pro. Photograph your ingredients and get 5 meal ideas with calories, protein, prep time, missing items and a recipe for each.</p>
     <h3>Why do most calorie-tracking diets fail?</h3>
     <p>Logging friction. Searching databases and weighing portions takes minutes per meal, so people quit within two weeks. FitChek cuts logging to a two-second photo, so the deficit survives real life.</p>
     <h3>Which languages does FitChek support?</h3>
@@ -220,7 +221,7 @@
     <h2>Your next meal is <span class="grad">two seconds</span> away.</h2>
     <p>Download FitChek free, snap tonight's dinner, and see your real numbers before dessert. The deficit starts the day the logging stops hurting.</p>
     <a class="cta" href="https://apps.apple.com/app/id6844624667">Download FitChek — Free</a>
-    <p style="margin-top:14px; font-size:13.5px;">Free plan · 1-week free trial on Plus & Koç Pro · Cancel anytime</p>
+    <p style="margin-top:14px; font-size:13.5px;">Free plan · 1-week free trial on Plus & Coach Pro · Cancel anytime</p>
   </section>
 
   <footer>© 2026 Rav Link Inc. — FitChek · Barrie, Ontario, Canada · <a href="mailto:info@ravlink.ca">info@ravlink.ca</a> · <a href="/fitchek-support.html">Support</a> · <a href="/fitchek-privacy.html">Privacy Policy</a></footer>
