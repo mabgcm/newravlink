@@ -31,6 +31,67 @@ const articleSchema = ({ slug, headline, description, image, datePublished }) =>
 });
 
 const postSeo = {
+    "how-mcaze-renovation-gets-found-online": {
+        bannerTitle: {
+            en: "How McAze Renovation Gets Found Online",
+            tr: "McAze Renovation İnternette Nasıl Bulunuyor?",
+        },
+        title: "How McAze Renovation Gets Found Online | Rav Link Inc.",
+        description:
+            "How Rav Link rebuilt McAze Renovation's online presence: a Search Console cleanup, a page for every service and service area, and cost-guide content that homeowners actually find.",
+        ogTitle: "How McAze Renovation Gets Found Online",
+        ogDescription:
+            "A GTA contractor's marketing, fixed step by step: dead pages redirected, service pages rebuilt, and content written from real jobs.",
+        ogImage: "https://ravlink.ca/assets/images/construction.jpg",
+        schema: [
+            articleSchema({
+                slug: "how-mcaze-renovation-gets-found-online",
+                headline: "How McAze Renovation Gets Found Online",
+                description:
+                    "How Rav Link rebuilt McAze Renovation's online presence: a Search Console cleanup, a page for every service and service area, and cost-guide content that homeowners actually find.",
+                image: "https://ravlink.ca/assets/images/construction.jpg",
+                datePublished: "2026-12-15",
+            }),
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: [
+                    {
+                        "@type": "Question",
+                        name: "How long does it take for a contractor's website to start bringing in leads?",
+                        acceptedAnswer: {
+                            "@type": "Answer",
+                            text: "The technical cleanup works fastest — redirects and sitemap fixes are picked up within days to a few weeks. New service pages and content take longer, usually two to three months to settle into search results.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        name: "Does a contractor really need a separate page for each service and city?",
+                        acceptedAnswer: {
+                            "@type": "Answer",
+                            text: "Yes, if you want to be found for those searches. Google ranks pages, not businesses, in organic results. One generic services page cannot outrank a competitor's dedicated basement page for a basement search — and the pages must be genuinely useful, not thin copies with the city swapped in.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        name: "What is the first thing to fix on a contractor website?",
+                        acceptedAnswer: {
+                            "@type": "Answer",
+                            text: "Find out what Google already has in its index for you. Dead pages, missing service pages and an outdated sitemap are the cheapest wins available, and they come before any redesign or ad spend.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        name: "Can a small contractor do this without an agency?",
+                        acceptedAnswer: {
+                            "@type": "Answer",
+                            text: "The basics, yes. Where an agency earns its fee is the order of operations, the technical details, and getting it done while you are on job sites.",
+                        },
+                    },
+                ],
+            },
+        ],
+    },
     "how-toronto-businesses-rank-higher-on-google-maps": {
         bannerTitle: {
             en: "How Toronto Businesses Rank Higher on Google Maps",

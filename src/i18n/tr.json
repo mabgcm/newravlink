@@ -39,9 +39,9 @@
     "getStartedNow": "Hemen Başlayın",
     "viewAllArticles": "Tüm İçerikleri Gör",
     "shopNow": "Paketi Satın Al",
-    "readMore": "Devamını Keşfet"
-    ,"startGrowthCheck": "Ücretsiz Büyüme Analizini Başlatın"
-    ,"findMarketingPriority": "Pazarlama Önceliğinizi Öğrenin"
+    "readMore": "Devamını Keşfet",
+    "startGrowthCheck": "Ücretsiz Büyüme Analizini Başlatın",
+    "findMarketingPriority": "Pazarlama Önceliğinizi Öğrenin"
   },
   "contactForm": {
     "title": "Bir Sonraki Projenizi Konuşalım",
@@ -865,6 +865,12 @@
         "category": "Lokal SEO",
         "title": "Rakibiniz Google Haritalar'da Çıkıyor, Siz Neden Çıkmıyorsunuz?",
         "excerpt": "Rakibiniz Google Haritalar'da çıkıyor, siz neden çıkmıyorsunuz? Kontrol edebileceğiniz iki düzeltme: doğru ana kategori ve düzenli, gerçek yorum akışı."
+      },
+      {
+        "date": "15 Aralık 2026",
+        "category": "Contractor Marketing",
+        "title": "McAze Renovation İnternette Nasıl Bulunuyor?",
+        "excerpt": "McAze Renovation, Google'ın göremediği kaliteli işler yapıyordu. İşte nasıl düzelttik: Search Console temizliği, her hizmet ve bölge için bir sayfa ve ev sahiplerinin gerçekten bulduğu maliyet rehberleri."
       }
     ],
     "footerServices": [

@@ -33,6 +33,17 @@ export const blogs = [
 		link: "/blog/why-most-contractor-websites-dont-convert",
 	},
 	{
+		id: 5,
+		slug: "how-mcaze-renovation-gets-found-online",
+		sortDate: "2026-12-15",
+		image: "/assets/images/construction.jpg",
+		dateKey: "data.blogs.4.date",
+		categoryKey: "data.blogs.4.category",
+		titleKey: "data.blogs.4.title",
+		excerptKey: "data.blogs.4.excerpt",
+		link: "/blog/how-mcaze-renovation-gets-found-online",
+	},
+	{
 		id: 4,
 		slug: "why-your-competitor-shows-up-on-google-maps-and-you-dont",
 		sortDate: "2026-11-20",

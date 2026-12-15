@@ -39,9 +39,9 @@
     "getStartedNow": "Get Started Now",
     "viewAllArticles": "View All Articles",
     "shopNow": "Shop Now",
-    "readMore": "Read More"
-    ,"startGrowthCheck": "Start Your Free Growth Check"
-    ,"findMarketingPriority": "Find Your Marketing Priority"
+    "readMore": "Read More",
+    "startGrowthCheck": "Start Your Free Growth Check",
+    "findMarketingPriority": "Find Your Marketing Priority"
   },
   "contactForm": {
     "title": "Let's Talk About Your Next Project",
@@ -865,6 +865,12 @@
         "category": "Local SEO",
         "title": "Why Your Competitor Shows Up on Google Maps and You Don't",
         "excerpt": "Why your competitor shows up on Google Maps and you don't — and the two fixes you control: the right primary category and a steady flow of real reviews."
+      },
+      {
+        "date": "December 15, 2026",
+        "category": "Contractor Marketing",
+        "title": "How McAze Renovation Gets Found Online",
+        "excerpt": "McAze Renovation did strong work that Google could not see. Here is how we fixed it: a Search Console cleanup, a page for every service and area, and cost guides homeowners actually find."
       }
     ],
     "footerServices": [

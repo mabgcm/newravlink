@@ -226,6 +226,135 @@ const insertBlocksBeforeHeading = (blocks, headingText, newBlocks) => {
 };
 
 const articles = {
+  "how-mcaze-renovation-gets-found-online": {
+    image: "/assets/images/construction.jpg",
+    en: {
+      title: "How McAze Renovation Gets Found Online: A GTA Contractor's Marketing, Fixed Step by Step",
+      date: "December 15, 2026",
+      category: "Contractor Marketing",
+      alt: "Renovation contractor reviewing project plans and photos on a GTA job site",
+      quote:
+        "Good work used to be enough. Today, the contractor who gets the call is the one a homeowner can verify online in five minutes.",
+      blocks: parseArticleBlocks(`## The short answer
+
+[McAze Renovation](https://mcaze.ca) does strong renovation work across Toronto and the GTA — and for a long time, almost none of that work could be found online. Referrals carried the business while Google showed dead pages, thin service pages and an index full of clutter. We fixed it in three layers: a Search Console cleanup, one proper page for every service and service area, and content that answers the questions homeowners actually ask. This is the full story, with the numbers we started from.
+
+## A good contractor with an invisible website
+
+McAze's situation is the most common one we see with contractors. The work itself was never the problem: basements, bathrooms, kitchens and full-home renovations, done by a real crew, for real customers who were happy to talk about it. The problem was that a homeowner searching online met a much weaker version of the company.
+
+The website had grown the way contractor websites usually grow — a page here, a project there, nothing pruned. Old project URLs that no longer existed were still in Google's index. The sitemap pointed at empty blog category pages. Some of the company's best service pages had never been crawled at all. None of this is unusual, and none of it is the contractor's fault. It is simply what happens when the website is treated as a brochure instead of a working asset.
+
+## Fix 1: clean up what Google already knows
+
+Before writing a single new word, we audited McAze's Search Console data. The starting point: 46 pages indexed, 19 not indexed — and the not-indexed list was a map of exactly what to fix.
+
+Three old portfolio URLs pointed at projects that had been removed, and Google had flagged them as 404s. We redirected those URLs to the living service pages they belonged to — basement, bathroom and full-home renovation — so any value they carried landed somewhere useful. Empty blog category and author pages came out of the sitemap. Then we asked Google to index the real pages it had discovered but never crawled: exterior painting, general contracting, and the service-area pages for Aurora, Concord and Newmarket, among others.
+
+The lesson generalises: most contractor websites do not need more pages first. They need Google to stop tripping over the old ones.
+
+## Fix 2: one page for every service and every area
+
+Homeowners do not search for "renovation company." They search for the exact job, in the exact place: basement renovation in Toronto, bathroom renovation in Vaughan, kitchen renovation in Markham. A single services page cannot match all of those searches, so McAze's site now carries a dedicated page for each service — [basement renovation](https://mcaze.ca/services/basement-renovation), bathroom renovation, kitchen renovation, full-home renovation, general contracting and more — and separate pages for the areas the company actually serves.
+
+Each page answers the questions that come with that job: what it involves, what it costs, how long it takes, and what the process looks like. When Google can read exactly what a company does and where it does it, the company starts appearing for the searches that turn into quotes.
+
+## Fix 3: content that answers, not brochures
+
+The last layer is the blog — and it is not there to fill space. McAze publishes planning guides built from real project experience: what a basement renovation in Toronto costs in 2027, what drives bathroom pricing in Vaughan, and how a hidden leak repair unfolded inside an occupied home over 27 days. Real numbers, real timelines, real problems.
+
+This kind of content does two jobs at once. Homeowners find it when they search, and increasingly they find it quoted back to them by AI answer engines, which favour clear, specific, first-hand information over generic marketing copy. A cost guide written by the crew that does the work is exactly that.
+
+## What other contractors can steal from this
+
+- Audit Search Console before creating anything new — the not-indexed report is a free to-do list.
+- Redirect dead project pages to the closest living service page; never leave a 404 where a project used to be.
+- Give every service its own page, and every real service area its own page.
+- Publish cost and process guides with real numbers from real jobs.
+- Keep the sitemap honest: if a page is empty or gone, it should not be in there.
+
+## Frequently asked questions
+
+### How long does it take for a contractor's website to start bringing in leads?
+
+The technical cleanup works fastest — redirects and sitemap fixes are picked up within days to a few weeks. New service pages and content take longer, usually two to three months to settle into search results. Contractors who publish consistently from real jobs see the compounding effect: every finished project becomes proof the next customer can find.
+
+### Does a contractor really need a separate page for each service and city?
+
+Yes, if you want to be found for those searches. Google ranks pages, not businesses, in organic results. One generic services page cannot outrank a competitor's dedicated basement page for a basement search. The pages must be genuinely useful, though — thin copies of the same text with the city swapped in do not work.
+
+### What is the first thing to fix on a contractor website?
+
+Find out what Google already has in its index for you. Dead pages, missing service pages and an outdated sitemap are the cheapest wins available, and they come before any redesign or ad spend. That is exactly where the McAze project started.
+
+### Can a small contractor do this without an agency?
+
+The basics, yes — the checklist above is deliberately copyable. Where an agency earns its fee is the order of operations, the technical details, and simply getting it done while you are on job sites. If you would like the same audit McAze started with, [book a free Growth Check](https://ravlink.ca/growth-check) and we will show you what Google currently sees when it looks at your business — or start with our [contractor marketing service](https://ravlink.ca/services/contractor-marketing) to see how we work with home-service companies.`),
+    },
+    tr: {
+      title: "McAze Renovation İnternette Nasıl Bulunuyor: Bir GTA Contractor'ının Pazarlaması, Adım Adım Düzeltildi",
+      date: "15 Aralık 2026",
+      category: "Contractor Marketing",
+      alt: "Bir GTA şantiyesinde proje planlarını ve fotoğraflarını inceleyen renovasyon ekibi",
+      quote:
+        "Eskiden iyi iş yeterliydi. Bugün telefonu alan, ev sahibinin beş dakikada internette doğrulayabildiği contractor oluyor.",
+      blocks: parseArticleBlocks(`## Kısa cevap
+
+[McAze Renovation](https://mcaze.ca), Toronto ve GTA genelinde kaliteli renovasyon işleri yapıyor — ama uzun süre bu işlerin neredeyse hiçbiri internette bulunamıyordu. Şirketi tavsiyeler taşırken Google ölü sayfalar, zayıf hizmet sayfaları ve karmaşık bir dizin gösteriyordu. Bunu üç katmanda düzelttik: bir Search Console temizliği, her hizmet ve her hizmet bölgesi için düzgün birer sayfa ve ev sahiplerinin gerçekten sorduğu sorulara cevap veren içerik. İşte başlangıç rakamlarıyla birlikte hikâyenin tamamı.
+
+## İyi bir contractor, görünmez bir web sitesi
+
+McAze'nin durumu, contractor firmalarında en sık gördüğümüz tablo. İşin kendisi hiçbir zaman sorun olmadı: bodrum katlar, banyolar, mutfaklar ve komple ev renovasyonları — gerçek bir ekip, gerçek müşteriler ve memnuniyetini anlatmaya hazır insanlar. Sorun şuydu: internette arama yapan bir ev sahibi, şirketin çok daha zayıf bir hâliyle karşılaşıyordu.
+
+Site, contractor sitelerinin genelde büyüdüğü gibi büyümüştü — oraya bir sayfa, buraya bir proje, hiç budama yok. Artık var olmayan eski proje adresleri hâlâ Google'ın dizinindeydi. Site haritası boş blog kategorisi sayfalarını gösteriyordu. Şirketin en iyi hizmet sayfalarından bazıları ise hiç taranmamıştı. Bunların hiçbiri olağandışı değil ve hiçbiri contractor'ın suçu değil. Bu, web sitesi çalışan bir varlık yerine bir broşür gibi görüldüğünde olan şey.
+
+## 1. Düzeltme: Google'ın zaten bildiklerini temizleyin
+
+Tek kelime yeni içerik yazmadan önce McAze'nin Search Console verilerini inceledik. Başlangıç noktası: 46 sayfa dizinde, 19 sayfa dizinde değil — ve dizinde olmayanlar listesi, tam olarak neyin düzeltileceğinin haritasıydı.
+
+Üç eski portföy adresi kaldırılmış projelere gidiyordu ve Google bunları 404 olarak işaretlemişti. Bu adresleri ait oldukları canlı hizmet sayfalarına — bodrum kat, banyo ve komple ev renovasyonuna — yönlendirdik; taşıdıkları değer boşa gitmedi. Boş blog kategorisi ve yazar sayfaları site haritasından çıkarıldı. Ardından Google'dan, keşfedip hiç taramadığı gerçek sayfaları dizine almasını istedik: dış cephe boyası, genel müteahhitlik ve Aurora, Concord ve Newmarket hizmet bölgesi sayfaları gibi.
+
+Buradan çıkan ders genellenebilir: çoğu contractor sitesinin önce daha fazla sayfaya ihtiyacı yok. Google'ın eskilerde takılıp kalmaması gerekiyor.
+
+## 2. Düzeltme: her hizmet ve her bölge için bir sayfa
+
+Ev sahipleri "renovasyon şirketi" diye aramaz. Tam işi, tam yerde ararlar: Toronto'da bodrum kat renovasyonu, Vaughan'da banyo renovasyonu, Markham'da mutfak renovasyonu. Tek bir hizmet sayfası bu aramaların hepsine uyamaz; bu yüzden McAze'nin sitesi artık her hizmet için ayrı bir sayfa taşıyor — [bodrum kat renovasyonu](https://mcaze.ca/services/basement-renovation), banyo renovasyonu, mutfak renovasyonu, komple ev renovasyonu, genel müteahhitlik ve daha fazlası — ve şirketin gerçekten hizmet verdiği bölgeler için ayrı sayfalar.
+
+Her sayfa, o işle birlikte gelen sorulara cevap veriyor: neler içeriyor, maliyeti ne, ne kadar sürüyor, süreç nasıl işliyor. Google bir şirketin ne yaptığını ve nerede yaptığını net okuyabildiğinde, şirket teklifle sonuçlanan aramalarda görünmeye başlıyor.
+
+## 3. Düzeltme: broşür değil, cevap veren içerik
+
+Son katman blog — ve orada yer doldurmak için durmuyor. McAze, gerçek proje deneyiminden planlama rehberleri yayınlıyor: 2027'de Toronto'da bir bodrum kat renovasyonunun maliyeti, Vaughan'da banyo fiyatlarını neyin belirlediği ve dolu bir evde gizli bir su kaçağı onarımının 27 günde nasıl ilerlediği. Gerçek rakamlar, gerçek süreler, gerçek sorunlar.
+
+Bu tür içerik aynı anda iki iş yapıyor. Ev sahipleri arama yaparken buluyor ve giderek daha sık, yapay zekâ cevap motorlarının alıntılarında karşılarına çıkıyor; bu motorlar genel pazarlama metinleri yerine net, spesifik ve birinci elden bilgiyi tercih ediyor. İşi yapan ekibin yazdığı bir maliyet rehberi tam olarak böyle bir bilgi.
+
+## Diğer contractor'ların buradan alabilecekleri
+
+- Yeni bir şey üretmeden önce Search Console'u inceleyin — dizine alınmayanlar raporu ücretsiz bir yapılacaklar listesidir.
+- Ölü proje sayfalarını en yakın canlı hizmet sayfasına yönlendirin; eskiden bir projenin durduğu yerde asla 404 bırakmayın.
+- Her hizmete kendi sayfasını, her gerçek hizmet bölgesine kendi sayfasını verin.
+- Gerçek işlerden, gerçek rakamlarla maliyet ve süreç rehberleri yayınlayın.
+- Site haritasını dürüst tutun: boş ya da yayından kalkmış bir sayfa orada olmamalı.
+
+## Sık sorulan sorular
+
+### Bir contractor sitesinin iş getirmeye başlaması ne kadar sürer?
+
+Teknik temizlik en hızlı sonucu verir — yönlendirmeler ve site haritası düzeltmeleri günler ila birkaç hafta içinde fark edilir. Yeni hizmet sayfaları ve içerik daha uzun sürer; arama sonuçlarına yerleşmesi genelde iki ila üç ayı bulur. Gerçek işlerinden düzenli yayın yapan contractor'lar bileşik etkiyi görür: biten her proje, bir sonraki müşterinin bulabileceği bir kanıta dönüşür.
+
+### Bir contractor'ın her hizmet ve şehir için ayrı sayfaya gerçekten ihtiyacı var mı?
+
+O aramalarda bulunmak istiyorsanız evet. Google organik sonuçlarda işletmeleri değil sayfaları sıralar. Tek bir genel hizmet sayfası, bodrum kat aramasında rakibin özel bodrum sayfasını geçemez. Ama sayfalar gerçekten faydalı olmalı — şehrin adı değiştirilmiş ince kopyalar işe yaramaz.
+
+### Bir contractor sitesinde ilk düzeltilecek şey nedir?
+
+Google'ın sizin için dizininde ne olduğunu öğrenin. Ölü sayfalar, eksik hizmet sayfaları ve güncel olmayan bir site haritası, en ucuz kazanımlardır ve her türlü yeniden tasarım ya da reklam harcamasından önce gelir. McAze projesi tam olarak buradan başladı.
+
+### Küçük bir contractor bunu ajanssız yapabilir mi?
+
+Temel kısmını evet — yukarıdaki liste bilerek kopyalanabilir verildi. Bir ajansın ücretini hak ettiği yer; işlerin sırası, teknik detaylar ve siz şantiyedeyken işin gerçekten bitmesi. McAze'nin başladığı incelemenin aynısını isterseniz [ücretsiz Growth Check randevusu alın](https://ravlink.ca/growth-check); Google'ın işletmenize baktığında şu an ne gördüğünü size gösterelim — ya da ev hizmeti şirketleriyle nasıl çalıştığımızı görmek için [contractor pazarlama hizmetimizle](https://ravlink.ca/services/contractor-marketing) başlayın.`),
+    },
+  },
   "how-toronto-businesses-rank-higher-on-google-maps": {
     image: articleImage,
     en: {
