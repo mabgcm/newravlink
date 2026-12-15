@@ -4,8 +4,10 @@
   "installCommand": "yarn install --frozen-lockfile --non-interactive --production=false",
   "buildCommand": "yarn run build",
   "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/", "has": [{ "type": "host", "value": "fitchek.ravlink.ca" }], "destination": "/fitchek.html", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/", "has": [{ "type": "host", "value": "fitchek.ravlink.ca" }], "destination": "/fitchek.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
