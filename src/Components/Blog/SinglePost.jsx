@@ -227,7 +227,7 @@ const insertBlocksBeforeHeading = (blocks, headingText, newBlocks) => {
 
 const articles = {
   "how-mcaze-renovation-gets-found-online": {
-    image: "/assets/images/construction.jpg",
+    image: "https://mcaze.ca/images/site/homepage-hero-mcaze-team.webp",
     en: {
       title: "How McAze Renovation Gets Found Online: A GTA Contractor's Marketing, Fixed Step by Step",
       date: "December 15, 2026",

@@ -42,14 +42,14 @@ const postSeo = {
         ogTitle: "How McAze Renovation Gets Found Online",
         ogDescription:
             "A GTA contractor's marketing, fixed step by step: dead pages redirected, service pages rebuilt, and content written from real jobs.",
-        ogImage: "https://ravlink.ca/assets/images/construction.jpg",
+        ogImage: "https://mcaze.ca/images/site/homepage-hero-mcaze-team.webp",
         schema: [
             articleSchema({
                 slug: "how-mcaze-renovation-gets-found-online",
                 headline: "How McAze Renovation Gets Found Online",
                 description:
                     "How Rav Link rebuilt McAze Renovation's online presence: a Search Console cleanup, a page for every service and service area, and cost-guide content that homeowners actually find.",
-                image: "https://ravlink.ca/assets/images/construction.jpg",
+                image: "https://mcaze.ca/images/site/homepage-hero-mcaze-team.webp",
                 datePublished: "2026-12-15",
             }),
             {

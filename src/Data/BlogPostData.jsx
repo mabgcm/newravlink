@@ -36,7 +36,7 @@ export const blogs = [
 		id: 5,
 		slug: "how-mcaze-renovation-gets-found-online",
 		sortDate: "2026-12-15",
-		image: "/assets/images/construction.jpg",
+		image: "https://mcaze.ca/images/site/homepage-hero-mcaze-team.webp",
 		dateKey: "data.blogs.4.date",
 		categoryKey: "data.blogs.4.category",
 		titleKey: "data.blogs.4.title",
