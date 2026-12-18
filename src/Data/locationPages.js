@@ -126,10 +126,23 @@ export const locationPages = {
                 heading: "SEO-ready from the foundation",
                 body: "Page titles, headings, internal links, service pages, and performance basics are planned alongside the design instead of patched in later.",
             },
+            {
+                heading: "Designed to convert, not just to look good",
+                body: "A high converting website turns more of the traffic you already have into calls and inquiries. We structure every page around one clear action: a visible phone number, short forms, click-to-call on mobile, and trust proof — reviews, real photos, and credentials — placed where visitors make their decision. Conversion improvements compound with SEO, because every ranking you earn becomes worth more.",
+            },
+            {
+                heading: "What makes a website high converting?",
+                body: "Clarity and speed. Visitors decide within seconds whether your business does what they need, serves their area, and can be trusted. High converting websites answer those three questions right away, load fast on phones, and make the next step — call, book, or request a quote — impossible to miss.",
+            },
+            {
+                heading: "Can conversion improve without a full redesign?",
+                body: "Yes. Many Toronto websites convert better after focused fixes: a clearer headline and offer, stronger calls to action, faster mobile loading, and service pages that match what customers search for. When the foundation itself is dated, a planned redesign protects your rankings while the new structure lifts conversion.",
+            },
         ],
         links: [
             { label: "Website Design Barrie", href: "/services/website-design-barrie" },
             { label: "SEO Agency Toronto", href: "/seo-agency-toronto" },
+            { label: "Website Redesign Toronto", href: "/website-redesign-toronto" },
             { label: "Free Growth Check", href: "/growth-check" },
         ],
     },
@@ -153,7 +166,9 @@ export const locationPages = {
         ],
         links: [
             { label: "Meta Ads Management", href: "/services/meta-ads-management" },
-            { label: "Website Design Barrie", href: "/services/website-design-barrie" },
+            { label: "Facebook Ads Agency Toronto", href: "/facebook-ads-agency-toronto" },
+            { label: "Meta Ads Agency Brampton", href: "/meta-ads-agency-brampton" },
+            { label: "Meta Ads Agency Markham", href: "/meta-ads-agency-markham" },
             { label: "Free Growth Check", href: "/growth-check" },
         ],
     },
@@ -225,6 +240,128 @@ export const locationPages = {
         links: [
             { label: "Meta Ads Management", href: "/services/meta-ads-management" },
             { label: "Meta Ads Agency Toronto", href: "/meta-ads-agency-toronto" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },    "facebook-ads-agency-toronto": {
+        path: "/facebook-ads-agency-toronto",
+        title: "Facebook Ads Agency Toronto | Facebook Ads Management",
+        description:
+            "Facebook Ads management for Toronto businesses: campaign setup, GTA audience targeting, creative testing, and retargeting that turns scrollers into calls and inquiries.",
+        eyebrow: "Toronto Facebook Ads",
+        intro:
+            "A Facebook Ads agency builds and manages paid campaigns on Facebook that put your offer in front of the Toronto customers most likely to act. Rav Link plans, launches, and improves Facebook campaigns for GTA businesses — campaign setup, audience targeting, ad creative, and retargeting — with tracking that shows which ads produce real calls and inquiries.",
+        sections: [
+            {
+                heading: "Setup, creative, and tracking from day one",
+                body: "We start with the offer and the landing page, then build campaigns around one clear goal — leads, calls, or bookings. Ad creative is tested in small, controlled rounds so budget moves toward the messages and formats your audience actually responds to, and tracking is set up before launch so every result can be measured.",
+            },
+            {
+                heading: "GTA targeting and retargeting that keeps working",
+                body: "We target by Toronto neighbourhood and GTA service area, age, interests, and behaviour, then layer in custom audiences from your website visitors and customer lists. Retargeting brings back the people who looked but did not act, so your business stays in front of warm prospects until they are ready.",
+            },
+        ],
+        links: [
+            { label: "Meta Ads Management", href: "/services/meta-ads-management" },
+            { label: "Meta Ads Agency Toronto", href: "/meta-ads-agency-toronto" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "seo-agency-simcoe-county": {
+        path: "/seo-agency-simcoe-county",
+        title: "SEO Agency Simcoe County | Local SEO Services",
+        description:
+            "SEO services for Simcoe County businesses in Barrie, Innisfil, Orillia, Midland, Collingwood, and Wasaga Beach — stronger local rankings, service pages, and lead-focused websites.",
+        eyebrow: "Simcoe County SEO",
+        intro:
+            "Businesses in Simcoe County sell into several local markets at once — Barrie, Innisfil, Orillia, Midland, Collingwood, and Wasaga Beach. Rav Link builds SEO around the towns you actually serve, with service pages, Google Maps visibility, and content that matches how county customers search.",
+        sections: [
+            {
+                heading: "One county, several local markets",
+                body: "Each town in Simcoe County has its own search behaviour: seasonal demand in Wasaga Beach and Collingwood, growing suburbs in Innisfil, steady service demand in Barrie and Orillia. We structure pages and local signals around those differences instead of relying on one thin page for the whole county.",
+            },
+            {
+                heading: "From county-wide visibility to local leads",
+                body: "Rankings only matter when they turn into calls and inquiries. We connect your service pages, Maps presence, and calls to action so visitors from every town you serve find a clear next step.",
+            },
+        ],
+        links: [
+            { label: "SEO Services Barrie", href: "/services/seo-barrie" },
+            { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
+            { label: "Google Maps SEO", href: "/services/google-maps-seo" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "google-maps-seo-vaughan": {
+        path: "/google-maps-seo-vaughan",
+        title: "Google Maps SEO Vaughan | Rank Higher in Local Map Results",
+        description:
+            "Google Maps SEO for Vaughan businesses: Google Business Profile optimization, reviews, and local visibility that helps nearby customers find you first.",
+        eyebrow: "Vaughan Google Maps SEO",
+        intro:
+            "When Vaughan customers search for a nearby service, Google Maps decides which businesses they see first. Rav Link improves your Google Business Profile and local signals — the right category, complete details, current photos, and a steady flow of reviews — so your business shows up where Vaughan buyers are looking.",
+        sections: [
+            {
+                heading: "Built for how Vaughan customers search",
+                body: "Woodbridge, Maple, Thornhill, Concord, and Kleinburg each bring their own demand. We set your profile categories and services to match the work you want in the areas you serve, and align your website pages with the same local intent.",
+            },
+            {
+                heading: "Reviews and details that build trust",
+                body: "A steady flow of recent reviews, thoughtful replies, and business details that stay consistent everywhere help both Google and customers choose you with confidence.",
+            },
+        ],
+        links: [
+            { label: "Google Maps SEO", href: "/services/google-maps-seo" },
+            { label: "SEO Agency Vaughan", href: "/seo-agency-vaughan" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "meta-ads-agency-markham": {
+        path: "/meta-ads-agency-markham",
+        title: "Meta Ads Agency Markham | Facebook & Instagram Ads Management",
+        description:
+            "Meta Ads management for Markham businesses that need targeted Facebook and Instagram campaigns, creative testing, and clear lead tracking.",
+        eyebrow: "Markham Meta Ads",
+        intro:
+            "Markham businesses compete for attention across Facebook and Instagram every day. Rav Link manages Meta Ads campaigns built around your service area, your offer, and measurable lead actions — not vanity metrics — so ad spend turns into calls, bookings, and inquiries.",
+        sections: [
+            {
+                heading: "Campaigns built around Markham buyers",
+                body: "We structure campaigns by audience, neighbourhood, and offer, then test creative angles against each other so budget moves toward the ads that produce real inquiries from Markham and the surrounding York Region market.",
+            },
+            {
+                heading: "Connected to your website and follow-up",
+                body: "Ads only work when the landing page and follow-up process do their part. We align targeting, page messaging, and lead tracking so you can see exactly which campaigns produce customers.",
+            },
+        ],
+        links: [
+            { label: "Meta Ads Management", href: "/services/meta-ads-management" },
+            { label: "Meta Ads Agency Toronto", href: "/meta-ads-agency-toronto" },
+            { label: "Meta Ads Agency Mississauga", href: "/meta-ads-agency-mississauga" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "meta-ads-agency-mississauga": {
+        path: "/meta-ads-agency-mississauga",
+        title: "Meta Ads Agency Mississauga | Facebook & Instagram Ads Management",
+        description:
+            "Meta Ads management for Mississauga businesses that need targeted Facebook and Instagram campaigns, creative testing, and clear lead tracking.",
+        eyebrow: "Mississauga Meta Ads",
+        intro:
+            "Mississauga businesses compete for attention across Facebook and Instagram every day. Rav Link manages Meta Ads campaigns built around your service area, your offer, and measurable lead actions — not vanity metrics — so ad spend turns into calls, bookings, and inquiries.",
+        sections: [
+            {
+                heading: "Campaigns built around Mississauga buyers",
+                body: "We structure campaigns by audience, neighbourhood, and offer, then test creative angles against each other so budget moves toward the ads that produce real inquiries from Mississauga and the surrounding Peel Region market.",
+            },
+            {
+                heading: "Connected to your website and follow-up",
+                body: "Ads only work when the landing page and follow-up process do their part. We align targeting, page messaging, and lead tracking so you can see exactly which campaigns produce customers.",
+            },
+        ],
+        links: [
+            { label: "Meta Ads Management", href: "/services/meta-ads-management" },
+            { label: "Meta Ads Agency Toronto", href: "/meta-ads-agency-toronto" },
+            { label: "Meta Ads Agency Markham", href: "/meta-ads-agency-markham" },
             { label: "Free Growth Check", href: "/growth-check" },
         ],
     },

@@ -167,6 +167,15 @@ export const seoConfig = {
         ogDescription: "Practice-area SEO and local visibility for Barrie law firms.",
         ogImage: DEFAULT_OG_IMAGE,
     },
+    googleMapsSeo: {
+        title: "Google Maps SEO Toronto | Google Business Profile Optimization | Rav Link Inc.",
+        description:
+            "Google Maps SEO services: Google Business Profile optimization, the right category, review strategy, and stronger local rankings for Toronto, GTA, and Ontario businesses.",
+        canonical: canonical("/services/google-maps-seo"),
+        ogTitle: "Google Maps SEO Services",
+        ogDescription: "Google Business Profile optimization and Maps ranking support for local businesses.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
     caseStudies: {
         title: "Case Studies | Rav Link Digital Marketing Results",
         description:

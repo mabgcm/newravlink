@@ -60,6 +60,11 @@ function PageRoutes() {
             <Route path="contractor-marketing-ontario" element={<LocationLandingPage />} />
             <Route path="website-redesign-toronto" element={<LocationLandingPage />} />
             <Route path="meta-ads-agency-brampton" element={<LocationLandingPage />} />
+            <Route path="facebook-ads-agency-toronto" element={<LocationLandingPage />} />
+            <Route path="seo-agency-simcoe-county" element={<LocationLandingPage />} />
+            <Route path="google-maps-seo-vaughan" element={<LocationLandingPage />} />
+            <Route path="meta-ads-agency-markham" element={<LocationLandingPage />} />
+            <Route path="meta-ads-agency-mississauga" element={<LocationLandingPage />} />
             <Route path="404_page" element={<NotFoundPage />} />
             <Route path="*" element={<NotFoundPage />} />
         </Routes>

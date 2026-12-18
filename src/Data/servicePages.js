@@ -46,6 +46,7 @@ export const servicePages = {
             { label: "SEO Agency Barrie", href: "/seo-agency-barrie" },
             { label: "Link Building Barrie", href: "/services/link-building-barrie" },
             { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
+            { label: "Google Maps SEO", href: "/services/google-maps-seo" },
         ],
     },
     "website-design-barrie": {
@@ -281,6 +282,7 @@ export const servicePages = {
             { label: "SEO Services Barrie", href: "/services/seo-barrie" },
             { label: "Link Building Barrie", href: "/services/link-building-barrie" },
             { label: "SEO Agency Barrie", href: "/seo-agency-barrie" },
+            { label: "Google Maps SEO", href: "/services/google-maps-seo" },
         ],
     },
     "legal-seo-barrie": {
@@ -331,6 +333,55 @@ export const servicePages = {
             { label: "SEO Services Barrie", href: "/services/seo-barrie" },
             { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
             { label: "Link Building Barrie", href: "/services/link-building-barrie" },
+        ],
+    },    "google-maps-seo": {
+        seoKey: "googleMapsSeo",
+        path: "/services/google-maps-seo",
+        eyebrow: "Google Maps SEO",
+        title: "Google Maps SEO Services",
+        intro:
+            "Google Maps SEO improves where your business appears in Google Maps and the local pack when nearby customers search for what you do. Rav Link optimizes Google Business Profiles for businesses across Toronto, the GTA, and Ontario — the right primary category, complete services and photos, a steady review flow, and website pages that match local searches.",
+        image: "/assets/images/google-maps-local-seo-toronto.jpg",
+        benefitsTitle: "A profile that earns its place in the map pack",
+        benefits: [
+            "Set the right primary category and services, so Google matches your profile to the searches that bring buyers.",
+            "Complete every part of your profile — hours, photos, attributes, and questions — so customers find clear, current details.",
+            "Build a steady, honest flow of recent reviews, with replies that show how well you treat customers.",
+            "Keep your business name, address, and phone number consistent everywhere, and align your website pages with your Maps presence.",
+        ],
+        processTitle: "How Google Maps SEO works",
+        process: [
+            "Audit your Google Business Profile, current Map positions, reviews, and the competitors showing above you.",
+            "Fix your category, services, photos, and business details so the profile matches real search demand.",
+            "Build your review flow and align your website's local pages and internal links with the same services and areas.",
+            "Track Map pack positions, calls, and direction requests so progress is visible month to month.",
+        ],
+        faqs: [
+            {
+                question: "What is Google Maps SEO?",
+                answer:
+                    "Google Maps SEO is the work of improving how your business appears in Google Maps and the local pack: your Google Business Profile, categories, reviews, photos, and the local pages on your website. It helps nearby customers find and choose you at the moment they are ready to call.",
+            },
+            {
+                question: "What are the main Google Maps ranking factors?",
+                answer:
+                    "Google ranks local results mainly on relevance (how well your profile matches the search), distance (how close you are to the searcher), and prominence (how well known and trusted your business looks). Distance is fixed, but relevance and prominence can both be improved — and a better local ranking cannot be bought.",
+            },
+            {
+                question: "Why does my primary category matter so much?",
+                answer:
+                    "Your primary Google Business Profile category is one of the strongest signals for which searches your business appears in. A category that is too broad, too vague, or describes what you wish you did instead of what you actually do will quietly hold back your Maps visibility.",
+            },
+            {
+                question: "How long does it take to rank higher on Google Maps?",
+                answer:
+                    "Profile fixes such as the right category and complete details can improve visibility within weeks. Stronger positions in competitive areas usually build over three to six months of steady reviews, consistent details, and supporting local pages.",
+            },
+        ],
+        related: [
+            { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
+            { label: "SEO Services Barrie", href: "/services/seo-barrie" },
+            { label: "Google Maps SEO Vaughan", href: "/google-maps-seo-vaughan" },
         ],
     },
 };
