@@ -7,7 +7,7 @@ export const servicePages = {
         eyebrow: "Local SEO",
         title: "SEO Services in Barrie for Local Businesses",
         intro:
-            "Rav Link helps Barrie and Simcoe County businesses improve organic visibility with practical SEO strategy, better website structure, and content built around real search intent.",
+            "Rav Link helps Barrie and Simcoe County businesses improve organic visibility with practical SEO strategy, better website structure, and content built around real search intent. Every page, heading, and internal link is planned around the searches Barrie customers actually use — from broad terms like SEO Barrie to the specific service they are ready to buy.",
         image: "/assets/images/local.jpg",
         benefitsTitle: "SEO support built for local demand",
         benefits: [
@@ -15,6 +15,8 @@ export const servicePages = {
             "Fix technical and on-page issues that keep important pages from performing.",
             "Build service content that explains your offer clearly and earns qualified leads.",
             "Strengthen internal links, metadata, and conversion paths across the site.",
+            "Build local signals that support Barrie rankings, including location pages, consistent business details, and Google Business Profile alignment.",
+            "Add dedicated pages for each priority service and area, so every important search has a page built to answer it.",
         ],
         processTitle: "How the SEO process works",
         process: [
@@ -22,6 +24,8 @@ export const servicePages = {
             "Map priority pages for services, locations, and commercial search intent.",
             "Improve metadata, headings, content depth, internal links, and technical basics.",
             "Track rankings, leads, and search performance so the strategy keeps improving.",
+            "Strengthen local signals month over month: related service pages, internal links, and location content that reinforce each other.",
+            "Review search data regularly and expand the pages and topics that are gaining impressions and clicks.",
         ],
         faqs: [
             {
@@ -39,6 +43,21 @@ export const servicePages = {
                 answer:
                     "Yes. Service businesses often benefit from clear service pages, location targeting, Google Business Profile alignment, and content that answers buyer questions.",
             },
+            {
+                question: "What is included in SEO services in Barrie?",
+                answer:
+                    "A Barrie SEO engagement typically includes a website and visibility audit, keyword mapping for your services and service areas, on-page and technical improvements, local signal work, new or improved service content, internal linking, and monthly tracking of rankings, traffic, and leads.",
+            },
+            {
+                question: "What is the difference between SEO and local SEO?",
+                answer:
+                    "SEO improves your organic rankings on Google in general, while local SEO focuses on searches with local intent — such as SEO Barrie or a service 'near me' — and on visibility in Google Maps and the local results. Most Barrie businesses need both working together, which is why this service works alongside our Local SEO Barrie page.",
+            },
+            {
+                question: "How much do SEO services in Barrie cost?",
+                answer:
+                    "Cost depends on your market, your competition, and how many services and locations you want to target. We start with a free growth check and scope the work clearly before anything begins, so you know exactly what is included.",
+            },
         ],
         related: [
             { label: "Website Design Barrie", href: "/services/website-design-barrie" },
@@ -47,6 +66,7 @@ export const servicePages = {
             { label: "Link Building Barrie", href: "/services/link-building-barrie" },
             { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
             { label: "Google Maps SEO", href: "/services/google-maps-seo" },
+            { label: "SEO Agency Simcoe County", href: "/seo-agency-simcoe-county" },
         ],
     },
     "website-design-barrie": {

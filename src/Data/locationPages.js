@@ -218,6 +218,42 @@ export const locationPages = {
             { label: "SEO Agency Toronto", href: "/seo-agency-toronto" },
             { label: "Free Growth Check", href: "/growth-check" },
         ],
+        tr: {
+            title: "Toronto Web Sitesi Yenileme | Sitenizi Dönüşüme Uygun Yeniden İnşa Edin",
+            description:
+                "Toronto işletmeleri için, mevcut Google sıralamalarını kaybetmeden eski görünen, yavaş yüklenen veya ziyaretçiyi müşteriye dönüştüremeyen siteleri yenileyen web sitesi yenileme hizmetleri.",
+            eyebrow: "Toronto Web Sitesi Yenileme",
+            intro:
+                "Web sitesi yenileme; sitenizin tasarımını, yapısını ve mesajını, bugüne kadar kazandığınız arama sıralamalarını koruyarak yeniden inşa eder. Rav Link, Toronto işletmelerinin web sitelerini daha hızlı yüklenen, teklifi net anlatan ve daha fazla ziyaretçiyi aramaya ve talebe dönüştüren bir yapıyla yeniler.",
+            headline: "Sıralamanızı kaybetmeden sitenizi yenileyin",
+            supportTitle: "Rav Link nasıl yardımcı olur?",
+            supportItems: [
+                "Yenileme öncesi SEO ve içerik denetimi",
+                "URL yapısı, yönlendirmeler ve içerik taşıma planı",
+                "Dönüşüm odaklı sayfa yapısı ve aksiyon çağrıları",
+                "Lansman sonrası takip ve performans raporlama",
+            ],
+            sections: [
+                {
+                    heading: "Sıralamanızı kaybetmeden yenileme",
+                    body: "Dikkatsiz bir yeniden inşa, yılların SEO emeğini silebilir. Lansmandan önce URL yapısını, yönlendirmeleri, meta verileri ve içerik taşımayı planlarız; böylece yenilenen siteniz Google görünürlüğünü korur ve onu büyütecek daha güçlü bir yapıya kavuşur.",
+                },
+                {
+                    heading: "Sadece yeni görünmek için değil, dönüştürmek için",
+                    body: "Yenileme talepleri genelde 'sitemiz eskidi' diye başlar ama asıl sorun çoğu zaman dönüşümdür: belirsiz hizmetler, zayıf aksiyon çağrıları ve güven unsurlarının eksikliği. Ziyaretçilerin yapmasını istediğiniz eylemler etrafında yeniden inşa ederiz ve iyileşmeyi kanıtlayacak takibi kurarız.",
+                },
+            ],
+            relatedTitle: "İlgili hizmetleri inceleyin",
+            links: [
+                { label: "Toronto Web Tasarım", href: "/website-design-toronto" },
+                { label: "Toronto SEO Ajansı", href: "/seo-agency-toronto" },
+                { label: "Ücretsiz Büyüme Analizi", href: "/growth-check" },
+            ],
+            ctaTitle: "Bir sonraki lokal büyüme adımınızı planlayın",
+            ctaBody:
+                "Rav Link, Ontario ve Greater Toronto Area genelindeki işletmelere uzaktan ve yerinde destek verir. Hizmet bölgenizi ve hedeflerinizi paylaşın; sizin için en doğru sonraki adımı netleştirelim.",
+            ctaLink: "Görüşme başlatın",
+        },
     },
     "meta-ads-agency-brampton": {
         path: "/meta-ads-agency-brampton",
@@ -242,6 +278,42 @@ export const locationPages = {
             { label: "Meta Ads Agency Toronto", href: "/meta-ads-agency-toronto" },
             { label: "Free Growth Check", href: "/growth-check" },
         ],
+        tr: {
+            title: "Brampton Meta Reklam Ajansı | Facebook ve Instagram Reklam Yönetimi",
+            description:
+                "Brampton işletmeleri için hedefli Facebook ve Instagram kampanyaları, kreatif testler ve net lead takibi sunan Meta Ads yönetimi.",
+            eyebrow: "Brampton Meta Ads",
+            intro:
+                "Brampton işletmeleri her gün Facebook ve Instagram'da dikkat çekmek için yarışıyor. Rav Link, hizmet bölgenize, teklifinize ve ölçülebilir lead eylemlerine göre kurulan Meta Ads kampanyalarını yönetir — gösteriş metriklerine değil, aramalara, rezervasyonlara ve taleplere dönüşen reklam harcamalarına odaklanır.",
+            headline: "Brampton müşterisine ulaşan Facebook ve Instagram reklamları",
+            supportTitle: "Rav Link nasıl yardımcı olur?",
+            supportItems: [
+                "Hedef kitle ve hizmet bölgesi hedeflemesi",
+                "Reklam kreatifi testleri ve bütçe optimizasyonu",
+                "Yeniden pazarlama kampanyaları",
+                "Lead takibi ve anlaşılır aylık raporlama",
+            ],
+            sections: [
+                {
+                    heading: "Brampton müşterisine göre kurulan kampanyalar",
+                    body: "Kampanyaları hedef kitleye, mahalleye ve teklife göre yapılandırır, kreatif açıları birbirine karşı test ederiz; böylece bütçe, Brampton ve çevresindeki Peel Region pazarından gerçek talep üreten reklamlara kayar.",
+                },
+                {
+                    heading: "Web siteniz ve takip sürecinizle birlikte çalışır",
+                    body: "Reklamlar ancak açılış sayfası ve takip süreci üzerine düşeni yaptığında sonuç verir. Hedeflemeyi, sayfa mesajını ve lead takibini hizalarız; böylece hangi kampanyaların müşteri getirdiğini net görürsünüz.",
+                },
+            ],
+            relatedTitle: "İlgili hizmetleri inceleyin",
+            links: [
+                { label: "Meta Ads Yönetimi", href: "/services/meta-ads-management" },
+                { label: "Toronto Meta Reklam Ajansı", href: "/meta-ads-agency-toronto" },
+                { label: "Ücretsiz Büyüme Analizi", href: "/growth-check" },
+            ],
+            ctaTitle: "Bir sonraki lokal büyüme adımınızı planlayın",
+            ctaBody:
+                "Rav Link, Ontario ve Greater Toronto Area genelindeki işletmelere uzaktan ve yerinde destek verir. Hizmet bölgenizi ve hedeflerinizi paylaşın; sizin için en doğru sonraki adımı netleştirelim.",
+            ctaLink: "Görüşme başlatın",
+        },
     },    "facebook-ads-agency-toronto": {
         path: "/facebook-ads-agency-toronto",
         title: "Facebook Ads Agency Toronto | Facebook Ads Management",
