@@ -593,6 +593,84 @@ export const locationPages = {
             ctaLink: "Görüşme başlatın",
         },
     },
+    "ai-receptionist-toronto": {
+        path: "/ai-receptionist-toronto",
+        title: "AI Receptionist Toronto | 24/7 AI Phone Answering",
+        description:
+            "AI receptionist services in Toronto: every call answered in your business's name, 24/7 — appointments booked, inquiries captured, and a summary of every call sent to you. For clinics, contractors, and offices across Toronto and the GTA.",
+        eyebrow: "Toronto AI Receptionist",
+        intro:
+            "An AI receptionist in Toronto answers your business calls in your name, day and night: it books appointments into your calendar, captures the details of every inquiry, and sends you a summary of each call. Rav Link sets up and manages AI receptionists for Toronto and GTA businesses — clinics, contractors, professional offices, salons, and home services — so the calls that arrive after hours, during a job, or while the front desk is busy turn into bookings instead of voicemail.",
+        sections: [
+            {
+                heading: "Why Toronto businesses miss the calls that matter",
+                body: "In the GTA, customers rarely leave a message and wait — they call the next business on the list. Calls get missed for ordinary reasons: the front desk is with a patient, the crew is on a roof in Scarborough, the office line rings during a meeting in North York, or the inquiry comes in at 9 p.m. from someone in Etobicoke comparing providers. An AI receptionist closes that gap: every call is answered within the first rings, in your name, using your services and your booking rules.",
+            },
+            {
+                heading: "Built for the industries Toronto runs on",
+                body: "Dental and medical clinics in Midtown and downtown, contractors covering jobs from Vaughan to Markham, law and accounting offices, real estate teams, salons and spas, and restaurants across the city all lose the same way: a ringing phone nobody can reach. The receptionist is trained on your business — your services, the prices you choose to share, your service areas, your hours — and handles each call the way your own front desk would.",
+            },
+            {
+                heading: "What does an AI receptionist do on a Toronto call?",
+                body: "It greets the caller in your business's name, answers everyday questions about hours, services, and location, books or reschedules appointments in your calendar, captures the name, number, and need behind every new inquiry, and transfers urgent calls to a person under rules you set. After each call you receive a summary and a transcript. It also answers your WhatsApp messages and website chat with the same knowledge, so customers hear one consistent voice.",
+            },
+            {
+                heading: "How much does an AI receptionist cost in Toronto?",
+                body: "Cost depends on your call volume and how much the receptionist handles for you. Packaged plans are usually priced by the minute or by the call; a managed setup is scoped to your business after a free growth check, so you see exactly what is included before anything begins. For most Toronto small businesses, the useful comparison is not the monthly fee — it is the value of the bookings that currently end at voicemail.",
+            },
+        ],
+        links: [
+            { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
+            { label: "SEO Agency Toronto", href: "/seo-agency-toronto" },
+            { label: "AI Receptionist Cost Guide", href: "/blog/ai-receptionist-cost-canada" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+        tr: {
+            title: "Toronto AI Resepsiyonist | 7/24 Yapay Zekâ Telefon Cevaplama",
+            description:
+                "Toronto'da AI resepsiyonist hizmetleri: her arama işletmenizin adıyla 7/24 cevaplanır; randevular alınır, talepler kaydedilir ve her aramanın özeti size gönderilir. Toronto ve GTA genelinde klinikler, ustalar ve ofisler için.",
+            eyebrow: "Toronto AI Resepsiyonist",
+            intro:
+                "Toronto'da bir AI resepsiyonist, işletme aramalarınızı gece gündüz adınızla cevaplar: randevuları takviminize işler, her talebin ayrıntılarını kaydeder ve her aramanın özetini size gönderir. Rav Link; Toronto ve GTA işletmeleri — klinikler, ustalar, profesyonel ofisler, salonlar ve ev hizmetleri — için AI resepsiyonistler kurar ve yönetir; böylece mesai sonrası, iş sırasında veya resepsiyon meşgulken gelen aramalar sesli mesaj yerine rezervasyona dönüşür.",
+            headline: "Her arama cevaplanır, her rezervasyon yakalanır",
+            supportTitle: "Rav Link nasıl yardımcı olur?",
+            supportItems: [
+                "İşletmenize özel eğitilmiş AI resepsiyonist kurulumu",
+                "Takviminize randevu ve rezervasyon",
+                "Her arama sonrası özet ve transkript",
+                "WhatsApp ve web sitesi sohbeti cevaplama",
+            ],
+            sections: [
+                {
+                    heading: "Toronto işletmeleri önemli aramaları neden kaçırıyor?",
+                    body: "GTA'da müşteriler nadiren mesaj bırakıp bekler; listedeki bir sonraki işletmeyi ararlar. Aramalar sıradan sebeplerle kaçar: resepsiyon bir hastayla ilgileniyordur, ekip Scarborough'da bir çatıdadır, ofis hattı North York'ta bir toplantı sırasında çalıyordur veya talep, Etobicoke'da sağlayıcıları karşılaştıran birinden saat 21.00'de geliyordur. AI resepsiyonist bu boşluğu kapatır: her arama ilk çalışlarda, sizin adınızla, hizmetleriniz ve rezervasyon kurallarınızla cevaplanır.",
+                },
+                {
+                    heading: "Toronto'nun döndüğü sektörler için inşa edildi",
+                    body: "Midtown ve downtown'daki diş ve sağlık klinikleri, Vaughan'dan Markham'a iş yapan ustalar, hukuk ve muhasebe ofisleri, emlak ekipleri, salonlar, spalar ve şehrin dört yanındaki restoranlar hep aynı şekilde kaybeder: kimsenin ulaşamadığı, çalan bir telefon. Resepsiyonist işletmeniz üzerine eğitilir — hizmetleriniz, paylaşmayı seçtiğiniz fiyatlar, hizmet bölgeleriniz, saatleriniz — ve her aramayı kendi resepsiyonunuz gibi karşılar.",
+                },
+                {
+                    heading: "AI resepsiyonist bir Toronto aramasında ne yapar?",
+                    body: "Arayanı işletmenizin adıyla karşılar; saatler, hizmetler ve konum hakkındaki günlük soruları cevaplar; randevuları takviminize işler veya yeniden planlar; her yeni talebin adını, numarasını ve ihtiyacını kaydeder; acil aramaları belirlediğiniz kurallarla bir kişiye aktarır. Her aramadan sonra bir özet ve transkript alırsınız. Aynı bilgiyle WhatsApp mesajlarınızı ve web sitesi sohbetinizi de cevaplar; müşteriler tutarlı tek bir ses duyar.",
+                },
+                {
+                    heading: "Toronto'da AI resepsiyonist ne kadara mal olur?",
+                    body: "Maliyet; arama hacminize ve resepsiyonistin sizin için ne kadarını üstlendiğine bağlıdır. Hazır paketler genellikle dakika veya arama başına fiyatlanır; yönetilen bir kurulum, ücretsiz büyüme analizinden sonra işletmenize göre planlanır, böylece başlamadan önce neyin dahil olduğunu tam olarak görürsünüz. Çoğu Toronto küçük işletmesi için faydalı karşılaştırma aylık ücret değil, şu anda sesli mesajda biten rezervasyonların değeridir.",
+                },
+            ],
+            relatedTitle: "İlgili hizmetleri inceleyin",
+            links: [
+                { label: "AI Resepsiyonist Hizmetleri", href: "/services/ai-receptionist" },
+                { label: "Toronto SEO Ajansı", href: "/seo-agency-toronto" },
+                { label: "AI Resepsiyonist Maliyet Rehberi", href: "/blog/ai-receptionist-cost-canada" },
+                { label: "Ücretsiz Büyüme Analizi", href: "/growth-check" },
+            ],
+            ctaTitle: "Bir sonraki lokal büyüme adımınızı planlayın",
+            ctaBody:
+                "Rav Link, Ontario ve Greater Toronto Area genelindeki işletmelere uzaktan ve yerinde destek verir. Hizmet bölgenizi ve hedeflerinizi paylaşın; sizin için en doğru sonraki adımı netleştirelim.",
+            ctaLink: "Görüşme başlatın",
+        },
+    },
 };
 
 export const getLocationSeo = (page) =>

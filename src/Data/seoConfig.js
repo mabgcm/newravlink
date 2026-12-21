@@ -185,6 +185,33 @@ export const seoConfig = {
         ogDescription: "Content planning, reels, and Meta management for Barrie and Simcoe County businesses.",
         ogImage: DEFAULT_OG_IMAGE,
     },
+    aiReceptionist: {
+        title: "AI Receptionist Services | 24/7 AI Phone Answering | Rav Link Inc.",
+        description:
+            "AI receptionist services for local businesses: every call answered in your name, 24/7 — appointments booked into your calendar, missed calls captured, and a summary of every call sent to you.",
+        canonical: canonical("/services/ai-receptionist"),
+        ogTitle: "AI Receptionist Services",
+        ogDescription: "24/7 AI phone answering, appointment booking, and call summaries for clinics, contractors, and offices.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
+    aiReceptionistDentalClinics: {
+        title: "AI Receptionist for Dental Clinics | Rav Link Inc.",
+        description:
+            "An AI receptionist for dental clinics: new-patient intake, cleanings and exams booked into your calendar, freed slots filled, and after-hours emergencies handled by your clinic's rules.",
+        canonical: canonical("/services/ai-receptionist-for-dental-clinics"),
+        ogTitle: "AI Receptionist for Dental Clinics",
+        ogDescription: "Patient calls answered 24/7, appointments booked, and emergencies triaged for dental clinics.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
+    aiReceptionistContractors: {
+        title: "AI Receptionist for Contractors & Home Services | Rav Link Inc.",
+        description:
+            "An AI receptionist for contractors and home services: job details captured on every call, estimates booked, emergencies escalated by your rules, and a summary texted after each call.",
+        canonical: canonical("/services/ai-receptionist-for-contractors"),
+        ogTitle: "AI Receptionist for Contractors",
+        ogDescription: "Never miss a job call again: 24/7 answering, job intake, and estimate booking for contractors.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
     caseStudies: {
         title: "Case Studies | Rav Link Digital Marketing Results",
         description:

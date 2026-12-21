@@ -2408,6 +2408,147 @@ Hayır. Hizmet bölgesi işletmeleri, sadece alan kiraladıkları şehirlerde de
 İşletmeniz birden çok şehre hizmet veriyor ve web siteniz onlara tek şehir gibi davranıyorsa, biri hariç her şehirde sıralamaları masada bırakıyorsunuz. [Ücretsiz büyüme analiziyle](https://ravlink.ca/growth-check) başlayın; şehirlerinizden hangilerinin önce sayfayı hak ettiğini birlikte haritalayalım.`),
     },
   },
+  "ai-receptionist-cost-canada": {
+    image: "/assets/images/blog-seo-analytics-dashboard.webp",
+    en: {
+      title: "How Much Does an AI Receptionist Cost in Canada?",
+      date: "December 21, 2026",
+      category: "AI Receptionist",
+      alt: "Business owner comparing AI receptionist pricing plans on a laptop",
+      quote:
+        "The right question is not what an AI receptionist costs. It is what the calls you are already missing cost you.",
+      blocks: parseArticleBlocks(`## The short answer
+
+In Canada, an AI receptionist costs about $29 to $499 a month on a self-serve plan, about $500 to $2,500 in setup plus a monthly retainer for a done-for-you build, and roughly $4,500 a month for a full-time human receptionist once salary, payroll taxes, and benefits are counted. What you actually pay depends less on the sticker price than on how the plan is metered — by the minute, by the call, or flat — and on how many calls your business really gets. This guide uses published prices checked in December 2026.
+
+## The three ways AI receptionists are priced
+
+### Pay per minute
+
+Most self-serve plans bundle a block of minutes — say 60, 250, or 1,000 a month — and charge for every minute beyond it, commonly $0.25 to $0.50 per extra minute. This model is predictable when your call volume is steady, and expensive when it is not: a busy month quietly becomes a bigger bill.
+
+### Pay per call
+
+Some providers charge for each answered call or each unique caller instead of talk time. Short calls cost you the same as long ones, which can be fair for quick booking calls and painful for detailed intake. Check what counts as a call: some plans bill spam and wrong numbers, others do not.
+
+### Flat monthly plans
+
+A smaller group of providers charge one flat rate, sometimes with unlimited calls. The bill never surprises you, but the entry price is higher, and fair-use limits can hide in the fine print. Flat pricing suits businesses whose call volume swings a lot from month to month.
+
+## What self-serve plans cost
+
+Entry plans run about $29 to $99 a month and typically include 60 to 250 minutes — enough for a quiet phone line, not a busy one. Mid-tier plans at $100 to $299 a month carry the volume most small businesses actually use, and upper plans reach $300 to $499. The honest way to compare them is at your real volume: price the same month — say 150 calls of three minutes each — on every plan, overage included. The cheapest sticker is rarely the cheapest month.
+
+## What a done-for-you AI receptionist costs
+
+Agencies that build and manage a custom receptionist usually charge a one-time setup of about $500 to $2,500, plus a monthly retainer of roughly $500 to $3,000. The difference buys the part self-serve plans leave to you: the receptionist is trained on your services, your prices, your booking rules, and your emergency procedures, tested with you before it goes live, and adjusted as your business changes. For businesses where a call needs judgment — a clinic's emergency rules, a contractor's pricing policy — that training is most of the value.
+
+## What a human receptionist costs
+
+A full-time receptionist in Canada costs roughly $4,500 a month fully loaded, once salary, payroll taxes, benefits, and equipment are counted — and one person still cannot cover nights, weekends, holidays, and sick days. Covering 24/7 with people takes more than two full-time hires. That gap is the entire reason AI receptionists exist: not to be cheaper per hour, but to make sure no call goes unanswered in the first place.
+
+## The hidden costs to check before you sign
+
+- Overage minutes beyond your plan's block, and the rate they are billed at
+- Setup or onboarding fees, which range from nothing to thousands on custom builds
+- Extra charges for additional phone numbers or locations
+- Whether calendar booking, call transfers, and languages are included or paid add-ons
+- What changes cost later: new services, new hours, new booking rules
+
+## What drives the price up or down
+
+Call volume is the biggest factor, followed by coverage hours — 24/7 costs more than business hours — and the depth of the work: answering FAQs is simple, while booking into your calendar, following intake rules, and escalating emergencies takes real setup. Languages, extra locations, and integrations with your calendar or customer software also move the price.
+
+## How to choose
+
+Start from your calls, not from a price list. Count a month of calls, note how many come after hours, and list what a good answer looks like for each type. If your calls are mostly hours, directions, and simple bookings, a self-serve plan may be all you need. If callers ask about your prices, your coverage, and your judgment — and the wrong answer costs you a customer — a receptionist trained on your business earns its higher price.
+
+### Is an AI receptionist cheaper than a human receptionist?
+
+On a monthly bill, yes, by a wide margin: even an upper-tier plan costs a fraction of one fully loaded salary. The fairer comparison includes coverage — the AI answers at 2 a.m. and on holidays without overtime — and what it cannot do: build the personal rapport a great human receptionist has with regulars. Many businesses end up with both: the AI catches every call, people handle the relationships.
+
+### Why do prices vary so much between providers?
+
+Because the products are not the same. One plan's 250 minutes with calendar booking and transfers is a different service from another's 250 minutes of message-taking. Providers also meter differently — minutes, calls, or unique callers — which makes sticker prices hard to compare until you price your own call volume on each.
+
+### Do AI receptionists charge for spam or wrong-number calls?
+
+It depends on the provider and the model. Per-minute plans usually bill only for connected talk time, while per-call plans may count every answered call. Ask before you sign, and ask how short calls — under 15 or 30 seconds — are treated.
+
+## What Rav Link charges
+
+We do not publish a single price, because the honest price depends on your call volume, your hours, and how much your receptionist needs to know. Our [AI receptionist service](https://ravlink.ca/services/ai-receptionist) is scoped to your business after a [free growth check](https://ravlink.ca/growth-check): you see exactly what is included — training, testing, booking rules, and management — before anything begins. If you are in the GTA, our [AI Receptionist Toronto](https://ravlink.ca/ai-receptionist-toronto) page explains how it works locally.`),
+    },
+    tr: {
+      title: "Kanada'da AI Resepsiyonist Ne Kadara Mal Olur?",
+      date: "21 Aralık 2026",
+      category: "AI Resepsiyonist",
+      alt: "Dizüstü bilgisayarda AI resepsiyonist fiyat planlarını karşılaştıran işletme sahibi",
+      quote:
+        "Doğru soru, bir AI resepsiyonistin ne kadara mal olduğu değil; zaten kaçırdığınız aramaların size ne kadara mal olduğudur.",
+      blocks: parseArticleBlocks(`## Kısa cevap
+
+Kanada'da bir AI resepsiyonist; hazır bir planda ayda yaklaşık 29 ila 499 dolar, anahtar teslim bir kurulumda yaklaşık 500 ila 2.500 dolar kurulum artı aylık bir yönetim ücreti, tam zamanlı bir insan resepsiyonistte ise maaş, bordro vergileri ve yan haklar sayıldığında kabaca ayda 4.500 dolara mal olur. Gerçekte ne ödeyeceğiniz; etiket fiyatından çok, planın nasıl ölçüldüğüne — dakika başına, arama başına veya sabit — ve işletmenizin gerçekte kaç arama aldığına bağlıdır. Bu rehber, Aralık 2026'da kontrol edilen yayınlanmış fiyatları kullanır.
+
+## AI resepsiyonistlerin üç ücretlendirme şekli
+
+### Dakika başına ödeme
+
+Hazır planların çoğu bir dakika bloğu içerir — örneğin ayda 60, 250 veya 1.000 dakika — ve ötesindeki her dakikayı, genellikle dakika başına 0,25 ila 0,50 dolar arasında ücretlendirir. Bu model, arama hacminiz istikrarlıysa öngörülebilirdir; değilse pahalıdır: yoğun bir ay, sessizce daha büyük bir faturaya dönüşür.
+
+### Arama başına ödeme
+
+Bazı sağlayıcılar konuşma süresi yerine cevaplanan arama veya benzersiz arayan başına ücret alır. Kısa aramalar uzunlarla aynı tutar; bu, hızlı rezervasyon aramaları için adil, ayrıntılı bilgi alma için acı verici olabilir. Neyin arama sayıldığını kontrol edin: bazı planlar spam ve yanlış numaraları faturalandırır, bazıları faturalandırmaz.
+
+### Sabit aylık planlar
+
+Daha küçük bir sağlayıcı grubu, bazen sınırsız aramayla tek bir sabit ücret alır. Fatura sizi hiç şaşırtmaz ama giriş fiyatı daha yüksektir ve adil kullanım sınırları ince yazılarda saklanabilir. Sabit fiyatlandırma, arama hacmi aydan aya çok dalgalanan işletmelere uygundur.
+
+## Hazır planlar ne kadara mal olur?
+
+Giriş planları ayda yaklaşık 29 ila 99 dolar arasındadır ve genellikle 60 ila 250 dakika içerir; sakin bir telefon hattı için yeterli, yoğun bir hat için değil. Ayda 100 ila 299 dolar arasındaki orta kademe planlar, çoğu küçük işletmenin gerçekten kullandığı hacmi taşır; üst planlar 300 ila 499 dolara ulaşır. Bunları karşılaştırmanın dürüst yolu gerçek hacminizdir: aynı ayı — diyelim üçer dakikalık 150 arama — aşım ücreti dahil her planda fiyatlayın. En ucuz etiket, nadiren en ucuz aydır.
+
+## Anahtar teslim bir AI resepsiyonist ne kadara mal olur?
+
+Özel bir resepsiyonist kuran ve yöneten ajanslar genellikle yaklaşık 500 ila 2.500 dolar arasında tek seferlik bir kurulum ve kabaca 500 ila 3.000 dolar arasında aylık bir yönetim ücreti alır. Fark, hazır planların size bıraktığı kısmı satın alır: resepsiyonist; hizmetleriniz, fiyatlarınız, rezervasyon kurallarınız ve acil durum prosedürleriniz üzerine eğitilir, yayına girmeden önce sizinle test edilir ve işletmeniz değiştikçe ayarlanır. Bir aramanın muhakeme gerektirdiği işletmelerde — bir kliniğin acil durum kuralları, bir ustanın fiyat politikası — değerin çoğu bu eğitimdir.
+
+## İnsan resepsiyonist ne kadara mal olur?
+
+Kanada'da tam zamanlı bir resepsiyonist; maaş, bordro vergileri, yan haklar ve ekipman sayıldığında kabaca ayda 4.500 dolara mal olur ve tek bir kişi yine de geceleri, hafta sonlarını, tatilleri ve hastalık günlerini karşılayamaz. 7/24 kapsama insanlarla iki tam zamanlı çalışandan fazlasını gerektirir. AI resepsiyonistlerin var olma sebebi tam olarak bu boşluktur: saat başına daha ucuz olmak değil, hiçbir aramanın cevapsız kalmamasını sağlamak.
+
+## İmzalamadan önce bakmanız gereken gizli maliyetler
+
+- Planınızın bloğunu aşan dakikalar ve faturalandırıldıkları oran
+- Kurulum veya başlangıç ücretleri; özel kurulumlarda sıfırdan binlerce dolara kadar değişir
+- Ek telefon numaraları veya konumlar için ek ücretler
+- Takvim rezervasyonu, arama aktarma ve dillerin dahil mi yoksa ücretli ekler mi olduğu
+- Sonraki değişikliklerin maliyeti: yeni hizmetler, yeni saatler, yeni rezervasyon kuralları
+
+## Fiyatı ne yükseltir, ne düşürür?
+
+En büyük etken arama hacmidir; ardından kapsama saatleri gelir — 7/24, mesai saatlerinden pahalıdır — ve işin derinliği: SSS cevaplamak basittir; takviminize rezervasyon yapmak, bilgi alma kurallarını izlemek ve acil durumları yükseltmek gerçek kurulum ister. Diller, ek konumlar ve takviminiz ya da müşteri yazılımınızla entegrasyonlar da fiyatı etkiler.
+
+## Nasıl seçilir?
+
+Bir fiyat listesinden değil, aramalarınızdan başlayın. Bir aylık aramaları sayın, kaçının mesai sonrası geldiğini not edin ve her tür için iyi bir cevabın nasıl göründüğünü listeleyin. Aramalarınız çoğunlukla saatler, yol tarifi ve basit rezervasyonlarsa hazır bir plan ihtiyacınız olan her şey olabilir. Arayanlar fiyatlarınızı, kapsamınızı ve muhakemenizi soruyorsa — ve yanlış bir cevap size bir müşteriye mal oluyorsa — işletmeniz üzerine eğitilmiş bir resepsiyonist, yüksek fiyatını hak eder.
+
+### AI resepsiyonist, insan resepsiyonistten ucuz mu?
+
+Aylık faturada evet, açık ara: üst kademe bir plan bile tam yüklü tek bir maaşın küçük bir kısmına mal olur. Daha adil karşılaştırma kapsamayı da içerir — AI saat 02.00'de ve tatillerde fazla mesai olmadan cevap verir — ve yapamadığını: harika bir insan resepsiyonistin müdavimlerle kurduğu kişisel bağ. Birçok işletme sonunda ikisine birden sahip olur: AI her aramayı yakalar, insanlar ilişkileri yönetir.
+
+### Fiyatlar sağlayıcılar arasında neden bu kadar değişiyor?
+
+Çünkü ürünler aynı değil. Bir planın takvim rezervasyonu ve aktarmalı 250 dakikası, diğerinin 250 dakikalık mesaj alma hizmetinden farklı bir hizmettir. Sağlayıcılar ayrıca farklı ölçer — dakika, arama veya benzersiz arayan — bu da kendi arama hacminizi her birinde fiyatlayana kadar etiket fiyatlarını karşılaştırmayı zorlaştırır.
+
+### AI resepsiyonistler spam veya yanlış numara aramalarını ücretlendirir mi?
+
+Sağlayıcıya ve modele bağlıdır. Dakika başına planlar genellikle yalnızca bağlı konuşma süresini faturalandırır; arama başına planlar her cevaplanan aramayı sayabilir. İmzalamadan önce sorun ve kısa aramaların — 15 veya 30 saniyenin altında — nasıl ele alındığını sorun.
+
+## Rav Link ne ücret alıyor?
+
+Tek bir fiyat yayınlamıyoruz; çünkü dürüst fiyat, arama hacminize, saatlerinize ve resepsiyonistinizin ne kadar bilmesi gerektiğine bağlıdır. [AI resepsiyonist hizmetimiz](https://ravlink.ca/services/ai-receptionist), [ücretsiz büyüme analizinden](https://ravlink.ca/growth-check) sonra işletmenize göre planlanır: başlamadan önce neyin dahil olduğunu — eğitim, test, rezervasyon kuralları ve yönetim — tam olarak görürsünüz. GTA'daysanız [Toronto AI Resepsiyonist](https://ravlink.ca/ai-receptionist-toronto) sayfamız, sistemin yerelde nasıl çalıştığını açıklar.`),
+    },
+  },
 };
 
 const getArticleGroup = (slug) => articles[slug] || null;

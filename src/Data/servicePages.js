@@ -472,6 +472,187 @@ export const servicePages = {
             { label: "Pricing", href: "/pricing" },
         ],
     },
+    "ai-receptionist": {
+        seoKey: "aiReceptionist",
+        path: "/services/ai-receptionist",
+        eyebrow: "AI Receptionist",
+        title: "AI Receptionist Services for Local Businesses",
+        intro:
+            "An AI receptionist answers your business phone in your name, 24 hours a day: it books appointments into your calendar, captures the calls you would have missed, answers everyday questions from your own business information, and sends you a summary of every call. Rav Link sets up and manages AI receptionists for clinics, contractors, and offices across Toronto, the GTA, and Ontario — one front desk answering your phone, your WhatsApp, and your website chat.",
+        image: "/assets/images/service1.jpeg",
+        benefitsTitle: "Every call answered, every lead captured",
+        benefits: [
+            "Answers every call in your business's name, 24/7 — nights, weekends, and holidays included, with no busy signal and no voicemail.",
+            "Books, reschedules, and confirms appointments directly in your calendar while the caller is still on the line.",
+            "Sends you a clear summary — and a full transcript — after every call, so nothing a customer said gets lost.",
+            "Captures the calls you used to miss: after-hours inquiries, overflow during busy periods, and calls that came in while your team was with another customer.",
+            "Answers everyday questions from your own business information: hours, services, the prices you choose to share, directions, and policies.",
+            "Transfers urgent or complex calls to a real person, or takes a detailed message when a human should handle it.",
+            "Greets callers in the language they use, so multilingual customers are served without a second phone line.",
+            "Answers WhatsApp messages and website chat with the same knowledge, so your front desk speaks with one voice on every channel.",
+        ],
+        processTitle: "How your AI receptionist is set up",
+        process: [
+            "Discovery: we learn how your calls come in, what callers usually ask, and which calls should always reach a person.",
+            "Training: the receptionist is trained on your services, prices, FAQs, booking rules, and tone — it only says what your business has approved.",
+            "Test calls: you call it yourself, listen, and adjust the greeting, questions, and booking rules until it sounds like your front desk.",
+            "Go live: your number forwards to the receptionist full-time or as overflow, and you receive summaries from the first call onward.",
+        ],
+        faqs: [
+            {
+                question: "Does an AI receptionist sound human?",
+                answer:
+                    "It speaks in a natural voice, greets callers in your business's name, and follows the wording you approve. Callers are told they are speaking with your virtual assistant, and the focus stays on helping them quickly and politely.",
+            },
+            {
+                question: "What happens with urgent or complicated calls?",
+                answer:
+                    "You set the rules in advance. Urgent calls can be transferred straight to you or your on-call person, and anything the receptionist is not approved to answer becomes a detailed message sent to you right away.",
+            },
+            {
+                question: "Does it work after hours?",
+                answer:
+                    "Yes. Nights, weekends, and holidays are exactly where it earns its keep: the caller reaches a helpful answer instead of voicemail, and you start the morning with booked appointments instead of missed calls.",
+            },
+            {
+                question: "What does setup involve?",
+                answer:
+                    "We learn your services, prices, FAQs, and booking rules, train the receptionist on them, and run test calls with you before it goes live. Most of the work is ours — you review and approve how it speaks for your business.",
+            },
+            {
+                question: "Can it use our existing phone number?",
+                answer:
+                    "Yes. Your number stays yours. Calls forward to the receptionist either all the time or only when your line is busy or unanswered — whichever fits how your team works.",
+            },
+            {
+                question: "Can it answer WhatsApp and website chat too?",
+                answer:
+                    "Yes. The same front desk can answer your WhatsApp messages and website chat with the same business knowledge, so customers get consistent answers wherever they reach you.",
+            },
+        ],
+        related: [
+            { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
+            { label: "AI Receptionist for Dental Clinics", href: "/services/ai-receptionist-for-dental-clinics" },
+            { label: "AI Receptionist for Contractors", href: "/services/ai-receptionist-for-contractors" },
+            { label: "Pricing", href: "/pricing" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "ai-receptionist-for-dental-clinics": {
+        seoKey: "aiReceptionistDentalClinics",
+        path: "/services/ai-receptionist-for-dental-clinics",
+        eyebrow: "AI Receptionist for Dental Clinics",
+        title: "AI Receptionist for Dental Clinics",
+        intro:
+            "An AI receptionist for a dental clinic answers every patient call in your clinic's name, tells a new patient from an existing one, and books cleanings, exams, and follow-ups straight into your calendar — including the after-hours calls that used to end at voicemail. Rav Link sets up and manages AI receptionists for dental clinics across Toronto, the GTA, and Ontario.",
+        image: "/assets/images/service2.jpeg",
+        benefitsTitle: "A front desk that never misses a patient call",
+        benefits: [
+            "New-patient intake done properly: name, contact details, reason for the visit, and whether the patient is new or returning — captured on every call.",
+            "Books, reschedules, and cancels cleanings, exams, and other appointments under your clinic's own scheduling rules.",
+            "Answers insurance and coverage questions from the information your clinic provides, so patients get consistent answers every time.",
+            "Fills freed-up slots: when a cancellation opens the schedule, patients waiting for an earlier appointment can be offered the opening.",
+            "After-hours emergency calls follow your clinic's rules — urgent cases are directed to your on-call path right away, never left sitting in voicemail.",
+            "A summary and transcript of every call reaches your team, so the front desk starts the day knowing exactly what was booked and why.",
+        ],
+        processTitle: "How setup works for your clinic",
+        process: [
+            "We map your appointment types, lengths, providers, and booking rules together with your front desk.",
+            "The receptionist is trained on your clinic's services, insurance information, and FAQs — and on the line it never crosses: clinical questions always go to your staff.",
+            "You and your team run test calls and approve the greeting, the intake questions, and the emergency rules.",
+            "It goes live on your existing number, answering full-time or as overflow support for your front desk.",
+        ],
+        faqs: [
+            {
+                question: "Can it tell a new patient from an existing patient?",
+                answer:
+                    "Yes. It asks the right questions, checks the details the caller gives, and follows the intake path your clinic uses for each type of patient.",
+            },
+            {
+                question: "Does it give dental or medical advice?",
+                answer:
+                    "No. It never assesses symptoms and never gives clinical advice. Clinical questions are passed to your team, and emergencies follow the rules your clinic sets.",
+            },
+            {
+                question: "How are patient details handled?",
+                answer:
+                    "Details are collected only for booking and follow-up, shared only with your clinic, and handled with Canadian privacy expectations in mind — PIPEDA federally and PHIPA for Ontario health information. Before anything goes live, we walk through exactly what is recorded and where it goes.",
+            },
+            {
+                question: "What happens when a patient calls with a dental emergency at night?",
+                answer:
+                    "The receptionist follows your clinic's emergency rules: it can direct the patient to your on-call dentist or emergency path immediately, and send your team the details at the same time.",
+            },
+            {
+                question: "Can it fill a slot when someone cancels?",
+                answer:
+                    "Yes. A freed opening can be offered to patients waiting for an earlier appointment; the booking is confirmed with the patient and noted for your front desk.",
+            },
+        ],
+        related: [
+            { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
+            { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "ai-receptionist-for-contractors": {
+        seoKey: "aiReceptionistContractors",
+        path: "/services/ai-receptionist-for-contractors",
+        eyebrow: "AI Receptionist for Contractors",
+        title: "AI Receptionist for Contractors & Home Services",
+        intro:
+            "An AI receptionist for contractors answers the calls that come in while you are on a ladder, on a roof, or under a house — in your company's name, 24/7. It captures the customer's name, callback number, address, problem, and urgency, books the estimate or service call, and texts you the summary before you are off the job. Rav Link sets up and manages AI receptionists for contractors and home service businesses across Ontario and the GTA.",
+        image: "/assets/images/construction.jpg",
+        benefitsTitle: "The office answers, even when the whole crew is on site",
+        benefits: [
+            "Every call answered in your company's name — on the tools, after hours, and on weekends, which is when homeowners actually call.",
+            "Job details captured completely: name, callback number read back to confirm, service address, the problem, and how urgent it is.",
+            "Estimates and service calls booked into your calendar in the slots you allow — or a callback window promised when you prefer to schedule yourself.",
+            "Emergency rules you set: a burst pipe, no heat in winter, or a gas smell follows your instructions, including paging your on-call tech immediately.",
+            "Two ways to run it: answer every call, or overflow only, where your phone rings first and the receptionist catches the calls you would have missed.",
+            "A text or email summary after every call, with the recording and transcript, so quoting starts from the full story.",
+        ],
+        processTitle: "How setup works for contractors",
+        process: [
+            "We learn your services, service area, trip fees, and the questions your office asks on every call.",
+            "The receptionist is trained on your information and your emergency rules — it never quotes a price you have not approved.",
+            "You make test calls, hear how it handles a booking and an emergency, and adjust until it sounds right.",
+            "It goes live on your existing number, full-time or overflow, and summaries start with the first call.",
+        ],
+        faqs: [
+            {
+                question: "Will it quote prices on my behalf?",
+                answer:
+                    "Only the prices and policies you approve in advance, such as a trip fee or your estimate policy. Anything that needs your judgment is captured in detail and passed to you for a callback.",
+            },
+            {
+                question: "What happens with a real emergency call?",
+                answer:
+                    "It follows the rules you set: a burst pipe or a no-heat call can page your on-call technician immediately while the customer is still on the line, and safety issues are directed to the right emergency service.",
+            },
+            {
+                question: "Should it answer every call, or only the ones I miss?",
+                answer:
+                    "Most owner-operators choose overflow: regular customers still reach you, and the receptionist only takes the calls that would have gone to voicemail. Busier offices often switch to answering every call. Both run on your existing number.",
+            },
+            {
+                question: "Do I keep my phone number?",
+                answer:
+                    "Yes. Your number stays the same; calls simply forward to the receptionist in the mode you choose.",
+            },
+            {
+                question: "What do I get after each call?",
+                answer:
+                    "A short summary by text or email — who called, what they need, the address and urgency, and what was booked — plus the full recording and transcript when you want the detail.",
+            },
+        ],
+        related: [
+            { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
+            { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
+            { label: "Contractor Marketing", href: "/services/contractor-marketing" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
 };
 
 export const serviceSchema = (page) => [

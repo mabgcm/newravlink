@@ -76,4 +76,15 @@ export const blogs = [
 		excerptKey: "data.blogs.6.excerpt",
 		link: "/blog/ranking-service-area-businesses-multiple-cities",
 	},
+	{
+		id: 8,
+		slug: "ai-receptionist-cost-canada",
+		sortDate: "2026-12-21",
+		image: "/assets/images/blog-seo-analytics-dashboard.webp",
+		dateKey: "data.blogs.7.date",
+		categoryKey: "data.blogs.7.category",
+		titleKey: "data.blogs.7.title",
+		excerptKey: "data.blogs.7.excerpt",
+		link: "/blog/ai-receptionist-cost-canada",
+	},
 ];  

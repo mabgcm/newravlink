@@ -48,6 +48,10 @@ const englishRoutes = [
     "/seo-agency-scarborough",
     "/google-ads-agency-toronto",
     "/services/social-media-barrie",
+    "/services/ai-receptionist",
+    "/services/ai-receptionist-for-dental-clinics",
+    "/services/ai-receptionist-for-contractors",
+    "/ai-receptionist-toronto",
     "/es",
 ];
 const turkishRoutes = englishRoutes.map((route) => (route === "/" ? "/tr/" : `/tr${route}`));
