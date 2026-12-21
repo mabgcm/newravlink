@@ -24,6 +24,7 @@ const ColdCallerPositionPage = lazy(() => import("./Page/Careers/ColdCaller"));
 const ColdCallerApplicationPage = lazy(() => import("./Page/Careers/Apply"));
 const IvoryBritePage = lazy(() => import("./Page/IvoryBrite"));
 const PrivacyPolicyPage = lazy(() => import("./Page/PrivacyPolicy"));
+const SpanishLandingPage = lazy(() => import("./Page/SpanishLanding"));
 
 // Shared page routes — rendered relative to parent match (/tr/* or /*)
 function PageRoutes() {
@@ -65,6 +66,9 @@ function PageRoutes() {
             <Route path="google-maps-seo-vaughan" element={<LocationLandingPage />} />
             <Route path="meta-ads-agency-markham" element={<LocationLandingPage />} />
             <Route path="meta-ads-agency-mississauga" element={<LocationLandingPage />} />
+            <Route path="seo-agency-scarborough" element={<LocationLandingPage />} />
+            <Route path="google-ads-agency-toronto" element={<LocationLandingPage />} />
+            <Route path="es" element={<SpanishLandingPage />} />
             <Route path="404_page" element={<NotFoundPage />} />
             <Route path="*" element={<NotFoundPage />} />
         </Routes>

@@ -2190,6 +2190,224 @@ Profilinize bir de başka gözle bakılmasını isterseniz, [Rav Link ile ücret
       ),
     },
   },
+  "wordpress-website-designer-barrie": {
+    image: "/assets/images/servicehero.jpeg",
+    en: {
+      title: "WordPress vs Wix: Choosing the Right Website for Your Barrie Business",
+      date: "December 20, 2026",
+      category: "Website Design",
+      alt: "Business owner comparing website platform options on a laptop",
+      quote:
+        "The best platform is the one your business can actually grow on — easy today should not mean stuck tomorrow.",
+      blocks: parseArticleBlocks(`## The short answer
+
+For most Barrie businesses, the choice comes down to one question: do you want the simplest possible start, or the most room to grow? Wix is the simpler start — one monthly plan, a visual editor, and hosting handled for you. WordPress is the growth choice — more control, stronger SEO options, and a site you truly own and can move. Both can look professional. The right answer depends on who will update the site, how much search traffic matters to you, and where the business is heading.
+
+## What WordPress does well
+
+WordPress powers a large share of the world's websites for a reason: it is flexible. You choose your hosting, your design, and your tools. For SEO, that flexibility matters — you control page structure, metadata, speed work, and the plugins that handle technical details. If your Barrie business plans to add service pages, location pages, a blog, or online booking over time, WordPress rarely blocks the way. And because the site is yours, you can move it to another host or another designer without starting over.
+
+## What Wix does well
+
+Wix removes friction. The editor is visual and forgiving, hosting and security updates are handled for you, and a simple site can be live quickly. For a very small business that needs a clean online brochure — hours, services, a contact form — Wix does the job with less to learn and less to maintain.
+
+## Where each platform can hold you back
+
+Wix's simplicity has edges. You cannot move a Wix site to another platform; if you outgrow it, the site is rebuilt from scratch. The design template cannot be swapped later, and advanced SEO or custom features can hit limits. WordPress's freedom has edges too: updates, backups, and security become your responsibility, and a neglected WordPress site can slow down or break. Most owners hand that maintenance to their designer — which is part of what you are paying for.
+
+## What a designed website costs in Barrie
+
+The honest answer: it depends on the size of the site, the features you need, and how much of the writing is done for you. A designer-built site costs more upfront than a do-it-yourself builder subscription, and often less than owners expect once they count their own hours. Ongoing costs exist on both paths — hosting and a domain on WordPress, the monthly plan on Wix, and maintenance either way. The useful comparison is not the sticker price; it is the cost per customer the site actually brings in. A cheaper site that never ranks and never converts is the expensive one.
+
+## When hiring a website designer makes sense
+
+- Your website is your main source of new customers, or you want it to be
+- You need service and location pages built to rank on Google, not just to look nice
+- You do not have time to learn a platform and maintain it every month
+- Your current site is slow, dated, or hard to update
+- You are rebranding, adding services, or expanding into new areas
+
+A designer who works with Barrie businesses also brings the local layer: pages matched to how people here search, a Google Business Profile that agrees with the site, and calls to action built for local buyers.
+
+## Moving from Wix to WordPress later
+
+It happens often, and it is manageable when it is planned. Your text and images carry over; the design is rebuilt in WordPress rather than copied. The step that protects you is redirects: every old page address is pointed at its new home, so Google and your visitors land in the right place. Done properly, a migration is also a chance to fix structure and speed at the same time — many businesses come out of it ranking better than before.
+
+### Is WordPress better for SEO than Wix?
+
+WordPress gives you more control over the details SEO depends on — page structure, metadata, speed, and internal linking — which is why most SEO-focused builds use it. Wix covers the basics and has improved, but the ceiling is lower once a site starts to grow.
+
+### Can I build my own website and hire a designer later?
+
+Yes, and many businesses do exactly that: start simple, then bring in a designer when the site starts holding growth back. The earlier a designer is involved, the more of the original structure can usually be kept.
+
+### Do I need a designer, or can I do it myself?
+
+If the site is a simple brochure and you enjoy the work, doing it yourself is reasonable. If the site needs to rank, convert, and grow with the business, a designer pays for themselves in structure, speed, and time saved.
+
+## The bottom line
+
+Pick the platform your business can grow on, not just the one that launches fastest. If you want a second opinion before you commit, start with [website design in Barrie](https://ravlink.ca/services/website-design-barrie), compare our [Website Design Toronto](https://ravlink.ca/website-design-toronto) work, or take the [free growth check](https://ravlink.ca/growth-check) — we will tell you honestly which platform fits your plans.`),
+    },
+    tr: {
+      title: "WordPress mi Wix mi: Barrie İşletmeniz İçin Doğru Web Sitesi Seçimi",
+      date: "20 Aralık 2026",
+      category: "Web Tasarım",
+      alt: "Dizüstü bilgisayarda web sitesi platform seçeneklerini karşılaştıran işletme sahibi",
+      quote:
+        "En iyi platform, işletmenizin üzerinde gerçekten büyüyebileceğidir; bugünün kolayı, yarının tıkanması olmamalı.",
+      blocks: parseArticleBlocks(`## Kısa cevap
+
+Çoğu Barrie işletmesi için seçim tek bir soruya iner: mümkün olan en basit başlangıcı mı istiyorsunuz, yoksa büyüme için en geniş alanı mı? Wix daha basit başlangıçtır: tek aylık plan, görsel bir editör ve sizin için yönetilen barındırma. WordPress büyüme seçimidir: daha fazla kontrol, daha güçlü SEO seçenekleri ve gerçekten sahip olup taşıyabileceğiniz bir site. İkisi de profesyonel görünebilir. Doğru cevap; siteyi kimin güncelleyeceğine, arama trafiğinin sizin için ne kadar önemli olduğuna ve işletmenin nereye gittiğine bağlıdır.
+
+## WordPress'in iyi yaptığı şeyler
+
+WordPress dünyanın web sitelerinin büyük bir bölümünü çalıştırır ve bunun bir sebebi var: esnektir. Barındırmanızı, tasarımınızı ve araçlarınızı siz seçersiniz. SEO için bu esneklik önemlidir: sayfa yapısını, meta verileri, hız çalışmalarını ve teknik ayrıntıları yöneten eklentileri siz kontrol edersiniz. Barrie işletmeniz zamanla hizmet sayfaları, konum sayfaları, bir blog veya online rezervasyon eklemeyi planlıyorsa WordPress nadiren yolunuzu keser. Site sizin olduğu için, baştan başlamadan başka bir barındırıcıya veya başka bir tasarımcıya taşıyabilirsiniz.
+
+## Wix'in iyi yaptığı şeyler
+
+Wix sürtünmeyi ortadan kaldırır. Editör görsel ve bağışlayıcıdır, barındırma ve güvenlik güncellemeleri sizin için yönetilir ve basit bir site hızla yayına girebilir. Saatler, hizmetler ve bir iletişim formu içeren temiz bir online broşüre ihtiyaç duyan çok küçük bir işletme için Wix, daha az öğrenme ve daha az bakımla işi görür.
+
+## Her platformun sizi geride tutabileceği noktalar
+
+Wix'in basitliğinin sınırları vardır. Bir Wix sitesini başka bir platforma taşıyamazsınız; siteyi aşarsanız site sıfırdan yeniden yapılır. Tasarım şablonu sonradan değiştirilemez ve gelişmiş SEO veya özel özellikler sınırlara takılabilir. WordPress'in özgürlüğünün de sınırları vardır: güncellemeler, yedekler ve güvenlik sizin sorumluluğunuz olur ve ihmal edilen bir WordPress sitesi yavaşlayabilir veya bozulabilir. Çoğu işletme sahibi bu bakımı tasarımcısına devreder; ödediğiniz şeyin bir kısmı da budur.
+
+## Barrie'de tasarlanmış bir web sitesi ne kadara mal olur?
+
+Dürüst cevap: sitenin büyüklüğüne, ihtiyacınız olan özelliklere ve yazıların ne kadarının sizin için yazıldığına bağlıdır. Tasarımcıyla yapılan bir site, kendin yap bir oluşturucu aboneliğinden başlangıçta daha pahalıdır; sahipler kendi saatlerini de hesaba kattığında çoğu zaman beklediklerinden daha ucuza gelir. Devam eden maliyetler iki yolda da vardır: WordPress'te barındırma ve alan adı, Wix'te aylık plan ve her durumda bakım. Faydalı karşılaştırma etiket fiyatı değil, sitenin gerçekten getirdiği müşteri başına maliyettir. Hiç sıralanmayan ve hiç dönüşüm getirmeyen daha ucuz site, pahalı olandır.
+
+## Bir web tasarımcısıyla çalışmak ne zaman mantıklı?
+
+- Web siteniz yeni müşterilerinizin ana kaynağıysa veya öyle olmasını istiyorsanız
+- Sadece güzel görünen değil, Google'da sıralanmak için inşa edilmiş hizmet ve konum sayfalarına ihtiyacınız varsa
+- Bir platformu öğrenmeye ve her ay bakımını yapmaya zamanınız yoksa
+- Mevcut siteniz yavaş, eski veya güncellenmesi zorsa
+- Markanızı yeniliyor, hizmet ekliyor veya yeni bölgelere açılıyorsanız
+
+Barrie işletmeleriyle çalışan bir tasarımcı yerel katmanı da getirir: insanların burada nasıl aradığına uygun sayfalar, siteyle uyumlu bir Google İşletme Profili ve yerel alıcılar için inşa edilmiş eylem çağrıları.
+
+## Wix'ten WordPress'e daha sonra geçmek
+
+Bu sık olur ve planlandığında yönetilebilir. Metinleriniz ve görselleriniz taşınır; tasarım kopyalanmak yerine WordPress'te yeniden inşa edilir. Sizi koruyan adım yönlendirmelerdir: her eski sayfa adresi yeni evine yönlendirilir, böylece Google ve ziyaretçileriniz doğru yere ulaşır. Doğru yapıldığında bir geçiş, yapıyı ve hızı aynı anda düzeltme fırsatıdır da; birçok işletme geçişten öncekinden daha iyi sıralanarak çıkar.
+
+### WordPress SEO için Wix'ten daha mı iyi?
+
+WordPress, SEO'nun dayandığı ayrıntılar üzerinde daha fazla kontrol verir: sayfa yapısı, meta veriler, hız ve iç linkler. SEO odaklı kurulumların çoğu bu yüzden onu kullanır. Wix temelleri karşılar ve gelişti, ancak site büyümeye başladığında tavanı daha düşüktür.
+
+### Kendi web sitemi yapıp sonra bir tasarımcı tutabilir miyim?
+
+Evet, birçok işletme tam olarak bunu yapar: basit başlar, site büyümeyi geride tutmaya başladığında bir tasarımcı devreye alır. Tasarımcı ne kadar erken dahil olursa, orijinal yapının o kadar fazlası genellikle korunabilir.
+
+### Tasarımcıya ihtiyacım var mı, kendim yapabilir miyim?
+
+Site basit bir broşürse ve bu işten keyif alıyorsanız kendiniz yapmanız makul. Site sıralanmak, dönüşüm getirmek ve işletmeyle birlikte büyümek zorundaysa bir tasarımcı; yapıda, hızda ve kazandırdığı zamanda kendini öder.
+
+## Sonuç
+
+Sadece en hızlı yayına gireni değil, işletmenizin üzerinde büyüyebileceği platformu seçin. Karar vermeden önce ikinci bir görüş isterseniz [Barrie'de web tasarım](https://ravlink.ca/services/website-design-barrie) ile başlayın, [Toronto Web Tasarım](https://ravlink.ca/website-design-toronto) çalışmalarımızla karşılaştırın veya [ücretsiz büyüme analizini](https://ravlink.ca/growth-check) yapın; hangi platformun planlarınıza uyduğunu dürüstçe söyleyelim.`),
+    },
+  },
+  "ranking-service-area-businesses-multiple-cities": {
+    image: "/assets/images/local.jpg",
+    en: {
+      title: "How Service-Area Businesses Rank in Multiple Cities (Without Duplicate Pages)",
+      date: "December 20, 2026",
+      category: "Local SEO",
+      alt: "Map of the Greater Toronto Area showing the cities a service business covers",
+      quote:
+        "You do not rank in a city by mentioning it more. You rank by giving that city a real page, an honest profile, and a real reason to choose you.",
+      blocks: parseArticleBlocks(`## The short answer
+
+Service-area businesses rank in multiple cities the same way they rank in one: relevance, distance, and prominence — proven separately for each city. The method that works is one genuinely useful page per city, a Google Business Profile with honest service areas, and internal links that connect everything. The method that fails is copying the same page ten times and swapping the city name. Google can tell the difference, and so can customers.
+
+## Why duplicate pages fail
+
+A copied page tells Google nothing new about the second city: same services, same words, same photos, just a different name in the title. Search engines treat near-identical pages as one page competing with itself, and thin city pages rarely rank anywhere. Worse, they read as spam to the people who do land on them. Ranking in a city is earned with local substance — the neighbourhoods you work in, the jobs you do there, and the questions customers in that city actually ask.
+
+## Step 1: give every city a real page
+
+Each city you seriously serve gets its own page, built like it matters: the services you offer there, the neighbourhoods and areas you cover, local proof where you have it, and a clear next step for visitors. Our [SEO page for Scarborough](https://ravlink.ca/seo-agency-scarborough) and [SEO Agency Toronto](https://ravlink.ca/seo-agency-toronto) pages follow this pattern — the same system, with different local substance. A city you cannot write a real page about is usually a city you do not serve well enough to target yet.
+
+## Step 2: set your profile's service areas honestly
+
+Your Google Business Profile lets you list the areas you serve, and if your business has no storefront, your address can stay hidden while those service areas show. List the cities you genuinely cover — the ones where you answer calls and do the work. Inflated service areas do not create rankings: your profile still competes on relevance and prominence in each place, and customers quickly notice a business that claims to be everywhere and shows up nowhere.
+
+## Step 3: connect everything with internal links
+
+Internal links are how the system holds together. Your main service pages link to your city pages, city pages link back to the services they mention, and related cities link to each other where it helps the reader. Our [SEO Agency Barrie](https://ravlink.ca/seo-agency-barrie) page and [Local SEO Barrie](https://ravlink.ca/services/local-seo-barrie) service work as one connected system this way. Google follows those links to understand which places and services belong together — and visitors follow them to the page that matches their search.
+
+## Mistakes that quietly block multi-city rankings
+
+- One thin page per city, with the name swapped and nothing local on it
+- A footer stuffed with a list of city names and no real pages behind them
+- Fake addresses or virtual offices in cities where you have no presence
+- A service-area list on your profile that includes cities you never visit
+- City pages that no other page on your site links to
+
+### How many cities can one business rank in?
+
+There is no fixed limit, but there is an honest one: the cities where you actually do good work and can prove it. Most service businesses do best starting with their strongest three to five cities, building real pages and reviews there, and expanding once those rank.
+
+### Do I need an office in every city I target?
+
+No. Service-area businesses rank in cities they travel to, not just cities where they rent space. What you need in each city is a real page, honest profile settings, and a track record of work and reviews connected to that area.
+
+### How long does multi-city SEO take?
+
+The first cities usually move within a few months of steady work, and each additional city builds faster because your site's overall authority is growing. It is a system that compounds — which is why starting with real pages beats launching twenty thin ones.
+
+If your business serves several cities and your website treats them as one, you are leaving rankings on the table in every city but one. Start with a [free growth check](https://ravlink.ca/growth-check) and we will map which of your cities deserve pages first.`),
+    },
+    tr: {
+      title: "Hizmet Bölgesi İşletmeleri Birden Çok Şehirde Nasıl Sıralanır? (Kopya Sayfalar Olmadan)",
+      date: "20 Aralık 2026",
+      category: "Lokal SEO",
+      alt: "Bir hizmet işletmesinin kapsadığı şehirleri gösteren Greater Toronto Area haritası",
+      quote:
+        "Bir şehirde, adını daha çok anarak sıralanmazsınız. O şehre gerçek bir sayfa, dürüst bir profil ve sizi seçmek için gerçek bir sebep vererek sıralanırsınız.",
+      blocks: parseArticleBlocks(`## Kısa cevap
+
+Hizmet bölgesi işletmeleri, birden çok şehirde de tek şehirde sıralandıkları gibi sıralanır: alaka, mesafe ve öne çıkma; her şehir için ayrı ayrı kanıtlanır. İşe yarayan yöntem; şehir başına gerçekten faydalı bir sayfa, dürüst hizmet bölgelerine sahip bir Google İşletme Profili ve her şeyi birbirine bağlayan iç linklerdir. İşe yaramayan yöntem; aynı sayfayı on kez kopyalayıp şehir adını değiştirmektir. Google farkı anlar, müşteriler de anlar.
+
+## Kopya sayfalar neden başarısız olur?
+
+Kopyalanmış bir sayfa, Google'a ikinci şehir hakkında yeni hiçbir şey söylemez: aynı hizmetler, aynı kelimeler, aynı fotoğraflar, sadece başlıkta farklı bir isim. Arama motorları neredeyse aynı sayfaları kendisiyle yarışan tek sayfa gibi görür ve ince şehir sayfaları nadiren herhangi bir yerde sıralanır. Daha kötüsü, o sayfalara ulaşan insanlara spam gibi görünürler. Bir şehirde sıralanmak yerel içerikle kazanılır: çalıştığınız mahalleler, orada yaptığınız işler ve o şehirdeki müşterilerin gerçekten sorduğu sorular.
+
+## Adım 1: her şehre gerçek bir sayfa verin
+
+Ciddi şekilde hizmet verdiğiniz her şehir kendi sayfasını alır; önemliymiş gibi inşa edilir: orada sunduğunuz hizmetler, kapsadığınız mahalleler ve bölgeler, varsa yerel kanıt ve ziyaretçiler için net bir sonraki adım. [Scarborough SEO](https://ravlink.ca/seo-agency-scarborough) ve [Toronto SEO Ajansı](https://ravlink.ca/seo-agency-toronto) sayfalarımız bu deseni izler: aynı sistem, farklı yerel içerik. Hakkında gerçek bir sayfa yazamadığınız şehir, genellikle henüz hedefleyecek kadar iyi hizmet vermediğiniz şehirdir.
+
+## Adım 2: profilinizin hizmet bölgelerini dürüstçe ayarlayın
+
+Google İşletme Profiliniz, hizmet verdiğiniz bölgeleri listelemenize izin verir; işletmenizin bir vitrini yoksa adresiniz gizli kalırken bu hizmet bölgeleri görünür. Gerçekten kapsadığınız şehirleri listeleyin: aramaları yanıtladığınız ve işi yaptığınız yerleri. Şişirilmiş hizmet bölgeleri sıralama yaratmaz: profiliniz her yerde hâlâ alaka ve öne çıkma üzerinden yarışır ve müşteriler, her yerde olduğunu iddia edip hiçbir yerde görünmeyen bir işletmeyi çabuk fark eder.
+
+## Adım 3: her şeyi iç linklerle bağlayın
+
+İç linkler, sistemin bir arada durma şeklidir. Ana hizmet sayfalarınız şehir sayfalarınıza link verir, şehir sayfaları bahsettikleri hizmetlere geri link verir ve ilgili şehirler okuyucuya yardımcı olduğu yerde birbirine bağlanır. [Barrie SEO Ajansı](https://ravlink.ca/seo-agency-barrie) sayfamız ve [Barrie Lokal SEO](https://ravlink.ca/services/local-seo-barrie) hizmetimiz bu şekilde tek bir bağlı sistem olarak çalışır. Google, hangi yerlerin ve hizmetlerin birbirine ait olduğunu anlamak için bu linkleri izler; ziyaretçiler de aramalarına uyan sayfaya ulaşmak için onları izler.
+
+## Çok şehirli sıralamaları sessizce engelleyen hatalar
+
+- Şehir başına, adı değiştirilmiş ve üzerinde yerel hiçbir şey olmayan ince bir sayfa
+- Arkasında gerçek sayfalar olmadan şehir isimleri listesiyle doldurulmuş bir alt bilgi
+- Varlığınızın olmadığı şehirlerde sahte adresler veya sanal ofisler
+- Profilinizde hiç gitmediğiniz şehirleri içeren bir hizmet bölgesi listesi
+- Sitenizdeki başka hiçbir sayfanın link vermediği şehir sayfaları
+
+### Bir işletme kaç şehirde sıralanabilir?
+
+Sabit bir sınır yok ama dürüst bir sınır var: gerçekten iyi iş yaptığınız ve bunu kanıtlayabildiğiniz şehirler. Çoğu hizmet işletmesi en güçlü üç ila beş şehriyle başlayıp oralarda gerçek sayfalar ve yorumlar inşa ettiğinde ve onlar sıralandığında genişlediğinde en iyi sonucu alır.
+
+### Hedeflediğim her şehirde ofisimin olması gerekir mi?
+
+Hayır. Hizmet bölgesi işletmeleri, sadece alan kiraladıkları şehirlerde değil, seyahat ettikleri şehirlerde de sıralanır. Her şehirde ihtiyacınız olan şey; gerçek bir sayfa, dürüst profil ayarları ve o bölgeye bağlı bir iş ve yorum geçmişidir.
+
+### Çok şehirli SEO ne kadar sürer?
+
+İlk şehirler genellikle birkaç aylık istikrarlı çalışmayla hareket eder ve sitenizin genel otoritesi büyüdüğü için her ek şehir daha hızlı inşa edilir. Bu, bileşik çalışan bir sistemdir; gerçek sayfalarla başlamak, yirmi ince sayfayı yayına almaktan bu yüzden daha iyidir.
+
+İşletmeniz birden çok şehre hizmet veriyor ve web siteniz onlara tek şehir gibi davranıyorsa, biri hariç her şehirde sıralamaları masada bırakıyorsunuz. [Ücretsiz büyüme analiziyle](https://ravlink.ca/growth-check) başlayın; şehirlerinizden hangilerinin önce sayfayı hak ettiğini birlikte haritalayalım.`),
+    },
+  },
 };
 
 const getArticleGroup = (slug) => articles[slug] || null;

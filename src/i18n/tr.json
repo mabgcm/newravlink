@@ -623,6 +623,11 @@
     "team": "Ekibimiz | Ravlink Dijital Pazarlama Uzmanları",
     "testimonial": "Müşteri Yorumları | Ravlink ile Gerçek Sonuçlar"
   },
+  "pricingPage": {
+    "seoTitle": "SEO hizmetleri, pazarınıza göre planlanır",
+    "seoBody": "Yukarıdaki aylık planlarımız içerik ve reklamlara odaklanır. SEO; hizmetlerinize, hizmet bölgelerinize ve rekabetinize göre ayrı planlanır — ücretsiz büyüme analiziyle başlar, böylece başlamadan önce her ay neyin dahil olduğunu tam olarak görürsünüz.",
+    "seoLink": "Barrie SEO Hizmetlerini İnceleyin"
+  },
   "pageBanners": {
     "about": {
       "title": "Ravlink Kimdir?",
@@ -871,6 +876,18 @@
         "category": "Contractor Marketing",
         "title": "McAze Renovation İnternette Nasıl Bulunuyor?",
         "excerpt": "McAze Renovation, Google'ın göremediği kaliteli işler yapıyordu. İşte nasıl düzelttik: Search Console temizliği, her hizmet ve bölge için bir sayfa ve ev sahiplerinin gerçekten bulduğu maliyet rehberleri."
+      },
+      {
+        "date": "20 Aralık 2026",
+        "category": "Web Tasarım",
+        "title": "WordPress mi Wix mi: Barrie İşletmeniz İçin Doğru Web Sitesi Seçimi",
+        "excerpt": "WordPress mi Wix mi? Barrie işletmeleri için kontrol, maliyet, SEO ve bir web tasarımcısıyla çalışmanın ne zaman değdiğine dair pratik bir rehber."
+      },
+      {
+        "date": "20 Aralık 2026",
+        "category": "Lokal SEO",
+        "title": "Hizmet Bölgesi İşletmeleri Birden Çok Şehirde Nasıl Sıralanır? (Kopya Sayfalar Olmadan)",
+        "excerpt": "Tek işletme, birden çok şehir, kopyala-yapıştır sayfalar yok: hizmet bölgesi işletmelerinin hizmet verdikleri her şehirde sıralanmasına yardımcı olan konum sayfası, profil ve iç link stratejisi."
       }
     ],
     "footerServices": [

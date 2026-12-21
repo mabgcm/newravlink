@@ -437,6 +437,162 @@ export const locationPages = {
             { label: "Free Growth Check", href: "/growth-check" },
         ],
     },
+    "seo-agency-scarborough": {
+        path: "/seo-agency-scarborough",
+        title: "SEO Agency Scarborough | Local SEO Services",
+        description:
+            "SEO services in Scarborough for local businesses that need stronger Google Maps visibility, better service pages, and more calls from nearby customers.",
+        eyebrow: "Scarborough SEO",
+        intro:
+            "An SEO agency in Scarborough helps local businesses show up when nearby customers search on Google and Google Maps. Rav Link builds that visibility for Scarborough businesses — service pages matched to real searches, Google Business Profile and Maps work, and content written for neighbourhoods from Agincourt and Woburn to Malvern, Highland Creek, and the Scarborough Bluffs.",
+        sections: [
+            {
+                heading: "SEO for Scarborough neighbourhoods and business types",
+                body: "Scarborough is a city within the city: retail corridors along Lawrence and Eglinton, clinics and professional services near Scarborough Town Centre, restaurants, trades, and home services in every neighbourhood. We plan pages and local signals around the areas and services you actually sell, so a search in Malvern and a search near the Bluffs can each find a page that matches.",
+            },
+            {
+                heading: "The work behind the ranking",
+                body: "Rankings come from a system, not a trick: on-page SEO that matches each page to one clear search, Google Business Profile and Maps optimization, content that answers local buyer questions, and link building that grows your authority over time. We connect all four, then track positions, calls, and inquiries so progress is visible.",
+            },
+            {
+                heading: "How long does SEO take in Scarborough?",
+                body: "Profile and page fixes can improve visibility within weeks. Stronger positions in competitive Scarborough searches usually build over three to six months of steady work — better pages, consistent business details, a healthy review flow, and growing local authority. SEO compounds: the work done early keeps supporting every month after it.",
+            },
+            {
+                heading: "Do I need a Scarborough page if I already rank in Toronto?",
+                body: "Usually, yes. Scarborough searches carry their own intent and their own map results — a customer searching in Scarborough wants a business that clearly serves Scarborough. A dedicated page matches that intent in a way a general Toronto page cannot, and the two pages strengthen each other through internal links.",
+            },
+        ],
+        links: [
+            { label: "SEO Agency Toronto", href: "/seo-agency-toronto" },
+            { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
+            { label: "SEO Services Barrie", href: "/services/seo-barrie" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+        tr: {
+            title: "Scarborough SEO Ajansı | Yerel SEO Hizmetleri",
+            description:
+                "Scarborough işletmeleri için daha güçlü Google Haritalar görünürlüğü, daha iyi hizmet sayfaları ve yakındaki müşterilerden daha fazla arama getiren yerel SEO hizmetleri.",
+            eyebrow: "Scarborough SEO",
+            intro:
+                "Scarborough'da bir SEO ajansı, yerel işletmelerin yakındaki müşteriler Google ve Google Haritalar'da arama yaptığında görünmesine yardımcı olur. Rav Link, Scarborough işletmeleri için bu görünürlüğü inşa eder: gerçek aramalara uygun hizmet sayfaları, Google İşletme Profili ve Haritalar çalışması ve Agincourt ile Woburn'dan Malvern, Highland Creek ve Scarborough Bluffs'a kadar mahallelere uygun içerik.",
+            headline: "Scarborough aramaları için inşa edilmiş yerel SEO",
+            supportTitle: "Rav Link nasıl yardımcı olur?",
+            supportItems: [
+                "Scarborough mahallelerine uygun sayfa ve içerik planı",
+                "Google İşletme Profili ve Haritalar optimizasyonu",
+                "Teknik SEO ve iç link iyileştirmeleri",
+                "Lead takibi ve anlaşılır aylık raporlama",
+            ],
+            sections: [
+                {
+                    heading: "Scarborough mahalleleri ve işletme tipleri için SEO",
+                    body: "Scarborough şehrin içinde bir şehirdir: Lawrence ve Eglinton boyunca perakende koridorları, Scarborough Town Centre çevresinde klinikler ve profesyonel hizmetler, her mahallede restoranlar, esnaf ve ev hizmetleri. Sayfaları ve yerel sinyalleri gerçekten sattığınız bölgelere ve hizmetlere göre planlarız; böylece Malvern'daki bir arama da Bluffs yakınındaki bir arama da kendisine uyan bir sayfa bulur.",
+                },
+                {
+                    heading: "Sıralamanın arkasındaki çalışma",
+                    body: "Sıralamalar bir sistemin sonucudur, bir numaranın değil: her sayfayı tek bir net aramayla eşleştiren sayfa içi SEO, Google İşletme Profili ve Haritalar optimizasyonu, yerel alıcı sorularını yanıtlayan içerik ve otoritenizi zamanla büyüten link inşası. Dördünü birbirine bağlar, sonra pozisyonları, aramaları ve talepleri takip ederiz; ilerleme görünür olur.",
+                },
+                {
+                    heading: "Scarborough'da SEO ne kadar sürer?",
+                    body: "Profil ve sayfa düzeltmeleri görünürlüğü haftalar içinde iyileştirebilir. Rekabetli Scarborough aramalarında daha güçlü pozisyonlar genellikle üç ila altı aylık istikrarlı çalışmayla oluşur: daha iyi sayfalar, tutarlı işletme bilgileri, sağlıklı bir yorum akışı ve büyüyen yerel otorite. SEO bileşik çalışır: erken yapılan iş, sonraki her ayı desteklemeye devam eder.",
+                },
+                {
+                    heading: "Toronto'da zaten sıralanıyorsam Scarborough sayfasına ihtiyacım var mı?",
+                    body: "Genellikle evet. Scarborough aramalarının kendi niyeti ve kendi harita sonuçları vardır; Scarborough'da arayan müşteri, Scarborough'a açıkça hizmet veren bir işletme ister. Özel bir sayfa bu niyeti genel bir Toronto sayfasının yapamayacağı şekilde karşılar ve iki sayfa iç linklerle birbirini güçlendirir.",
+                },
+            ],
+            relatedTitle: "İlgili hizmetleri inceleyin",
+            links: [
+                { label: "Toronto SEO Ajansı", href: "/seo-agency-toronto" },
+                { label: "Barrie Lokal SEO", href: "/services/local-seo-barrie" },
+                { label: "Barrie SEO Hizmetleri", href: "/services/seo-barrie" },
+                { label: "Ücretsiz Büyüme Analizi", href: "/growth-check" },
+            ],
+            ctaTitle: "Bir sonraki lokal büyüme adımınızı planlayın",
+            ctaBody:
+                "Rav Link, Ontario ve Greater Toronto Area genelindeki işletmelere uzaktan ve yerinde destek verir. Hizmet bölgenizi ve hedeflerinizi paylaşın; sizin için en doğru sonraki adımı netleştirelim.",
+            ctaLink: "Görüşme başlatın",
+        },
+    },
+    "google-ads-agency-toronto": {
+        path: "/google-ads-agency-toronto",
+        title: "Google Ads Agency Toronto | Google Ads Management",
+        description:
+            "Google Ads management for Toronto businesses: search campaigns, keyword strategy, landing pages, and conversion tracking that turns ad spend into calls and inquiries.",
+        eyebrow: "Toronto Google Ads",
+        intro:
+            "A Google Ads agency in Toronto builds and manages paid search campaigns that put your business at the top of Google at the moment customers are ready to buy. Rav Link manages Google Ads for Toronto and GTA businesses — campaign setup, keyword strategy, landing pages, and conversion tracking — with reporting that shows which clicks turn into calls and inquiries.",
+        sections: [
+            {
+                heading: "Search ads built around buying intent",
+                body: "We start with the searches that signal a customer is ready to act, then build campaigns around them: keyword strategy grouped by service and area, ad copy that matches the search, and extensions that show your phone number, location, and strongest offers. Toronto is competitive, so structure matters — tight campaigns waste less budget on clicks that were never going to call.",
+            },
+            {
+                heading: "Landing pages and tracking that close the loop",
+                body: "An ad is only half the system. We align each campaign with a landing page that says the same thing the ad promised, and set up conversion tracking for calls, forms, and bookings before launch. Monthly management then shifts budget toward the keywords and ads that produce real inquiries, and you see it all in clear reporting.",
+            },
+            {
+                heading: "How much should a Toronto business spend on Google Ads?",
+                body: "The right budget depends on your market, your competition, and the value of a new customer. Most businesses start with a focused budget on their highest-intent searches, prove which campaigns produce calls, and then scale what works. We scope management clearly after a free growth check, so you know exactly what is included before anything begins.",
+            },
+            {
+                heading: "How fast do Google Ads work compared to SEO?",
+                body: "Ads can put you at the top of Google as soon as campaigns launch, while SEO builds over months. That speed makes Google Ads a strong way to generate inquiries now and to learn which searches convert — lessons that also make your SEO sharper. Many Toronto businesses run both: ads for immediate demand, SEO for compounding visibility.",
+            },
+        ],
+        links: [
+            { label: "SEO Agency Toronto", href: "/seo-agency-toronto" },
+            { label: "Meta Ads Agency Toronto", href: "/meta-ads-agency-toronto" },
+            { label: "Pricing", href: "/pricing" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+        tr: {
+            title: "Toronto Google Ads Ajansı | Google Ads Yönetimi",
+            description:
+                "Toronto işletmeleri için Google Ads yönetimi: arama kampanyaları, anahtar kelime stratejisi, açılış sayfaları ve reklam harcamasını aramalara ve taleplere dönüştüren dönüşüm takibi.",
+            eyebrow: "Toronto Google Ads",
+            intro:
+                "Toronto'da bir Google Ads ajansı, müşteriler satın almaya hazır olduğu anda işletmenizi Google'ın en üstüne taşıyan ücretli arama kampanyaları kurar ve yönetir. Rav Link, Toronto ve GTA işletmeleri için Google Ads yönetir: kampanya kurulumu, anahtar kelime stratejisi, açılış sayfaları ve dönüşüm takibi; hangi tıklamaların aramalara ve taleplere dönüştüğünü gösteren raporlamayla.",
+            headline: "Satın almaya hazır müşteriye ulaşan Google reklamları",
+            supportTitle: "Rav Link nasıl yardımcı olur?",
+            supportItems: [
+                "Kampanya kurulumu ve anahtar kelime stratejisi",
+                "Reklam metni ve açılış sayfası uyumu",
+                "Dönüşüm takibi (aramalar ve formlar)",
+                "Aylık yönetim ve anlaşılır raporlama",
+            ],
+            sections: [
+                {
+                    heading: "Satın alma niyeti etrafında kurulan arama reklamları",
+                    body: "Müşterinin harekete geçmeye hazır olduğunu gösteren aramalarla başlar, kampanyaları bunların etrafında kurarız: hizmete ve bölgeye göre gruplandırılmış anahtar kelime stratejisi, aramayla eşleşen reklam metni ve telefon numaranızı, konumunuzu ve en güçlü tekliflerinizi gösteren uzantılar. Toronto rekabetçidir; bu yüzden yapı önemlidir: sıkı kampanyalar, hiç aramayacak tıklamalara daha az bütçe harcar.",
+                },
+                {
+                    heading: "Döngüyü kapatan açılış sayfaları ve takip",
+                    body: "Reklam sistemin sadece yarısıdır. Her kampanyayı, reklamın vaat ettiğini söyleyen bir açılış sayfasıyla hizalar ve lansmandan önce aramalar, formlar ve rezervasyonlar için dönüşüm takibini kurarız. Aylık yönetim bütçeyi gerçek talep üreten anahtar kelimelere ve reklamlara kaydırır; hepsini net raporlamada görürsünüz.",
+                },
+                {
+                    heading: "Toronto'da bir işletme Google Ads'e ne kadar harcamalı?",
+                    body: "Doğru bütçe pazarınıza, rekabetinize ve yeni bir müşterinin değerine bağlıdır. Çoğu işletme, en yüksek niyetli aramalarında odaklı bir bütçeyle başlar, hangi kampanyaların arama ürettiğini kanıtlar, sonra işe yarayanı büyütür. Yönetimi ücretsiz büyüme analizinden sonra net şekilde planlarız; böylece başlamadan önce neyin dahil olduğunu tam olarak bilirsiniz.",
+                },
+                {
+                    heading: "Google Ads, SEO'ya kıyasla ne kadar hızlı çalışır?",
+                    body: "Reklamlar, kampanyalar yayına girer girmez sizi Google'ın en üstüne taşıyabilir; SEO ise aylar içinde inşa edilir. Bu hız, Google Ads'i şimdi talep üretmek ve hangi aramaların dönüştüğünü öğrenmek için güçlü bir yol yapar; bu dersler SEO'nuzu da keskinleştirir. Birçok Toronto işletmesi ikisini birlikte yürütür: anlık talep için reklamlar, bileşik görünürlük için SEO.",
+                },
+            ],
+            relatedTitle: "İlgili hizmetleri inceleyin",
+            links: [
+                { label: "Toronto SEO Ajansı", href: "/seo-agency-toronto" },
+                { label: "Toronto Meta Reklam Ajansı", href: "/meta-ads-agency-toronto" },
+                { label: "Fiyatlandırma", href: "/pricing" },
+                { label: "Ücretsiz Büyüme Analizi", href: "/growth-check" },
+            ],
+            ctaTitle: "Bir sonraki lokal büyüme adımınızı planlayın",
+            ctaBody:
+                "Rav Link, Ontario ve Greater Toronto Area genelindeki işletmelere uzaktan ve yerinde destek verir. Hizmet bölgenizi ve hedeflerinizi paylaşın; sizin için en doğru sonraki adımı netleştirelim.",
+            ctaLink: "Görüşme başlatın",
+        },
+    },
 };
 
 export const getLocationSeo = (page) =>

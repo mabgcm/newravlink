@@ -623,6 +623,11 @@
     "team": "Our Team - Ravlink - Digital Marketing Agency",
     "testimonial": "Testimonials - Ravlink - Digital Marketing Agency"
   },
+  "pricingPage": {
+    "seoTitle": "SEO services, scoped to your market",
+    "seoBody": "Our monthly plans above focus on content and ads. SEO is scoped separately around your services, your service areas, and your competition — starting with a free growth check, so you see exactly what is included each month before anything begins.",
+    "seoLink": "Explore SEO Services in Barrie"
+  },
   "pageBanners": {
     "about": {
       "title": "About Ravlink",
@@ -871,6 +876,18 @@
         "category": "Contractor Marketing",
         "title": "How McAze Renovation Gets Found Online",
         "excerpt": "McAze Renovation did strong work that Google could not see. Here is how we fixed it: a Search Console cleanup, a page for every service and area, and cost guides homeowners actually find."
+      },
+      {
+        "date": "December 20, 2026",
+        "category": "Website Design",
+        "title": "WordPress vs Wix: Choosing the Right Website for Your Barrie Business",
+        "excerpt": "WordPress or Wix? A practical guide for Barrie businesses on control, cost, SEO, and when hiring a website designer is worth it."
+      },
+      {
+        "date": "December 20, 2026",
+        "category": "Local SEO",
+        "title": "How Service-Area Businesses Rank in Multiple Cities (Without Duplicate Pages)",
+        "excerpt": "One business, several cities, no copy-paste pages: the location page, profile, and internal linking strategy that helps service-area businesses rank in every city they serve."
       }
     ],
     "footerServices": [

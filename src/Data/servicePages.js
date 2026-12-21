@@ -17,6 +17,8 @@ export const servicePages = {
             "Strengthen internal links, metadata, and conversion paths across the site.",
             "Build local signals that support Barrie rankings, including location pages, consistent business details, and Google Business Profile alignment.",
             "Add dedicated pages for each priority service and area, so every important search has a page built to answer it.",
+            "Keep SEO affordable by focusing the monthly work on the pages and searches that matter most first, then expanding as results build.",
+            "See exactly what your monthly SEO includes before you start — the audit, page work, content, and reporting are scoped in plain language.",
         ],
         processTitle: "How the SEO process works",
         process: [
@@ -58,6 +60,21 @@ export const servicePages = {
                 answer:
                     "Cost depends on your market, your competition, and how many services and locations you want to target. We start with a free growth check and scope the work clearly before anything begins, so you know exactly what is included.",
             },
+            {
+                question: "What does affordable SEO in Barrie actually include?",
+                answer:
+                    "Affordable SEO means the work is focused, not thin: a proper audit, keyword mapping for your services and areas, on-page and technical fixes, local signal work, and monthly reporting. What it leaves out is waste — pages nobody searches for, reports nobody reads, and extras your business does not need yet.",
+            },
+            {
+                question: "How is SEO priced, and what should I expect each month?",
+                answer:
+                    "SEO is priced as a monthly scope matched to your market and goals. After a free growth check, you see exactly what is included each month — page work, content, local signals, and reporting — before anything begins. Our pricing page shows how our monthly plans are structured.",
+            },
+            {
+                question: "How soon will affordable SEO show results?",
+                answer:
+                    "Early movement — stronger pages, better indexing, and growing impressions — usually shows within the first few months, with clearer ranking and lead patterns building over three to six months of steady work. SEO compounds: the pages and signals built early keep working for you.",
+            },
         ],
         related: [
             { label: "Website Design Barrie", href: "/services/website-design-barrie" },
@@ -67,6 +84,7 @@ export const servicePages = {
             { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
             { label: "Google Maps SEO", href: "/services/google-maps-seo" },
             { label: "SEO Agency Simcoe County", href: "/seo-agency-simcoe-county" },
+            { label: "Pricing", href: "/pricing" },
         ],
     },
     "website-design-barrie": {
@@ -402,6 +420,56 @@ export const servicePages = {
             { label: "Local SEO Barrie", href: "/services/local-seo-barrie" },
             { label: "SEO Services Barrie", href: "/services/seo-barrie" },
             { label: "Google Maps SEO Vaughan", href: "/google-maps-seo-vaughan" },
+        ],
+    },
+    "social-media-barrie": {
+        seoKey: "socialMediaBarrie",
+        path: "/services/social-media-barrie",
+        eyebrow: "Social Media Marketing",
+        title: "Social Media Marketing in Barrie",
+        intro:
+            "Social media marketing in Barrie means planning, creating, and publishing content that keeps your business visible to local customers on Facebook and Instagram between their searches. Rav Link manages social media for Barrie and Simcoe County businesses — a monthly content plan, reels and static posts, profile optimization, and reporting that connects the work to calls and inquiries.",
+        image: "/assets/images/servicehero.jpeg",
+        benefitsTitle: "A social presence that keeps you top of mind locally",
+        benefits: [
+            "A monthly content plan built around your services, seasons, and offers — planned in advance, not improvised week to week.",
+            "Reels and static posts created for your business, so your profiles stay active and worth following.",
+            "Profiles optimized so your services, service area, and contact details match your website and Google presence.",
+            "Monthly reporting on reach, engagement, and inquiries, with the next month's plan adjusted to what worked.",
+        ],
+        processTitle: "How social media management works",
+        process: [
+            "Learn your business, your customers, and the offers worth promoting in Barrie and Simcoe County.",
+            "Build a monthly content calendar that mixes reels, static posts, and timely updates around your services.",
+            "Create, schedule, and publish the content, and keep your Facebook and Instagram profiles complete and current.",
+            "Report each month on reach, engagement, and inquiries, then adjust the plan toward what performs.",
+        ],
+        faqs: [
+            {
+                question: "What does social media management in Barrie include?",
+                answer:
+                    "It includes a monthly content plan, creation and publishing of reels and static posts, profile optimization, and a monthly report on reach, engagement, and inquiries. Paid campaigns are separate — our Meta Ads management handles Facebook and Instagram advertising when you want to promote posts or generate leads directly.",
+            },
+            {
+                question: "How often should a Barrie business post on social media?",
+                answer:
+                    "Consistency matters more than volume. A steady rhythm your business can keep every month — planned in advance around your services and seasons — builds more trust than a burst of posts followed by silence. We set the pace in your monthly content calendar.",
+            },
+            {
+                question: "Will social media bring in leads on its own?",
+                answer:
+                    "Social media works best as part of a system: it keeps your business visible and trusted between searches, while your website and Google presence turn that familiarity into calls. We connect the content plan to your services and offers so the attention has somewhere productive to go.",
+            },
+            {
+                question: "Do you also manage Facebook and Instagram ads?",
+                answer:
+                    "Yes. Organic content and paid campaigns are planned together when it helps: the posts build familiarity, and Meta Ads put your best offers in front of targeted local audiences with lead tracking. Many Barrie businesses start with content and add ads once the profiles are active.",
+            },
+        ],
+        related: [
+            { label: "Meta Ads Management", href: "/services/meta-ads-management" },
+            { label: "SEO Services Barrie", href: "/services/seo-barrie" },
+            { label: "Pricing", href: "/pricing" },
         ],
     },
 };

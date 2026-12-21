@@ -176,6 +176,15 @@ export const seoConfig = {
         ogDescription: "Google Business Profile optimization and Maps ranking support for local businesses.",
         ogImage: DEFAULT_OG_IMAGE,
     },
+    socialMediaBarrie: {
+        title: "Social Media Marketing Barrie | Social Media Management | Rav Link Inc.",
+        description:
+            "Social media marketing and management in Barrie: monthly content plans, reels and static posts, Meta management, and clear monthly reporting.",
+        canonical: canonical("/services/social-media-barrie"),
+        ogTitle: "Social Media Marketing in Barrie",
+        ogDescription: "Content planning, reels, and Meta management for Barrie and Simcoe County businesses.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
     caseStudies: {
         title: "Case Studies | Rav Link Digital Marketing Results",
         description:
@@ -227,6 +236,17 @@ export const seoConfig = {
             dateModified: "2026-05-20",
             mainEntityOfPage: canonical(googleMapsArticlePath),
         },
+    },
+    spanishToronto: {
+        title: "Marketing Digital en Toronto para Negocios Hispanohablantes | Rav Link Inc.",
+        description:
+            "Rav Link ayuda a negocios hispanohablantes en Toronto y el GTA a aparecer en Google: SEO, creación de páginas web, Google Ads y Meta Ads, con atención en español.",
+        canonical: canonical("/es"),
+        ogTitle: "Marketing Digital en Toronto | Rav Link Inc.",
+        ogDescription:
+            "SEO, páginas web y publicidad en Google y Meta para negocios hispanohablantes en Toronto y el GTA.",
+        ogImage: DEFAULT_OG_IMAGE,
+        schema: [professionalServiceSchema, pageSchema("Marketing Digital en Toronto", "/es", "Marketing digital en español para negocios en Toronto y el GTA.")],
     },
     contact: {
         title: "Contact Rav Link Inc. | Digital Marketing Agency in Ontario",
