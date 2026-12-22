@@ -89,13 +89,13 @@ export const blogs = [
 	},
 	{
 		id: 9,
-		slug: "why-most-ai-receptionists-fail-in-the-first-30-seconds",
+		slug: "ai-receptionist-vs-virtual-receptionist",
 		sortDate: "2026-12-22",
-		image: "/assets/images/blog-seo-analytics-dashboard.webp",
+		image: "/assets/images/servicehero.jpeg",
 		dateKey: "data.blogs.8.date",
 		categoryKey: "data.blogs.8.category",
 		titleKey: "data.blogs.8.title",
 		excerptKey: "data.blogs.8.excerpt",
-		link: "/blog/why-most-ai-receptionists-fail-in-the-first-30-seconds",
+		link: "/blog/ai-receptionist-vs-virtual-receptionist",
 	},
 ];  

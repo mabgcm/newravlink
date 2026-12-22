@@ -305,34 +305,34 @@ const postSeo = {
             datePublished: "2026-12-21",
         }),
     },
-    "why-most-ai-receptionists-fail-in-the-first-30-seconds": {
+    "ai-receptionist-vs-virtual-receptionist": {
         bannerTitle: {
-            en: "Why Most AI Receptionists Fail in the First 30 Seconds",
-            tr: "AI Resepsiyonistler Neden İlk 30 Saniyede Başarısız Oluyor?",
+            en: "AI Receptionist vs Virtual Receptionist: Which One Does Your Business Need?",
+            tr: "AI Resepsiyonist mi Sanal Resepsiyonist mi: İşletmeniz Hangisine İhtiyaç Duyuyor?",
         },
         title: {
-            en: "Why Most AI Receptionists Fail in the First 30 Seconds | Rav Link Inc.",
-            tr: "AI Resepsiyonistler Neden İlk 30 Saniyede Başarısız Oluyor? | Rav Link Inc.",
+            en: "AI Receptionist vs Virtual Receptionist: Which One Does Your Business Need? | Rav Link Inc.",
+            tr: "AI Resepsiyonist mi Sanal Resepsiyonist mi: İşletmeniz Hangisine İhtiyaç Duyuyor? | Rav Link Inc.",
         },
         description: {
-            en: "An AI receptionist succeeds or fails before the first question is finished. The greeting, the training, the intake questions, and the rules it must never break: what separates the systems that quietly fill a schedule from the ones owners switch off after a week.",
-            tr: "Bir AI resepsiyonist, daha ilk soru bitmeden başarılı ya da başarısız olur. Karşılama, eğitim, doğru bilgi toplama soruları ve asla çiğnememesi gereken kurallar: takvimi sessizce dolduran sistemlerle bir hafta sonra kapatılanları ayıran farklar.",
+            en: "A virtual receptionist is a person answering your phone from somewhere else. An AI receptionist is software trained on your business that answers every call, 24/7. How they differ on availability, booking, cost, and judgment — and how to choose.",
+            tr: "Sanal resepsiyonist, telefonunuzu başka bir yerden cevaplayan bir insandır. AI resepsiyonist ise işletmeniz üzerine eğitilmiş, her aramayı 7/24 cevaplayan bir yazılımdır. Müsaitlik, rezervasyon, maliyet ve muhakeme açısından farkları — ve nasıl seçeceğiniz.",
         },
         ogTitle: {
-            en: "Why Most AI Receptionists Fail in the First 30 Seconds",
-            tr: "AI Resepsiyonistler Neden İlk 30 Saniyede Başarısız Oluyor?",
+            en: "AI Receptionist vs Virtual Receptionist: Which One Does Your Business Need?",
+            tr: "AI Resepsiyonist mi Sanal Resepsiyonist mi: İşletmeniz Hangisine İhtiyaç Duyuyor?",
         },
         ogDescription: {
-            en: "An AI receptionist succeeds or fails before the first question is finished. The greeting, the training, the intake questions, and the rules it must never break: what separates the systems that quietly fill a schedule from the ones owners switch off after a week.",
-            tr: "Bir AI resepsiyonist, daha ilk soru bitmeden başarılı ya da başarısız olur. Karşılama, eğitim, doğru bilgi toplama soruları ve asla çiğnememesi gereken kurallar: takvimi sessizce dolduran sistemlerle bir hafta sonra kapatılanları ayıran farklar.",
+            en: "A virtual receptionist is a person answering your phone from somewhere else. An AI receptionist is software trained on your business that answers every call, 24/7. How they differ on availability, booking, cost, and judgment — and how to choose.",
+            tr: "Sanal resepsiyonist, telefonunuzu başka bir yerden cevaplayan bir insandır. AI resepsiyonist ise işletmeniz üzerine eğitilmiş, her aramayı 7/24 cevaplayan bir yazılımdır. Müsaitlik, rezervasyon, maliyet ve muhakeme açısından farkları — ve nasıl seçeceğiniz.",
         },
-        ogImage: "https://ravlink.ca/assets/images/blog-seo-analytics-dashboard.webp",
+        ogImage: "https://ravlink.ca/assets/images/servicehero.jpeg",
         schema: articleSchema({
-            slug: "why-most-ai-receptionists-fail-in-the-first-30-seconds",
-            headline: "Why Most AI Receptionists Fail in the First 30 Seconds",
+            slug: "ai-receptionist-vs-virtual-receptionist",
+            headline: "AI Receptionist vs Virtual Receptionist: Which One Does Your Business Need?",
             description:
-                "An AI receptionist succeeds or fails before the first question is finished. The greeting, the training, the intake questions, and the rules it must never break: what separates the systems that quietly fill a schedule from the ones owners switch off after a week.",
-            image: "https://ravlink.ca/assets/images/blog-seo-analytics-dashboard.webp",
+                "A virtual receptionist is a person answering your phone from somewhere else. An AI receptionist is software trained on your business that answers every call, 24/7. How they differ on availability, booking, cost, and judgment — and how to choose.",
+            image: "https://ravlink.ca/assets/images/servicehero.jpeg",
             datePublished: "2026-12-22",
         }),
     },

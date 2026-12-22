@@ -534,6 +534,10 @@ export const servicePages = {
             { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
             { label: "AI Receptionist for Dental Clinics", href: "/services/ai-receptionist-for-dental-clinics" },
             { label: "AI Receptionist for Contractors", href: "/services/ai-receptionist-for-contractors" },
+            { label: "AI Receptionist for Law Firms", href: "/services/ai-receptionist-for-law-firms" },
+            { label: "AI Receptionist for Real Estate", href: "/services/ai-receptionist-for-real-estate" },
+            { label: "AI Receptionist for Salons & Spas", href: "/services/ai-receptionist-for-salons-spas" },
+            { label: "AI Receptionist for Restaurants", href: "/services/ai-receptionist-for-restaurants" },
             { label: "Pricing", href: "/pricing" },
             { label: "Free Growth Check", href: "/growth-check" },
         ],
@@ -650,6 +654,238 @@ export const servicePages = {
             { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
             { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
             { label: "Contractor Marketing", href: "/services/contractor-marketing" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "ai-receptionist-for-law-firms": {
+        seoKey: "aiReceptionistLawFirms",
+        path: "/services/ai-receptionist-for-law-firms",
+        eyebrow: "AI Receptionist for Law Firms",
+        title: "AI Receptionist for Law Firms",
+        intro:
+            "An AI receptionist for a law firm answers every call in your firm's name, 24/7: it tells a new client inquiry from an existing client, captures the type of matter and how urgent it is, books consultations into your calendar, and takes complete, careful messages for anything that needs a lawyer's judgment. Rav Link sets up and manages AI receptionists for law firms across Toronto, the GTA, and Ontario.",
+        image: "/assets/images/servicehero.jpeg",
+        benefitsTitle: "Every inquiry answered, every message complete",
+        benefits: [
+            "New-client intake on every call: name, contact details, the type of matter, and how urgent it is — captured the same way, every time.",
+            "Consultations booked into your calendar under your firm's rules, with the details read back to the caller and confirmed.",
+            "Existing clients handled properly: messages taken with the details the caller provides and sent to your team right away.",
+            "After-hours and weekend calls answered live — people call about legal problems outside business hours, and the first firm to respond often keeps the client.",
+            "Urgent matters follow your rules: a caller facing a deadline or an emergency is escalated to your on-call path immediately, never left in voicemail.",
+            "A summary and transcript of every call, so partners and staff see exactly what was asked, booked, and promised.",
+        ],
+        processTitle: "How setup works for your firm",
+        process: [
+            "We map your practice areas, consultation types and lengths, and which calls must always reach a lawyer.",
+            "The receptionist is trained on your firm's intake questions and wording — and on the line it never crosses: it never gives legal advice or comments on a caller's case.",
+            "Your team runs test calls and approves the greeting, the intake flow, and the escalation rules.",
+            "It goes live on your existing number, answering full-time or as overflow for your front office.",
+        ],
+        faqs: [
+            {
+                question: "Will it give callers legal advice?",
+                answer:
+                    "No. It never assesses a case, comments on deadlines or outcomes, or gives legal advice of any kind. It captures the caller's details and the type of matter, and passes everything to your team — legal judgment stays with your lawyers.",
+            },
+            {
+                question: "Can it help with conflict checks?",
+                answer:
+                    "It collects the names and details your firm needs — the caller, and the other parties they mention — and includes them in the message, so your team can run its own conflict check before the consultation. The receptionist itself never makes that decision.",
+            },
+            {
+                question: "What happens when an existing client calls about their file?",
+                answer:
+                    "The call is treated as an existing-client call, the details they give are noted, and a complete message goes to the right person on your team right away — or the call is transferred during office hours, if you prefer.",
+            },
+            {
+                question: "What about urgent calls at night?",
+                answer:
+                    "Your firm sets the rules in advance: urgent matters can page your on-call lawyer immediately while the caller is still on the line, and everything else is waiting as a clear summary in the morning.",
+            },
+            {
+                question: "Can it book consultations?",
+                answer:
+                    "Yes — into the slots and consultation types you allow, with the caller's details confirmed and a confirmation sent, so your calendar stays accurate without front-desk time.",
+            },
+        ],
+        related: [
+            { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
+            { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
+            { label: "AI Receptionist for Real Estate", href: "/services/ai-receptionist-for-real-estate" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "ai-receptionist-for-real-estate": {
+        seoKey: "aiReceptionistRealEstate",
+        path: "/services/ai-receptionist-for-real-estate",
+        eyebrow: "AI Receptionist for Real Estate",
+        title: "AI Receptionist for Real Estate Agents & Brokerages",
+        intro:
+            "An AI receptionist for real estate answers every call in your name, 24/7: it tells a buyer from a seller, captures the property and area they are asking about, books viewings and listing appointments into your calendar, and sends you the lead summary while you are still at a showing. Rav Link sets up and manages AI receptionists for agents and brokerages across Toronto, the GTA, and Ontario.",
+        image: "/assets/images/local.jpg",
+        benefitsTitle: "Every lead answered while you are with clients",
+        benefits: [
+            "Buyer and seller inquiries captured completely: name, callback number, the property or area, price range, and timing — on every call.",
+            "Viewings and listing appointments booked into your calendar in the slots you allow, with the details confirmed to the caller.",
+            "After-hours and weekend calls answered live — buyers browse listings in the evening, and the agent who responds first usually wins the showing.",
+            "Open-house and listing questions answered from your own information: addresses, viewing times, and the property details you approve.",
+            "Hot leads flagged by your rules: a seller asking for a home evaluation, or a buyer ready to view, is sent to you immediately.",
+            "A summary and transcript after every call, so follow-up starts with the full story instead of a missed-call notification.",
+        ],
+        processTitle: "How setup works for agents and brokerages",
+        process: [
+            "We learn your listings, service areas, booking rules, and which calls should always reach you personally.",
+            "The receptionist is trained on your information and your intake questions — it only shares the property details and prices you approve.",
+            "You run test calls, hear a viewing booking and a seller inquiry, and adjust until it sounds like your office.",
+            "It goes live on your existing number, full-time or overflow, and lead summaries start with the first call.",
+        ],
+        faqs: [
+            {
+                question: "Can it book viewings?",
+                answer:
+                    "Yes. Viewings are booked into your calendar in the windows you set, with the property, the number of people attending, and contact details captured and confirmed with the caller.",
+            },
+            {
+                question: "Will it quote prices or give market opinions?",
+                answer:
+                    "It shares only the listing details and prices you have approved — the same information as your public listing. Valuations, offers, and negotiation questions are captured in detail and passed to you.",
+            },
+            {
+                question: "What happens when a seller wants a home evaluation?",
+                answer:
+                    "That call is treated as the priority it is: the receptionist captures the address, timing, and reason for selling, books the evaluation appointment if you allow it, and alerts you right away.",
+            },
+            {
+                question: "Do I keep my phone number?",
+                answer:
+                    "Yes. Your number stays the same; calls simply forward to the receptionist full-time or only when you cannot answer — during showings, evenings, and weekends.",
+            },
+            {
+                question: "What do I get after each call?",
+                answer:
+                    "A short summary — who called, whether they are buying or selling, the property and timing, and what was booked — plus the recording and transcript when you want the detail.",
+            },
+        ],
+        related: [
+            { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
+            { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
+            { label: "AI Receptionist for Law Firms", href: "/services/ai-receptionist-for-law-firms" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "ai-receptionist-for-salons-spas": {
+        seoKey: "aiReceptionistSalonsSpas",
+        path: "/services/ai-receptionist-for-salons-spas",
+        eyebrow: "AI Receptionist for Salons & Spas",
+        title: "AI Receptionist for Salons, Spas & Barbershops",
+        intro:
+            "An AI receptionist for a salon or spa answers every call in your business's name, 24/7: it books appointments with the stylist or therapist the client asks for, reschedules and cancels under your rules, answers questions about services and hours, and keeps your chairs and treatment rooms full — including the evening calls that come in while your team has clients in front of them. Rav Link sets up and manages AI receptionists for salons, spas, and barbershops across Toronto, the GTA, and Ontario.",
+        image: "/assets/images/service2.jpeg",
+        benefitsTitle: "A front desk that keeps the book full",
+        benefits: [
+            "Appointments booked with the right person: service, stylist or therapist, and appointment length captured correctly on every call.",
+            "Reschedules and cancellations handled under your policies, with freed slots offered to clients on your waiting list.",
+            "Confirmations and reminders sent automatically, so fewer clients forget and fewer chairs sit empty.",
+            "Everyday questions answered from your own information: services, the prices you choose to share, hours, directions, and gift cards.",
+            "After-hours bookings captured: many clients book in the evening, and they reach a helpful answer instead of voicemail.",
+            "A summary of every call, so the front desk starts the day knowing what was booked, moved, and promised.",
+        ],
+        processTitle: "How setup works for your salon or spa",
+        process: [
+            "We map your services, durations, team members, and booking and cancellation rules together with your front desk.",
+            "The receptionist is trained on your menu, the prices you approve, and your policies — it never invents a price or a service you do not offer.",
+            "You and your team run test calls and approve the greeting, the booking flow, and the reminder wording.",
+            "It goes live on your existing number, answering full-time or as overflow when the front desk is with clients.",
+        ],
+        faqs: [
+            {
+                question: "Can clients book with a specific stylist or therapist?",
+                answer:
+                    "Yes. The receptionist asks who the client wants, checks that person's availability, and books the right service for the right length — or offers the next opening with them.",
+            },
+            {
+                question: "How are cancellations and no-shows handled?",
+                answer:
+                    "Your policies run the call: cancellation windows and any fees you set are explained politely, freed slots can be offered to your waiting list, and confirmations and reminders go out automatically to reduce no-shows.",
+            },
+            {
+                question: "Will it answer questions about prices?",
+                answer:
+                    "Only the prices you approve, exactly as your menu states them. Anything outside the menu is captured and passed to your team.",
+            },
+            {
+                question: "What happens during a busy Saturday?",
+                answer:
+                    "Every call is answered at once — there is no busy signal and no queue. Bookings land in your calendar while your front desk stays with the clients in front of them.",
+            },
+            {
+                question: "Can it handle gift card and product questions?",
+                answer:
+                    "Yes, from the information you provide: gift cards, retail products, parking, and directions are answered the same way every time.",
+            },
+        ],
+        related: [
+            { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
+            { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
+            { label: "AI Receptionist for Restaurants", href: "/services/ai-receptionist-for-restaurants" },
+            { label: "Free Growth Check", href: "/growth-check" },
+        ],
+    },
+    "ai-receptionist-for-restaurants": {
+        seoKey: "aiReceptionistRestaurants",
+        path: "/services/ai-receptionist-for-restaurants",
+        eyebrow: "AI Receptionist for Restaurants",
+        title: "AI Receptionist for Restaurants",
+        intro:
+            "An AI receptionist for a restaurant answers every call in your restaurant's name, 24/7: it takes reservations with party size, date, and time, answers questions about hours, menus, and takeout from your own information, and captures large-party and event inquiries in full for your team — including the Friday-evening calls that come in when every hand in the house is busy. Rav Link sets up and manages AI receptionists for restaurants across Toronto, the GTA, and Ontario.",
+        image: "/assets/images/service1.jpeg",
+        benefitsTitle: "Every reservation call answered, even mid-service",
+        benefits: [
+            "Reservations taken completely: name, phone number, party size, date, and time — confirmed back to the guest and added to your book.",
+            "Changes and cancellations handled politely under your rules, so freed tables can be offered again in time.",
+            "Large parties and events captured in detail — size, occasion, and requests — and passed to your team for a personal callback.",
+            "Everyday questions answered from your information: hours, location and parking, menu and takeout questions, and gift cards.",
+            "Peak-time overflow covered: when the host stand is seating a full room, the calls still get answered instead of ringing out.",
+            "A summary of every call, so managers see the night's bookings, changes, and special requests in one place.",
+        ],
+        processTitle: "How setup works for your restaurant",
+        process: [
+            "We map your reservation rules: party sizes, booking windows, card or deposit rules for large parties, and what your team handles personally.",
+            "The receptionist is trained on your hours, menu information, and policies — it only says what your restaurant has approved.",
+            "Your team runs test calls — a table for two on Friday, a party of twelve — and approves the flow before it goes live.",
+            "It goes live on your existing number, full-time or overflow, and reservation summaries start with the first call.",
+        ],
+        faqs: [
+            {
+                question: "Can it take reservations for large parties?",
+                answer:
+                    "It captures large-party and event inquiries in full — party size, date, occasion, and special requests — and passes them to your team to confirm personally, following whatever rules you set for group bookings.",
+            },
+            {
+                question: "Will it answer menu and allergy questions?",
+                answer:
+                    "It answers from the menu information you provide, such as dishes, the ingredients you list, and takeout options. Anything it is not approved to answer — including detailed allergy questions — is passed to your team rather than guessed.",
+            },
+            {
+                question: "What happens when we are fully booked?",
+                answer:
+                    "The receptionist follows your rules: it can offer the next available time, take waiting-list details, and tell the guest honestly — instead of the call ringing out.",
+            },
+            {
+                question: "Can it handle takeout orders?",
+                answer:
+                    "It can answer takeout and opening-hours questions from your information, and route ordering calls the way you choose — to your online ordering, or by taking the details for your team.",
+            },
+            {
+                question: "Do we keep our phone number?",
+                answer:
+                    "Yes. Your number stays the same; calls forward to the receptionist full-time or only when the house is too busy to answer.",
+            },
+        ],
+        related: [
+            { label: "AI Receptionist Services", href: "/services/ai-receptionist" },
+            { label: "AI Receptionist Toronto", href: "/ai-receptionist-toronto" },
+            { label: "AI Receptionist for Salons & Spas", href: "/services/ai-receptionist-for-salons-spas" },
             { label: "Free Growth Check", href: "/growth-check" },
         ],
     },

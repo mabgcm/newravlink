@@ -212,6 +212,42 @@ export const seoConfig = {
         ogDescription: "Never miss a job call again: 24/7 answering, job intake, and estimate booking for contractors.",
         ogImage: DEFAULT_OG_IMAGE,
     },
+    aiReceptionistLawFirms: {
+        title: "AI Receptionist for Law Firms | Rav Link Inc.",
+        description:
+            "An AI receptionist for law firms: new-client intake on every call, consultations booked into your calendar, urgent matters escalated by your rules, and complete messages for your team — 24/7.",
+        canonical: canonical("/services/ai-receptionist-for-law-firms"),
+        ogTitle: "AI Receptionist for Law Firms",
+        ogDescription: "Client calls answered 24/7, intake captured, and consultations booked for law firms.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
+    aiReceptionistRealEstate: {
+        title: "AI Receptionist for Real Estate Agents & Brokerages | Rav Link Inc.",
+        description:
+            "An AI receptionist for real estate: buyer and seller inquiries captured, viewings and listing appointments booked, and hot leads sent to you immediately — even during showings.",
+        canonical: canonical("/services/ai-receptionist-for-real-estate"),
+        ogTitle: "AI Receptionist for Real Estate",
+        ogDescription: "Every lead answered 24/7: viewings booked, seller inquiries captured, summaries sent after every call.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
+    aiReceptionistSalonsSpas: {
+        title: "AI Receptionist for Salons & Spas | Rav Link Inc.",
+        description:
+            "An AI receptionist for salons, spas, and barbershops: appointments booked with the right stylist or therapist, reminders sent, freed slots refilled, and every call answered 24/7.",
+        canonical: canonical("/services/ai-receptionist-for-salons-spas"),
+        ogTitle: "AI Receptionist for Salons & Spas",
+        ogDescription: "Bookings, reschedules, and reminders handled around the clock for salons, spas, and barbershops.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
+    aiReceptionistRestaurants: {
+        title: "AI Receptionist for Restaurants | Rav Link Inc.",
+        description:
+            "An AI receptionist for restaurants: reservations taken with party size and time, large-party inquiries captured in full, and hours, menu, and takeout questions answered — even mid-service.",
+        canonical: canonical("/services/ai-receptionist-for-restaurants"),
+        ogTitle: "AI Receptionist for Restaurants",
+        ogDescription: "Every reservation call answered 24/7, even during a full service.",
+        ogImage: DEFAULT_OG_IMAGE,
+    },
     caseStudies: {
         title: "Case Studies | Rav Link Digital Marketing Results",
         description:

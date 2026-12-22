@@ -51,6 +51,10 @@ const englishRoutes = [
     "/services/ai-receptionist",
     "/services/ai-receptionist-for-dental-clinics",
     "/services/ai-receptionist-for-contractors",
+    "/services/ai-receptionist-for-law-firms",
+    "/services/ai-receptionist-for-real-estate",
+    "/services/ai-receptionist-for-salons-spas",
+    "/services/ai-receptionist-for-restaurants",
     "/ai-receptionist-toronto",
     "/es",
 ];
