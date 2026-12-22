@@ -5,10 +5,28 @@
   "buildCommand": "yarn run build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/fitchek.html", "has": [{ "type": "host", "value": "ravlink.ca" }], "destination": "https://fitchek.ravlink.ca/", "permanent": true },
-    { "source": "/", "has": [{ "type": "host", "value": "fitchek.ravlink.ca" }], "destination": "/fitchek.html", "permanent": false }
-  ],
-  "rewrites": [
+    {
+      "source": "/fitchek.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "ravlink.ca"
+        }
+      ],
+      "destination": "https://fitchek.ravlink.ca/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fitchek.ravlink.ca"
+        }
+      ],
+      "destination": "/fitchek.html",
+      "permanent": false
+    },
     {
       "source": "/",
       "has": [
@@ -17,8 +35,11 @@
           "value": "offrsnap.ravlink.ca"
         }
       ],
-      "destination": "/offrsnap.html"
-    },
+      "destination": "/offrsnap.html",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
     {
       "source": "/privacy.html",
       "has": [
