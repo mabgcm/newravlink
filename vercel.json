@@ -9,6 +9,29 @@
     { "source": "/", "has": [{ "type": "host", "value": "fitchek.ravlink.ca" }], "destination": "/fitchek.html", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "offrsnap.ravlink.ca"
+        }
+      ],
+      "destination": "/offrsnap.html"
+    },
+    {
+      "source": "/privacy.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "offrsnap.ravlink.ca"
+        }
+      ],
+      "destination": "/offrsnap-privacy.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
