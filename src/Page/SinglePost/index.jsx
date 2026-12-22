@@ -212,17 +212,130 @@ const postSeo = {
             },
         ],
     },
+    "wordpress-website-designer-barrie": {
+        bannerTitle: {
+            en: "WordPress vs Wix: Choosing the Right Website for Your Barrie Business",
+            tr: "WordPress mi Wix mi: Barrie İşletmeniz İçin Doğru Web Sitesi Seçimi",
+        },
+        title: {
+            en: "WordPress vs Wix: Choosing the Right Website for Your Barrie Business | Rav Link Inc.",
+            tr: "WordPress mi Wix mi: Barrie İşletmeniz İçin Doğru Web Sitesi Seçimi | Rav Link Inc.",
+        },
+        description: {
+            en: "WordPress or Wix? A practical guide for Barrie businesses on control, cost, SEO, and when hiring a website designer is worth it.",
+            tr: "WordPress mi Wix mi? Barrie işletmeleri için kontrol, maliyet, SEO ve bir web tasarımcısıyla çalışmanın ne zaman değdiğine dair pratik bir rehber.",
+        },
+        ogTitle: {
+            en: "WordPress vs Wix: Choosing the Right Website for Your Barrie Business",
+            tr: "WordPress mi Wix mi: Barrie İşletmeniz İçin Doğru Web Sitesi Seçimi",
+        },
+        ogDescription: {
+            en: "WordPress or Wix? A practical guide for Barrie businesses on control, cost, SEO, and when hiring a website designer is worth it.",
+            tr: "WordPress mi Wix mi? Barrie işletmeleri için kontrol, maliyet, SEO ve bir web tasarımcısıyla çalışmanın ne zaman değdiğine dair pratik bir rehber.",
+        },
+        ogImage: "https://ravlink.ca/assets/images/servicehero.jpeg",
+        schema: articleSchema({
+            slug: "wordpress-website-designer-barrie",
+            headline: "WordPress vs Wix: Choosing the Right Website for Your Barrie Business",
+            description:
+                "WordPress or Wix? A practical guide for Barrie businesses on control, cost, SEO, and when hiring a website designer is worth it.",
+            image: "https://ravlink.ca/assets/images/servicehero.jpeg",
+            datePublished: "2026-12-20",
+        }),
+    },
+    "ranking-service-area-businesses-multiple-cities": {
+        bannerTitle: {
+            en: "How Service-Area Businesses Rank in Multiple Cities (Without Duplicate Pages)",
+            tr: "Hizmet Bölgesi İşletmeleri Birden Çok Şehirde Nasıl Sıralanır? (Kopya Sayfalar Olmadan)",
+        },
+        title: {
+            en: "How Service-Area Businesses Rank in Multiple Cities (Without Duplicate Pages) | Rav Link Inc.",
+            tr: "Hizmet Bölgesi İşletmeleri Birden Çok Şehirde Nasıl Sıralanır? (Kopya Sayfalar Olmadan) | Rav Link Inc.",
+        },
+        description: {
+            en: "One business, several cities, no copy-paste pages: the location page, profile, and internal linking strategy that helps service-area businesses rank in every city they serve.",
+            tr: "Tek işletme, birden çok şehir, kopyala-yapıştır sayfalar yok: hizmet bölgesi işletmelerinin hizmet verdikleri her şehirde sıralanmasına yardımcı olan konum sayfası, profil ve iç link stratejisi.",
+        },
+        ogTitle: {
+            en: "How Service-Area Businesses Rank in Multiple Cities (Without Duplicate Pages)",
+            tr: "Hizmet Bölgesi İşletmeleri Birden Çok Şehirde Nasıl Sıralanır? (Kopya Sayfalar Olmadan)",
+        },
+        ogDescription: {
+            en: "One business, several cities, no copy-paste pages: the location page, profile, and internal linking strategy that helps service-area businesses rank in every city they serve.",
+            tr: "Tek işletme, birden çok şehir, kopyala-yapıştır sayfalar yok: hizmet bölgesi işletmelerinin hizmet verdikleri her şehirde sıralanmasına yardımcı olan konum sayfası, profil ve iç link stratejisi.",
+        },
+        ogImage: "https://ravlink.ca/assets/images/local.jpg",
+        schema: articleSchema({
+            slug: "ranking-service-area-businesses-multiple-cities",
+            headline: "How Service-Area Businesses Rank in Multiple Cities (Without Duplicate Pages)",
+            description:
+                "One business, several cities, no copy-paste pages: the location page, profile, and internal linking strategy that helps service-area businesses rank in every city they serve.",
+            image: "https://ravlink.ca/assets/images/local.jpg",
+            datePublished: "2026-12-20",
+        }),
+    },
+    "ai-receptionist-cost-canada": {
+        bannerTitle: {
+            en: "How Much Does an AI Receptionist Cost in Canada?",
+            tr: "Kanada'da AI Resepsiyonist Ne Kadara Mal Olur?",
+        },
+        title: {
+            en: "How Much Does an AI Receptionist Cost in Canada? | Rav Link Inc.",
+            tr: "Kanada'da AI Resepsiyonist Ne Kadara Mal Olur? | Rav Link Inc.",
+        },
+        description: {
+            en: "Self-serve plans, done-for-you setups, and a human receptionist, compared honestly: what an AI receptionist really costs in Canada, the three ways providers charge, and the hidden costs to check before you sign.",
+            tr: "Hazır planlar, anahtar teslim kurulumlar ve insan resepsiyonist dürüstçe karşılaştırıldı: Kanada'da bir AI resepsiyonistin gerçek maliyeti, sağlayıcıların üç ücretlendirme şekli ve imzalamadan önce bakmanız gereken gizli maliyetler.",
+        },
+        ogTitle: {
+            en: "How Much Does an AI Receptionist Cost in Canada?",
+            tr: "Kanada'da AI Resepsiyonist Ne Kadara Mal Olur?",
+        },
+        ogDescription: {
+            en: "Self-serve plans, done-for-you setups, and a human receptionist, compared honestly: what an AI receptionist really costs in Canada, the three ways providers charge, and the hidden costs to check before you sign.",
+            tr: "Hazır planlar, anahtar teslim kurulumlar ve insan resepsiyonist dürüstçe karşılaştırıldı: Kanada'da bir AI resepsiyonistin gerçek maliyeti, sağlayıcıların üç ücretlendirme şekli ve imzalamadan önce bakmanız gereken gizli maliyetler.",
+        },
+        ogImage: "https://ravlink.ca/assets/images/blog-seo-analytics-dashboard.webp",
+        schema: articleSchema({
+            slug: "ai-receptionist-cost-canada",
+            headline: "How Much Does an AI Receptionist Cost in Canada?",
+            description:
+                "Self-serve plans, done-for-you setups, and a human receptionist, compared honestly: what an AI receptionist really costs in Canada, the three ways providers charge, and the hidden costs to check before you sign.",
+            image: "https://ravlink.ca/assets/images/blog-seo-analytics-dashboard.webp",
+            datePublished: "2026-12-21",
+        }),
+    },
+};
+
+const localizeSeoField = (value, lang) => {
+    if (
+        value &&
+        typeof value === "object" &&
+        !Array.isArray(value) &&
+        ("en" in value || "tr" in value)
+    ) {
+        return value[lang] || value.en;
+    }
+    return value;
 };
 
 function SinglePostPage(){
     const { t, i18n } = useTranslation();
     const { slug } = useParams();
     const activeSlug = slug || defaultSlug;
-    const seo = postSeo[activeSlug] || postSeo[defaultSlug];
+    const seoEntry = postSeo[activeSlug] || postSeo[defaultSlug];
+    const lang = i18n.language?.startsWith("tr") ? "tr" : "en";
+    const seo = {
+        ...seoEntry,
+        title: localizeSeoField(seoEntry.title, lang),
+        description: localizeSeoField(seoEntry.description, lang),
+        ogTitle: localizeSeoField(seoEntry.ogTitle, lang),
+        ogDescription: localizeSeoField(seoEntry.ogDescription, lang),
+    };
     const bannerTitle =
-        typeof seo.bannerTitle === "object"
-            ? seo.bannerTitle[i18n.language?.startsWith("tr") ? "tr" : "en"]
-            : seo.bannerTitle;
+        typeof seoEntry.bannerTitle === "object"
+            ? seoEntry.bannerTitle[lang]
+            : seoEntry.bannerTitle;
 
     return(
         <>

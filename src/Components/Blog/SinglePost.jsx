@@ -2215,6 +2215,22 @@ Wix removes friction. The editor is visual and forgiving, hosting and security u
 
 Wix's simplicity has edges. You cannot move a Wix site to another platform; if you outgrow it, the site is rebuilt from scratch. The design template cannot be swapped later, and advanced SEO or custom features can hit limits. WordPress's freedom has edges too: updates, backups, and security become your responsibility, and a neglected WordPress site can slow down or break. Most owners hand that maintenance to their designer — which is part of what you are paying for.
 
+## The third option: a website written in plain code
+
+There is a third way to build a website, and it skips the platform question entirely: a site written directly in HTML, CSS, and JavaScript — the plain code every web page is ultimately made of. No builder and no platform in the middle. It is how we build websites at Rav Link, and for a growing Barrie business it is often the strongest option of the three:
+
+- No platform rent: there is no monthly builder plan to keep paying, and no platform that can raise its price or change its rules on you
+- You own it outright: the site and its code are yours, and you can move them to any host, any time
+- Nothing it cannot do: no template and no platform limit decides what your site can become — if it can be built on the web, it can be built into your site
+- Fast by default: with no platform weight and no pile of plugins to load, pages open quickly — which visitors appreciate and Google rewards
+- No update treadmill: there are no plugin updates to chase, and no update that breaks your site overnight
+
+Because the site is built around your business from the first line, its visibility is set up as part of the same work: the page structure, the SEO and GEO groundwork, and a Google presence that agrees with the site — so it launches ready to be found, not just ready to look at.
+
+### Updating it later, with any AI assistant
+
+A fair question is who updates a coded site. The honest answer: whoever you want. We are always here to help — and because the site is plain code, you can also make your own updates with any AI assistant. Today's AI tools read and edit HTML, CSS, and JavaScript directly, so adding a service, changing your hours, or removing an old page can be a short conversation with an AI instead of a ticket with a designer or a wrestling match with a platform editor. The site stays yours in practice, not just on paper.
+
 ## What a designed website costs in Barrie
 
 The honest answer: it depends on the size of the site, the features you need, and how much of the writing is done for you. A designer-built site costs more upfront than a do-it-yourself builder subscription, and often less than owners expect once they count their own hours. Ongoing costs exist on both paths — hosting and a domain on WordPress, the monthly plan on Wix, and maintenance either way. The useful comparison is not the sticker price; it is the cost per customer the site actually brings in. A cheaper site that never ranks and never converts is the expensive one.
@@ -2245,9 +2261,13 @@ Yes, and many businesses do exactly that: start simple, then bring in a designer
 
 If the site is a simple brochure and you enjoy the work, doing it yourself is reasonable. If the site needs to rank, convert, and grow with the business, a designer pays for themselves in structure, speed, and time saved.
 
+### Is a hand-coded website better than WordPress or Wix?
+
+For a business that plans to grow, usually yes. A site written in plain code has no platform subscription and no lock-in: you own the site and its code, you can host it anywhere, and no template or platform limit caps what it can do. It loads fast because there is no platform or plugin weight to carry, and there are no plugin updates to maintain. And because AI assistants work directly with HTML, CSS, and JavaScript, you can make many of your own updates after handover. If all you need is the simplest possible brochure site online this week, a builder can still be the right start — the best choice is the one that fits where your business is going.
+
 ## The bottom line
 
-Pick the platform your business can grow on, not just the one that launches fastest. If you want a second opinion before you commit, start with [website design in Barrie](https://ravlink.ca/services/website-design-barrie), compare our [Website Design Toronto](https://ravlink.ca/website-design-toronto) work, or take the [free growth check](https://ravlink.ca/growth-check) — we will tell you honestly which platform fits your plans.`),
+Pick the option your business can grow on, not just the one that launches fastest. For a growing business, that is usually the site written in plain code: no platform rent, no lock-in, nothing it cannot do — and you own it outright. It is how we build at Rav Link. If you want a second opinion before you commit, start with [website design in Barrie](https://ravlink.ca/services/website-design-barrie), compare our [Website Design Toronto](https://ravlink.ca/website-design-toronto) work, or take the [free growth check](https://ravlink.ca/growth-check) — we will tell you honestly which option fits your plans.`),
     },
     tr: {
       title: "WordPress mi Wix mi: Barrie İşletmeniz İçin Doğru Web Sitesi Seçimi",
@@ -2271,6 +2291,22 @@ Wix sürtünmeyi ortadan kaldırır. Editör görsel ve bağışlayıcıdır, ba
 ## Her platformun sizi geride tutabileceği noktalar
 
 Wix'in basitliğinin sınırları vardır. Bir Wix sitesini başka bir platforma taşıyamazsınız; siteyi aşarsanız site sıfırdan yeniden yapılır. Tasarım şablonu sonradan değiştirilemez ve gelişmiş SEO veya özel özellikler sınırlara takılabilir. WordPress'in özgürlüğünün de sınırları vardır: güncellemeler, yedekler ve güvenlik sizin sorumluluğunuz olur ve ihmal edilen bir WordPress sitesi yavaşlayabilir veya bozulabilir. Çoğu işletme sahibi bu bakımı tasarımcısına devreder; ödediğiniz şeyin bir kısmı da budur.
+
+## Üçüncü seçenek: düz kodla yazılmış bir web sitesi
+
+Bir web sitesi kurmanın üçüncü bir yolu daha var ve platform sorusunu tamamen atlıyor: doğrudan HTML, CSS ve JavaScript ile — yani her web sayfasının eninde sonunda oluştuğu düz kodla — yazılmış bir site. Araya giren bir oluşturucu yok, bir platform yok. Rav Link'te web sitelerini böyle inşa ediyoruz ve büyüyen bir Barrie işletmesi için bu, üçünün arasında çoğu zaman en güçlü seçenek:
+
+- Platform kirası yok: ödemeye devam edeceğiniz aylık bir oluşturucu planı yok; fiyatını artırabilecek veya kurallarını değiştirebilecek bir platform da yok
+- Tamamen sizin: site ve kodu size ait; istediğiniz zaman herhangi bir barındırıcıya taşıyabilirsiniz
+- Yapamayacağı şey yok: sitenizin neye dönüşebileceğine bir şablon veya platform sınırı karar vermez — web'de yapılabilen her şey sitenize de yapılabilir
+- Varsayılan olarak hızlı: taşınacak platform ağırlığı ve yüklenecek eklenti yığını olmadığı için sayfalar hızla açılır — ziyaretçiler bunu sever, Google da ödüllendirir
+- Güncelleme koşuşturması yok: peşinden koşacağınız eklenti güncellemeleri ve sitenizi bir gecede bozabilecek güncellemeler yok
+
+Site ilk satırından itibaren işletmenizin etrafında inşa edildiği için, görünürlüğü de aynı işin parçası olarak kurulur: sayfa yapısı, SEO ve GEO temeli ve siteyle uyumlu bir Google varlığı. Böylece site sadece bakılmaya değil, bulunmaya da hazır yayına girer.
+
+### Sonrasında güncellemek: herhangi bir yapay zekâ asistanıyla
+
+Haklı bir soru, kodla yazılmış bir siteyi kimin güncelleyeceğidir. Dürüst cevap: kim isterse. Biz her zaman yardıma hazırız — ve site düz kod olduğu için, güncellemelerinizi herhangi bir yapay zekâ asistanıyla kendiniz de yapabilirsiniz. Bugünün yapay zekâ araçları HTML, CSS ve JavaScript'i doğrudan okuyup düzenler; böylece bir hizmet eklemek, saatlerinizi değiştirmek veya eski bir sayfayı kaldırmak, bir tasarımcıya bilet açmak ya da bir platform editörüyle boğuşmak yerine yapay zekâyla kısa bir sohbet olabilir. Site sadece kâğıt üzerinde değil, pratikte de sizin kalır.
 
 ## Barrie'de tasarlanmış bir web sitesi ne kadara mal olur?
 
@@ -2302,9 +2338,13 @@ Evet, birçok işletme tam olarak bunu yapar: basit başlar, site büyümeyi ger
 
 Site basit bir broşürse ve bu işten keyif alıyorsanız kendiniz yapmanız makul. Site sıralanmak, dönüşüm getirmek ve işletmeyle birlikte büyümek zorundaysa bir tasarımcı; yapıda, hızda ve kazandırdığı zamanda kendini öder.
 
+### Düz kodla yazılmış bir site WordPress veya Wix'ten daha mı iyi?
+
+Büyümeyi planlayan bir işletme için genellikle evet. Düz kodla yazılmış bir sitenin platform aboneliği ve kilitlenmesi yoktur: site ve kodu sizindir, istediğiniz yerde barındırabilirsiniz ve ne yapabileceğini hiçbir şablon veya platform sınırı kısıtlamaz. Taşınacak platform veya eklenti ağırlığı olmadığı için hızlı yüklenir ve bakımı yapılacak eklenti güncellemeleri yoktur. Yapay zekâ asistanları HTML, CSS ve JavaScript ile doğrudan çalıştığı için, teslimden sonra birçok güncellemeyi kendiniz de yapabilirsiniz. Tek ihtiyacınız bu hafta yayında olacak en basit broşür sitesiyse bir oluşturucu hâlâ doğru başlangıç olabilir — en iyi seçim, işletmenizin nereye gittiğine uyan seçimdir.
+
 ## Sonuç
 
-Sadece en hızlı yayına gireni değil, işletmenizin üzerinde büyüyebileceği platformu seçin. Karar vermeden önce ikinci bir görüş isterseniz [Barrie'de web tasarım](https://ravlink.ca/services/website-design-barrie) ile başlayın, [Toronto Web Tasarım](https://ravlink.ca/website-design-toronto) çalışmalarımızla karşılaştırın veya [ücretsiz büyüme analizini](https://ravlink.ca/growth-check) yapın; hangi platformun planlarınıza uyduğunu dürüstçe söyleyelim.`),
+Sadece en hızlı yayına gireni değil, işletmenizin üzerinde büyüyebileceği seçeneği seçin. Büyüyen bir işletme için bu genellikle düz kodla yazılmış sitedir: platform kirası yok, kilitlenme yok, yapamayacağı şey yok — ve site tamamen sizin. Rav Link'te biz de siteleri böyle inşa ediyoruz. Karar vermeden önce ikinci bir görüş isterseniz [Barrie'de web tasarım](https://ravlink.ca/services/website-design-barrie) ile başlayın, [Toronto Web Tasarım](https://ravlink.ca/website-design-toronto) çalışmalarımızla karşılaştırın veya [ücretsiz büyüme analizini](https://ravlink.ca/growth-check) yapın; hangi seçeneğin planlarınıza uyduğunu dürüstçe söyleyelim.`),
     },
   },
   "ranking-service-area-businesses-multiple-cities": {
