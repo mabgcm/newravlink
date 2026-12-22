@@ -305,6 +305,37 @@ const postSeo = {
             datePublished: "2026-12-21",
         }),
     },
+    "why-most-ai-receptionists-fail-in-the-first-30-seconds": {
+        bannerTitle: {
+            en: "Why Most AI Receptionists Fail in the First 30 Seconds",
+            tr: "AI Resepsiyonistler Neden İlk 30 Saniyede Başarısız Oluyor?",
+        },
+        title: {
+            en: "Why Most AI Receptionists Fail in the First 30 Seconds | Rav Link Inc.",
+            tr: "AI Resepsiyonistler Neden İlk 30 Saniyede Başarısız Oluyor? | Rav Link Inc.",
+        },
+        description: {
+            en: "An AI receptionist succeeds or fails before the first question is finished. The greeting, the training, the intake questions, and the rules it must never break: what separates the systems that quietly fill a schedule from the ones owners switch off after a week.",
+            tr: "Bir AI resepsiyonist, daha ilk soru bitmeden başarılı ya da başarısız olur. Karşılama, eğitim, doğru bilgi toplama soruları ve asla çiğnememesi gereken kurallar: takvimi sessizce dolduran sistemlerle bir hafta sonra kapatılanları ayıran farklar.",
+        },
+        ogTitle: {
+            en: "Why Most AI Receptionists Fail in the First 30 Seconds",
+            tr: "AI Resepsiyonistler Neden İlk 30 Saniyede Başarısız Oluyor?",
+        },
+        ogDescription: {
+            en: "An AI receptionist succeeds or fails before the first question is finished. The greeting, the training, the intake questions, and the rules it must never break: what separates the systems that quietly fill a schedule from the ones owners switch off after a week.",
+            tr: "Bir AI resepsiyonist, daha ilk soru bitmeden başarılı ya da başarısız olur. Karşılama, eğitim, doğru bilgi toplama soruları ve asla çiğnememesi gereken kurallar: takvimi sessizce dolduran sistemlerle bir hafta sonra kapatılanları ayıran farklar.",
+        },
+        ogImage: "https://ravlink.ca/assets/images/blog-seo-analytics-dashboard.webp",
+        schema: articleSchema({
+            slug: "why-most-ai-receptionists-fail-in-the-first-30-seconds",
+            headline: "Why Most AI Receptionists Fail in the First 30 Seconds",
+            description:
+                "An AI receptionist succeeds or fails before the first question is finished. The greeting, the training, the intake questions, and the rules it must never break: what separates the systems that quietly fill a schedule from the ones owners switch off after a week.",
+            image: "https://ravlink.ca/assets/images/blog-seo-analytics-dashboard.webp",
+            datePublished: "2026-12-22",
+        }),
+    },
 };
 
 const localizeSeoField = (value, lang) => {
