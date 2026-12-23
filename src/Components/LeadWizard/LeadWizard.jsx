@@ -262,6 +262,57 @@ function LeadWizard() {
         throw new Error("Request failed");
       }
 
+      // Rav Link CRM — parallel intake. Fail-silent by design: a CRM hiccup
+      // must never affect this form. The token below unlocks ONLY the site
+      // intake endpoint and can be rotated independently of the master secret.
+      try {
+        const crmGoals = Array.isArray(answers.goals) ? answers.goals : [];
+        const crmServiceMap = {
+          seo: "local-seo",
+          "paid-ads": "google-ads",
+          "social-media": "social-media",
+        };
+        const crmSummary = [
+          answers.businessType ? `Business type: ${answers.businessType}` : "",
+          crmGoals.length ? `Goals: ${crmGoals.join(", ")}` : "",
+          answers.budgetRange ? `Budget: ${answers.budgetRange}` : "",
+          answers.hasWebsite ? `Has website: ${answers.hasWebsite}` : "",
+          growthCheckResult ? `Growth check: ${growthCheckResult}` : "",
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        fetch(
+          "https://northamerica-northeast2-ravlink-crm.cloudfunctions.net/siteIntake?tenant=ravlink",
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-intake-secret": "4de9ef67b15f2fe0ee5dd6ff17ee4ba370724f107e25b74a",
+            },
+            body: JSON.stringify({
+              name: answers.name || "",
+              businessName: answers.businessName || "",
+              email: answers.email || "",
+              phone: answers.phone || "",
+              service: crmGoals.map((g) => crmServiceMap[g]).find(Boolean) || "",
+              decisionMaker:
+                answers.decisionMaker === "ben-karar-vericiyim"
+                  ? true
+                  : answers.decisionMaker === "ortak-var-birlikte-karar"
+                    ? "access"
+                    : "",
+              budgetSignal: answers.budgetRange || "",
+              summary: crmSummary,
+              language: document.documentElement.lang || "",
+              sourceDetail: "lead-wizard",
+            }),
+            keepalive: true,
+          }
+        ).catch(() => {});
+      } catch {
+        // CRM intake is best-effort only.
+      }
+
       trackMetaStandard("Lead", {
         content_name: "Lead Wizard",
         form_name: "lead_wizard",
