@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Rav Link CRM — Client Onboarding Runbook</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #F6F7FB;
+    color: #23283b;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 22px 80px; }
+  header {
+    border-bottom: 3px solid #5A2BE7;
+    padding-bottom: 18px;
+    margin-bottom: 30px;
+  }
+  .kicker {
+    color: #5A2BE7;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+  }
+  h1 { color: #101A33; font-size: 32px; line-height: 1.2; margin: 0; }
+  h2 {
+    color: #101A33;
+    font-size: 23px;
+    margin: 42px 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e3e6f2;
+  }
+  h3 { color: #101A33; font-size: 18px; margin: 26px 0 8px; }
+  p { margin: 10px 0; }
+  ol, ul { margin: 10px 0 10px 4px; padding-left: 24px; }
+  li { margin: 7px 0; }
+  li > ul, li > ol { margin-top: 6px; }
+  code {
+    background: #eceef7;
+    color: #101A33;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.88em;
+    word-break: break-word;
+  }
+  .callout {
+    background: #fff;
+    border-left: 4px solid #5A2BE7;
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 20px 0;
+    box-shadow: 0 1px 3px rgba(16, 26, 51, 0.06);
+  }
+  .callout p:first-child { margin-top: 0; }
+  .callout p:last-child { margin-bottom: 0; }
+  strong { color: #101A33; }
+  hr { border: none; border-top: 1px solid #dfe3f0; margin: 36px 0; }
+  footer {
+    margin-top: 50px;
+    padding-top: 16px;
+    border-top: 1px solid #dfe3f0;
+    color: #6b7280;
+    font-size: 14px;
+  }
+  a { color: #5A2BE7; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 20px; }
+    .wrap { padding: 28px 16px 60px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Rav Link CRM</p>
+  <h1>Client Onboarding Runbook</h1>
+</header>
+
+<p><strong>Purpose.</strong> This is the exact method used to set up Rav Link's own CRM (tenant #1, 2026-12-23). Every new client is onboarded with the same steps, in the same order, so nothing is improvised and nothing differs between clients. If a step's state can be checked, check it — never assume.</p>
+
+<h3>Golden rules</h3>
+<ul>
+  <li>One Firebase project serves all clients: <code>ravlink-crm</code>. Clients are <strong>tenants</strong> inside it — never create a second Firebase project per client.</li>
+  <li>Verify the signed-in Google account before touching the console. The console will happily open under a different account than the one that owns the project.</li>
+  <li>Secrets (Twilio/Resend keys, the intake secret) are never written into this document, chat, or the repo. They live in <code>functions/.env</code> (git-ignored) and in each system's own config.</li>
+  <li>The client's customer-facing systems (WhatsApp bot, phone agent) are never rebuilt during onboarding. CRM wiring is <strong>additive</strong>: a parallel write into the CRM next to whatever already works.</li>
+</ul>
+
+<hr>
+
+<h2>Part A — Platform setup (done once, 2026-12-23; reference only)</h2>
+<ol>
+  <li><strong>Firebase project</strong> <code>ravlink-crm</code>, plan <strong>Blaze</strong> (pay as you go). Blaze is required because Cloud Functions make outbound calls (notifications).</li>
+  <li><strong>Authentication</strong> → Sign-in method → <strong>Email/Password</strong> enabled. "Email link (passwordless)" stays OFF.</li>
+  <li><strong>Firestore Database</strong> → Create database → <strong>Production mode</strong>, location <strong>northamerica-northeast1 (Montreal)</strong> — client data stays in Canada; this is also a sales point. Location cannot be changed later.</li>
+  <li><strong>Web app registration</strong> → Project settings → Your apps → Web → nickname "Rav Link CRM Web". The <code>firebaseConfig</code> values are public web identifiers (they ship in the client bundle); they go into <code>app/.env</code> locally and into Vercel as environment variables. They are not secrets.</li>
+  <li><strong>Security rules</strong> — the tenant-isolation rules in <code>firestore.rules</code> are published (Firestore → Rules → paste → Publish). A user can only read/write the tenant named in their own <code>users/{uid}</code> doc; tenant and membership docs are console-only writes, so nobody can self-assign a tenant.</li>
+  <li><strong>Hosting of the panel</strong> — Vercel project <code>ravlinkcrm</code>, repo <code>mabgcm/RavLinkCRM</code>, <strong>Root Directory = <code>app</code></strong>, Framework Preset = <strong>Vite</strong>, Production branch = <strong><code>main</code></strong>. (The repo also has a leftover <code>master</code> branch with only a README — the first 404 came from Vercel serving that branch. Production must track <code>main</code>.) Env vars: the six <code>VITE_FIREBASE_*</code> values + <code>VITE_USE_EMULATOR=false</code>, Production scope. Panel URL: https://ravlinkcrm.vercel.app/ (custom domain <code>crm.ravlink.ca</code> is a later step). Railway is the documented scale-up path if Vercel limits are ever hit.</li>
+</ol>
+
+<h2>Part B — Onboard a tenant (repeat per client)</h2>
+<p>Tenant #1 (Rav Link) values are shown as the worked example.</p>
+<ol>
+  <li><strong>Tenant doc</strong> — Firestore → Data → collection <code>tenants</code>, document ID = short slug (<code>ravlink</code>, next: <code>mcaze</code>). Fields:
+    <ul>
+      <li><code>name</code> (string) — business display name, e.g. "Rav Link Inc."</li>
+      <li><code>services</code> (array of string) — the controlled service IDs the business sells, from <code>app/src/lib/constants.js</code> (e.g. website-design, local-seo, google-maps-seo, google-ads, meta-ads, social-media, ai-receptionist, branding, other). For a non-agency client use their own trade services — the list drives the scoring gate.</li>
+      <li><code>serviceAreas</code> (array of string) — towns/areas they actually serve (Rav Link: Toronto, North York, Scarborough, Etobicoke, Vaughan, Richmond Hill, Markham, Mississauga, Brampton, Barrie, Innisfil, Simcoe County, Other).</li>
+      <li><code>notifyEmailTo</code> (string), <code>notifySmsTo</code> (string, E.164) — where A-score lead alerts go (the owner's own email/phone).</li>
+      <li><code>createdAt</code> (timestamp).</li>
+    </ul>
+  </li>
+  <li><strong>Owner user</strong> — Authentication → Users → Add user with the owner's email and a random temporary password (never recorded anywhere). Then open the user's row menu (⋮) → <strong>Reset password</strong> — Firebase emails the owner a link to set their own password. The owner sets it; nobody else ever knows it.</li>
+  <li><strong>Membership doc</strong> — Firestore → collection <code>users</code>, document ID = the Auth user's UID (copy it from the Users table). Fields: <code>tenantId</code> (string) = the tenant slug, <code>role</code> = <code>owner</code>, <code>displayName</code>, <code>email</code> (same as the Auth account). <strong>Without this doc the panel opens empty after login</strong> — it is the step that makes login "ready".</li>
+  <li><strong>Verify</strong> — owner signs in at the panel URL: the (empty) pipeline board must appear. Empty columns = ready; leads arrive only after Part C.</li>
+</ol>
+
+<h2>Part C — Connect the channels (per tenant)</h2>
+<p>All channels write through the same intake pipeline (normalize → A/B/C score gate → dedup → lead write). C-score contacts never enter the CRM; they land in <code>channelLogs</code> with the reason. Every intake call is a POST with header <code>x-intake-secret: &lt;INTAKE_SECRET&gt;</code> and query <code>?tenant=&lt;slug&gt;</code>.</p>
+<ol>
+  <li><strong>Cloud Functions (once for the platform)</strong> — functions live in <code>functions/</code> (region northamerica-northeast2, Toronto). Deploy method used: Google <strong>Cloud Shell</strong> in the owner's console session (already authenticated): upload the project zip, <code>firebase deploy --only functions,firestore:rules</code>. Endpoints:
+    <ul>
+      <li><code>POST /elevenLabsWebhook?tenant=&lt;slug&gt;</code></li>
+      <li><code>POST /whatsappIntake?tenant=&lt;slug&gt;</code></li>
+      <li><code>POST /siteIntake?tenant=&lt;slug&gt;</code></li>
+    </ul>
+    <code>functions/.env</code> holds <code>INTAKE_SECRET</code>, notification targets and the Twilio/Resend keys (per deployment, not per tenant; tenant-level targets in the tenant doc override). If notification keys are unset the functions skip alerts gracefully — leads still land in the panel.
+  </li>
+  <li><strong>Phone (AI receptionist)</strong> — in the client's ElevenLabs agent settings, set the <strong>post-call webhook</strong> to the <code>elevenLabsWebhook</code> URL with the tenant's slug, and add the <code>x-intake-secret</code> header. The agent must have data-collection fields: caller_name, business_name, email, area, service (the webhook maps ElevenLabs' <code>data_collection_results</code> + the call's external number). <strong>Publish the agent after any change</strong> — an unpublished draft is the #1 cause of "the agent answers wrong" (learned 2026-12-22: the first test call reached the unpublished generic default).</li>
+  <li><strong>WhatsApp</strong> — the bot itself is untouched. In the bot's event loop, the <code>appointment_request</code> and <code>handoff</code> events additionally POST to <code>whatsappIntake</code> (phone, name, business, problem/service summary). The POST is wrapped so a CRM outage can never break the bot's replies (fail-silent, try/except). Booking still goes to Google Calendar exactly as before.</li>
+  <li><strong>Website form</strong> — the site's growth-check/contact form additionally POSTs to <code>siteIntake</code> (name, phone, email, service, area, message). The form keeps its existing behaviour; the CRM write is a parallel <code>fetch</code>, and a failed CRM call must not block the form's success message.</li>
+  <li><strong>End-to-end test (mandatory before calling it done)</strong> — one test per channel with a recognisable name ("Test — delete me"): a test call to the agent number, a test WhatsApp message that books, a test form submit. Each must appear in the panel within a minute, correctly scored, and a second contact from the same number must <strong>merge</strong> into the same lead (dedup check). Delete the test leads afterwards.</li>
+</ol>
+
+<h2>Part D — What a client gets / does not get</h2>
+<ul>
+  <li>The client gets: panel login (their tenant only), real-time pipeline, A-score alerts to their phone/email.</li>
+  <li>The client never gets: Firebase console access, another tenant's data, the intake secret, or admin rights. Membership changes are made by Rav Link from the console only (Part B, step 3).</li>
+</ul>
+
+<h2>Known pitfalls (all hit or verified on day one)</h2>
+<ul>
+  <li>Wrong account signed in to the console → verify the signed-in account before every session.</li>
+  <li>Vercel serving the <code>master</code> branch → Production branch must be <code>main</code>, root directory <code>app</code>.</li>
+  <li>ElevenLabs agent left unpublished → always Publish, then re-test by phone.</li>
+  <li>Login works but panel is empty/broken → the <code>users/{uid}</code> membership doc is missing or its <code>tenantId</code> doesn't match the tenant slug.</li>
+  <li><code>app/.env</code> is git-ignored on purpose — a fresh clone needs the values re-entered from the Firebase console (Part A, step 4).</li>
+</ul>
+
+<footer>Rav Link Inc. — internal process document. This page is unlisted.</footer>
+
+</div>
+</body>
+</html>
