@@ -305,6 +305,32 @@ function LeadWizard() {
               summary: crmSummary,
               language: document.documentElement.lang || "",
               sourceDetail: "lead-wizard",
+              // The full form, question by question, so the CRM panel shows
+              // exactly what the visitor answered — not just the summary.
+              sourceContent: {
+                type: "form",
+                fields: [
+                  ...leadFlowQuestions
+                    .map((q) => {
+                      const raw = answers[q.id];
+                      const vals = Array.isArray(raw) ? raw : raw ? [raw] : [];
+                      const text = vals
+                        .map((v) => {
+                          const opt = (q.options || []).find((o) => o.value === v);
+                          return opt ? t(opt.labelKey) : String(v);
+                        })
+                        .filter(Boolean)
+                        .join(", ");
+                      return text
+                        ? { label: t(`leadWizard.questions.${q.id}.label`), value: text }
+                        : null;
+                    })
+                    .filter(Boolean),
+                  ...(growthCheckResult
+                    ? [{ label: "Growth check", value: String(growthCheckResult) }]
+                    : []),
+                ],
+              },
             }),
             keepalive: true,
           }
