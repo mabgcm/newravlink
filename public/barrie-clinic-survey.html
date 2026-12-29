@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Barrie Clinic Access Survey — Rav Link</title>
+<meta name="description" content="A short community survey: how easy is it to reach your family doctor or dentist in Barrie by phone? Two minutes, anonymous, results shared free." />
+<style>
+  :root { --purple:#5b2dff; --ink:#17151b; --muted:#6f6a7a; --line:#e8e6ed; --bg:#f5f4f8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:640px; margin:0 auto; padding:28px 16px 48px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; box-shadow:0 12px 35px rgba(34,25,55,.08); }
+  .head { background:var(--purple); color:#fff; padding:28px 24px; }
+  .head .kicker { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; opacity:.8; margin-bottom:8px; }
+  .head h1 { margin:0 0 8px; font-size:26px; line-height:1.25; }
+  .head p { margin:0; font-size:15px; line-height:1.5; opacity:.92; }
+  form { padding:24px; }
+  fieldset { border:none; margin:0 0 22px; padding:0; }
+  legend { font-size:16px; font-weight:700; margin-bottom:10px; padding:0; }
+  .opt { display:block; border:1px solid var(--line); border-radius:10px; padding:11px 13px; margin-bottom:8px; font-size:15px; cursor:pointer; }
+  .opt:hover { border-color:var(--purple); }
+  .opt input { margin-right:9px; accent-color:var(--purple); }
+  textarea, input[type="email"] { width:100%; border:1px solid var(--line); border-radius:10px; padding:11px 13px; font-size:15px; font-family:inherit; }
+  textarea { min-height:84px; resize:vertical; }
+  label.block { display:block; font-size:16px; font-weight:700; margin-bottom:10px; }
+  .hint { font-size:13px; color:var(--muted); margin-top:6px; line-height:1.45; }
+  button { background:var(--purple); color:#fff; border:none; border-radius:999px; padding:14px 28px; font-size:16px; font-weight:700; cursor:pointer; width:100%; }
+  button:disabled { opacity:.55; cursor:default; }
+  .privacy { font-size:12.5px; color:var(--muted); line-height:1.5; margin:18px 0 0; }
+  .err { display:none; background:#fdf0f0; border:1px solid #f2c1c1; color:#8c2b2b; border-radius:10px; padding:11px 13px; font-size:14px; margin-bottom:14px; }
+  .done { display:none; padding:36px 24px; text-align:center; }
+  .done h2 { margin:0 0 10px; font-size:22px; }
+  .done p { margin:0; font-size:15px; line-height:1.55; color:var(--muted); }
+  .foot { text-align:center; font-size:12.5px; color:var(--muted); margin-top:18px; }
+  .foot a { color:var(--purple); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="head">
+      <div class="kicker">Rav Link · Community Survey</div>
+      <h1>How easy is it to reach your clinic in Barrie?</h1>
+      <p>You call your family doctor or dentist. Nobody picks up. You leave a voicemail and wait&hellip; We&rsquo;re collecting Barrie residents&rsquo; real experiences with getting through to local clinics. Two minutes, anonymous &mdash; and we&rsquo;ll share the full results with the community for free.</p>
+    </div>
+
+    <form id="survey" novalidate>
+      <div class="err" id="err">Please answer the first six questions so your experience counts. (The last two are optional.)</div>
+
+      <fieldset>
+        <legend>1. Which clinic is this about?</legend>
+        <label class="opt"><input type="radio" name="clinicType" value="Family doctor" required />Family doctor</label>
+        <label class="opt"><input type="radio" name="clinicType" value="Dentist" />Dentist</label>
+        <label class="opt"><input type="radio" name="clinicType" value="Both" />Both</label>
+        <label class="opt"><input type="radio" name="clinicType" value="Other clinic" />Other clinic</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. The last time you called, what happened?</legend>
+        <label class="opt"><input type="radio" name="lastCallOutcome" value="Someone answered right away" required />Someone answered right away</label>
+        <label class="opt"><input type="radio" name="lastCallOutcome" value="Got through after waiting / trying again" />Got through after waiting or trying again</label>
+        <label class="opt"><input type="radio" name="lastCallOutcome" value="Voicemail - left a message" />Voicemail &mdash; I left a message</label>
+        <label class="opt"><input type="radio" name="lastCallOutcome" value="Voicemail - hung up" />Voicemail &mdash; I hung up</label>
+        <label class="opt"><input type="radio" name="lastCallOutcome" value="Gave up trying" />I gave up trying</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. If you left a message, did they call you back?</legend>
+        <label class="opt"><input type="radio" name="callbackTime" value="Same day" required />Yes &mdash; the same day</label>
+        <label class="opt"><input type="radio" name="callbackTime" value="Next day" />Yes &mdash; the next day</label>
+        <label class="opt"><input type="radio" name="callbackTime" value="2+ days later" />Yes &mdash; two or more days later</label>
+        <label class="opt"><input type="radio" name="callbackTime" value="Never called back" />No &mdash; they never called back</label>
+        <label class="opt"><input type="radio" name="callbackTime" value="Did not leave a message" />I didn&rsquo;t leave a message</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. How long did it take to actually get an appointment?</legend>
+        <label class="opt"><input type="radio" name="appointmentWait" value="Same or next day" required />Same or next day</label>
+        <label class="opt"><input type="radio" name="appointmentWait" value="Within a week" />Within a week</label>
+        <label class="opt"><input type="radio" name="appointmentWait" value="1-2 weeks" />One to two weeks</label>
+        <label class="opt"><input type="radio" name="appointmentWait" value="More than 2 weeks" />More than two weeks</label>
+        <label class="opt"><input type="radio" name="appointmentWait" value="Still waiting / could not get one" />Still waiting, or couldn&rsquo;t get one</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Have you ever gone somewhere else &mdash; or given up &mdash; because you couldn&rsquo;t reach your clinic?</legend>
+        <label class="opt"><input type="radio" name="wentElsewhere" value="Yes - walk-in clinic" required />Yes &mdash; I went to a walk-in clinic</label>
+        <label class="opt"><input type="radio" name="wentElsewhere" value="Yes - emergency room" />Yes &mdash; I went to the ER</label>
+        <label class="opt"><input type="radio" name="wentElsewhere" value="Yes - changed clinics" />Yes &mdash; I changed clinics</label>
+        <label class="opt"><input type="radio" name="wentElsewhere" value="Yes - just gave up" />Yes &mdash; I just gave up</label>
+        <label class="opt"><input type="radio" name="wentElsewhere" value="No" />No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>6. Overall, how easy is it to reach your clinic by phone?</legend>
+        <label class="opt"><input type="radio" name="easeRating" value="1 - Very hard" required />1 &mdash; Very hard</label>
+        <label class="opt"><input type="radio" name="easeRating" value="2" />2</label>
+        <label class="opt"><input type="radio" name="easeRating" value="3" />3</label>
+        <label class="opt"><input type="radio" name="easeRating" value="4" />4</label>
+        <label class="opt"><input type="radio" name="easeRating" value="5 - Very easy" />5 &mdash; Very easy</label>
+      </fieldset>
+
+      <fieldset>
+        <label class="block" for="story">7. Your story in a sentence or two (optional)</label>
+        <textarea id="story" name="story" placeholder="e.g. Left three messages about my daughter's appointment. Nobody called back for four days."></textarea>
+        <div class="hint">Please don&rsquo;t include health details or names &mdash; just the experience of trying to reach them.</div>
+      </fieldset>
+
+      <fieldset>
+        <label class="block" for="email">8. Email for the free results report (optional)</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+        <div class="hint">Only used to send you the survey results. No marketing, no spam.</div>
+      </fieldset>
+
+      <button type="submit" id="submitBtn">Send my answers</button>
+      <p class="privacy">Anonymous by default: we can&rsquo;t see who you are unless you leave an email for the report. Answers are combined into overall results &mdash; individual clinics and people are never named. Run by Rav Link Inc., a Barrie-area company, as a community study.</p>
+    </form>
+
+    <div class="done" id="done">
+      <h2>Thank you! &#128591;</h2>
+      <p>Your experience is in. When the results are ready, we&rsquo;ll publish them for the whole community &mdash; and if you left an email, the report lands in your inbox first.</p>
+    </div>
+  </div>
+  <div class="foot">A community study by <a href="https://ravlink.ca">Rav Link Inc.</a> · Barrie, Ontario</div>
+</div>
+
+<script>
+  document.getElementById('survey').addEventListener('submit', async function (e) {
+    e.preventDefault();
+    var form = e.target;
+    var required = ['clinicType','lastCallOutcome','callbackTime','appointmentWait','wentElsewhere','easeRating'];
+    var data = { name: 'Barrie Clinic Access Survey', source: 'Barrie Clinic Access Survey (ravlink.ca)' };
+    var missing = false;
+    required.forEach(function (k) {
+      var el = form.querySelector('input[name="' + k + '"]:checked');
+      if (!el) missing = true; else data[k] = el.value;
+    });
+    if (missing) {
+      var err = document.getElementById('err');
+      err.style.display = 'block';
+      err.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    var story = document.getElementById('story').value.trim();
+    if (story) data.story = story;
+    var email = document.getElementById('email').value.trim();
+    if (email) data.email = email;
+
+    var btn = document.getElementById('submitBtn');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    try {
+      var res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+      if (!res.ok) throw new Error('send failed');
+      form.style.display = 'none';
+      document.getElementById('done').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err2) {
+      btn.disabled = false;
+      btn.textContent = 'Send my answers';
+      var errEl = document.getElementById('err');
+      errEl.textContent = 'Something went wrong sending your answers. Please try again in a moment.';
+      errEl.style.display = 'block';
+    }
+  });
+</script>
+</body>
+</html>
