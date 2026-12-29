@@ -147,6 +147,31 @@
     var email = document.getElementById('email').value.trim();
     if (email) data.email = email;
 
+    // Rav Link CRM intake — parallel, fail-silent (same pattern as the site form).
+    try {
+      var code = Math.random().toString(36).slice(2, 7).toUpperCase();
+      var labels = {
+        clinicType: 'Clinic type', lastCallOutcome: 'Last call outcome', callbackTime: 'Callback',
+        appointmentWait: 'Appointment wait', wentElsewhere: 'Went elsewhere / gave up', easeRating: 'Ease rating (1-5)'
+      };
+      var fields = Object.keys(labels).map(function (k) { return { label: labels[k], value: data[k] }; });
+      if (data.story) fields.push({ label: 'Story', value: data.story });
+      if (data.email) fields.push({ label: 'Email for report', value: data.email });
+      fetch('https://northamerica-northeast2-ravlink-crm.cloudfunctions.net/siteIntake?tenant=ravlink', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-intake-secret': '4de9ef67b15f2fe0ee5dd6ff17ee4ba370724f107e25b74a' },
+        body: JSON.stringify({
+          name: 'Survey respondent ' + code,
+          email: data.email || '',
+          summary: [data.clinicType, data.lastCallOutcome, 'Callback: ' + data.callbackTime, 'Ease: ' + data.easeRating].join(' · '),
+          language: 'en',
+          sourceDetail: 'barrie-clinic-survey',
+          sourceContent: { type: 'form', fields: fields }
+        }),
+        keepalive: true
+      }).catch(function () {});
+    } catch (e) {}
+
     var btn = document.getElementById('submitBtn');
     btn.disabled = true;
     btn.textContent = 'Sending…';
