@@ -4880,3 +4880,59 @@ body.lightmode .newsletter-layout {
 .service-recent .single-service-list {
     padding-left: 0;
 }
+
+/* === Footer redesign: professional layout (2027-01-02) === */
+.bg-footer {
+    padding: 72px 32px 0px 32px;
+}
+
+.section-footer h5 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 1.1rem;
+}
+
+.footer-logo-container h4 {
+    font-size: 1.35rem;
+    line-height: 1.3;
+    margin-top: 1.25rem;
+}
+
+.footer-list,
+.contact-list {
+    padding-left: 0;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.contact-list li {
+    color: var(--primary);
+    line-height: 1.55;
+}
+
+.footer-services-container h5:not(:first-child),
+.footer-contact-container h5:not(:first-child) {
+    margin-top: 2.2rem;
+}
+
+.footer-logo-container .social-container {
+    margin-top: 1.5rem;
+}
+
+.copyright-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 1px solid var(--accent-color-3);
+    padding: 1.4rem 0px 1.6rem 0px;
+    margin-top: 3.5rem;
+}
+
+.footer-content-spacer {
+    display: none;
+}
