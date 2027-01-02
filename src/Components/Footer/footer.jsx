@@ -2,6 +2,7 @@ import React from "react";
 import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useLanguage, useLangPath } from "../Context/LanguageContext";
+import { getWhatsAppUrl } from "../../utils/contactLinks";
 
 const Footer = () => {
     const { t } = useTranslation();
@@ -116,6 +117,8 @@ const Footer = () => {
                                         </ul>
                                         <h5>{t("footer.contactInfo")}</h5>
                                         <ul className="contact-list">
+                                            <li><a href="tel:+13653605011" data-fbq-label="footer-phone">+1 (365) 360-5011</a></li>
+                                            <li><a href={getWhatsAppUrl()} target="_blank" rel="noopener noreferrer" data-fbq-label="footer-whatsapp"><i className="fa-brands fa-whatsapp"></i> WhatsApp: +1 (365) 360-5011</a></li>
                                             <li><a href="mailto:info@ravlink.ca" data-fbq-label="footer-email">info@ravlink.ca</a></li>
                                             <li>Serving businesses across Ontario remotely and on-site.</li>
                                             <li>GTA, Toronto, Vaughan, Richmond Hill, Markham, Mississauga, Brampton, North York, Scarborough, Barrie, and Simcoe County.</li>
