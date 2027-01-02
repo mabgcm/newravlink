@@ -64,6 +64,23 @@ const Footer = () => {
                                         <p>
                                             {t("footer.description")}
                                         </p>
+                                        <div className="social-container">
+                                            <div className="social-item-wrapper">
+                                                <a href="https://www.facebook.com/ravlinkinc/" className="social-item" aria-label="Rav Link on Facebook">
+                                                    <i className="fa-brands fa-facebook"></i>
+                                                </a>
+                                            </div>
+                                            <div className="social-item-wrapper">
+                                                <a href="https://www.instagram.com/rav.link/" className="social-item" aria-label="Rav Link on Instagram">
+                                                    <i className="fa-brands fa-instagram"></i>
+                                                </a>
+                                            </div>
+                                            <div className="social-item-wrapper">
+                                                <a href="https://www.linkedin.com/company/rav-link-inc" className="social-item" aria-label="Rav Link on LinkedIn">
+                                                    <i className="fa-brands fa-linkedin"></i>
+                                                </a>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
 
@@ -123,26 +140,6 @@ const Footer = () => {
                                             <li>Serving businesses across Ontario remotely and on-site.</li>
                                             <li>GTA, Toronto, Vaughan, Richmond Hill, Markham, Mississauga, Brampton, North York, Scarborough, Barrie, and Simcoe County.</li>
                                         </ul>
-                                        <div className="d-flex flex-column gspace-1">
-                                            <h5>{t("footer.socialMedia")}</h5>
-                                            <div className="social-container">
-                                                <div className="social-item-wrapper">
-                                                    <a href="https://www.facebook.com/ravlinkinc/" className="social-item">
-                                                        <i className="fa-brands fa-facebook"></i>
-                                                    </a>
-                                                </div>
-                                                <div className="social-item-wrapper">
-                                                    <a href="https://www.instagram.com/rav.link/" className="social-item">
-                                                        <i className="fa-brands fa-instagram"></i>
-                                                    </a>
-                                                </div>
-                                                <div className="social-item-wrapper">
-                                                    <a href="https://www.linkedin.com/company/rav-link-inc" className="social-item">
-                                                        <i className="fa-brands fa-linkedin"></i>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
                                     </div>
                                 </div>
                             </div>

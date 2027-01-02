@@ -722,7 +722,7 @@
         margin-inline: auto;
     }
 
-    .footer-contact-container .social-container {
+    .footer-logo-container .social-container {
         justify-content: center;
     }
 
@@ -791,6 +791,14 @@
     .footer-contact-container .contact-list,
     .service-included .check-list {
         padding-left: 0;
+    }
+
+    .bg-footer {
+        padding: 48px 20px 0px 20px;
+    }
+
+    .copyright-container {
+        margin-top: 2.5rem;
     }
 
     .copyright,
